@@ -1,0 +1,10 @@
+rule,sessions,total_return%,annualised%,volatility%,sharpe_vs_9.9%,max_drawdown%
+min_var_lab_cov,152,-18.76,-28.95,12.85,-3.02,-20.49
+min_var_2day_cov,152,-12.74,-20.08,11.18,-2.68,-16.12
+min_var_index_cov,152,-11.49,-18.19,10.53,-2.67,-13.77
+max_sharpe_capm_lab,152,-20.64,-31.63,19.67,-2.11,-26.72
+equal_weight,152,-15.99,-24.92,18.96,-1.84,-23.94
+composite_top_quintile,152,-4.51,-7.3,12.44,-1.38,-13.98
+composite_min_var,152,-12.09,-19.09,10.36,-2.8,-14.46
+aspi,152,-6.92,-11.12,12.47,-1.69,-14.92
+ew_universe,152,-11.64,-18.42,18.48,-1.53,-21.8

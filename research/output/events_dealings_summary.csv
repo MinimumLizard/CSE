@@ -1,0 +1,12 @@
+group,events,pre_mean%,pre_t,react_mean%,react_t,d1_mean%,d1_t,d5_mean%,d5_t,d10_mean%,d10_t,d20_mean%,d20_t,d40_mean%,d40_t,split,side,window,companies,mean%,t,median%,share_negative
+net buy,356.0,0.82,1.26,0.61,2.75,0.25,1.22,-0.33,-0.94,-0.48,-0.98,-0.87,-2.23,0.14,0.13,all notices,,,,,,,
+net sell,460.0,-1.17,-1.32,-0.71,-2.55,-0.07,-0.42,-0.38,-1.1,-0.92,-1.79,-3.54,-4.76,-5.26,-4.44,all notices,,,,,,,
+net sell,184.0,0.93,1.03,-0.54,-2.24,0.07,0.46,-0.77,-2.51,-0.34,-0.58,-1.17,-1.22,-1.96,-1.79,"net sells, first per company per 30 days",,,,,,,
+own account,67.0,2.0,1.23,-0.33,-0.8,0.24,0.75,-0.04,-0.05,2.38,1.66,2.16,0.98,-0.15,-0.07,net sells (first per 30 days) by account,,,,,,,
+related account,117.0,0.33,0.38,-0.64,-2.02,-0.03,-0.19,-1.18,-2.4,-1.87,-2.67,-3.07,-2.48,-3.0,-2.04,net sells (first per 30 days) by account,,,,,,,
+own account,183.0,0.86,1.01,0.62,1.97,0.18,0.58,-0.72,-1.15,-0.25,-0.49,0.38,0.72,1.59,2.11,net buys by account,,,,,,,
+related account,173.0,0.77,0.99,0.61,2.21,0.34,1.51,0.07,0.2,-0.72,-0.87,-2.17,-2.83,-1.59,-0.65,net buys by account,,,,,,,
+,,,,,,,,,,,,,,,,per-company average,net buy,d20,85.0,-1.68,-2.72,-1.35,0.59
+,,,,,,,,,,,,,,,,per-company average,net buy,d40,78.0,-1.33,-1.03,-1.97,0.63
+,,,,,,,,,,,,,,,,per-company average,net sell,d20,76.0,-2.42,-1.94,-4.04,0.68
+,,,,,,,,,,,,,,,,per-company average,net sell,d40,75.0,-3.82,-2.37,-5.96,0.71
