@@ -102,6 +102,7 @@ and rebuilds the ownership family tree.
 | `site/` | The finished web pages (rebuilt every night, not saved in the repo). |
 | `tests/` | The robot checking its own homework against real answers the exchange once gave. |
 | `scripts/` | Helpers you run by hand. |
+| `research/` | Experiments that test which trading ideas would really have made money, after costs ([RESEARCH.md](RESEARCH.md)). |
 | `docs/` | Notes: how the website's data works (`API_NOTES.md`), the exact rules (`METHODS.md`), homework sheets for you (`*_EVIDENCE.md`), and this page. |
 
 ## Words you'll meet
