@@ -1,0 +1,6840 @@
+{
+ "session": "2026-11-30",
+ "series": "v1-52w-grp20",
+ "generated_utc": "2026-12-01T00:12:02Z",
+ "config": {
+  "series": "v1-52w-grp20",
+  "portfolio_size_lkr": 5000000,
+  "record_notional_lkr": 10000000,
+  "risk_free_annual": 0.099,
+  "equity_risk_premium": 0.06,
+  "cost_per_side": 0.0112,
+  "dividend_withholding": 0.0,
+  "max_weight": 0.1,
+  "max_sector_weight": 0.3,
+  "max_group_weight": 0.2,
+  "min_history_weeks": 52,
+  "min_traded_share": 0.8,
+  "min_median_turnover_lkr": 1000000,
+  "participation": 0.2,
+  "days_to_build": 10,
+  "rebalance_months": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "band_relative": 0.25,
+  "band_absolute": 0.02,
+  "min_trade_lkr": 25000,
+  "history_adjusted": false
+ },
+ "market_proxy": "ASPI (price index)",
+ "universe": [
+  "AAF.N0000",
+  "AAIC.N0000",
+  "ABL.N0000",
+  "ACL.N0000",
+  "ACME.N0000",
+  "AEL.N0000",
+  "AGST.N0000",
+  "AHUN.N0000",
+  "ALLI.N0000",
+  "ALUM.N0000",
+  "AMSL.N0000",
+  "APLA.N0000",
+  "ASCO.N0000",
+  "ASHO.N0000",
+  "ASIR.N0000",
+  "ASIY.N0000",
+  "ASPH.N0000",
+  "ATL.N0000",
+  "BFL.N0000",
+  "BIL.N0000",
+  "BOGA.N0000",
+  "BRWN.N0000",
+  "CALH.N0000",
+  "CALT.N0000",
+  "CBNK.N0000",
+  "CCS.N0000",
+  "CDB.X0000",
+  "CFIN.N0000",
+  "CFVF.N0000",
+  "CIC.N0000",
+  "CIC.X0000",
+  "CIND.N0000",
+  "CINV.N0000",
+  "CITH.N0000",
+  "CLND.N0000",
+  "COCO.N0000",
+  "COCR.N0000",
+  "COMB.N0000",
+  "COMB.X0000",
+  "COOP.N0000",
+  "CRL.N0000",
+  "CSLK.N0000",
+  "CTC.N0000",
+  "DFCC.N0000",
+  "DIAL.N0000",
+  "DIMO.N0000",
+  "DIPD.N0000",
+  "DIST.N0000",
+  "DOCK.N0000",
+  "EAST.N0000",
+  "EBCR.N0000",
+  "FCT.N0000",
+  "GRAN.N0000",
+  "HASU.N0000",
+  "HAYC.N0000",
+  "HAYL.N0000",
+  "HBS.N0000",
+  "HDFC.N0000",
+  "HEXP.N0000",
+  "HHL.N0000",
+  "HNB.N0000",
+  "HNB.X0000",
+  "HNBF.N0000",
+  "HVA.N0000",
+  "JAT.N0000",
+  "JETS.N0000",
+  "JFP.N0000",
+  "JINS.N0000",
+  "JKH.N0000",
+  "KCAB.N0000",
+  "KHL.N0000",
+  "KOTA.N0000",
+  "KPHL.N0000",
+  "KZOO.N0000",
+  "LALU.N0000",
+  "LCBF.N0000",
+  "LFIN.N0000",
+  "LGL.N0000",
+  "LIOC.N0000",
+  "LLUB.N0000",
+  "LMF.N0000",
+  "LOFC.N0000",
+  "LOLC.N0000",
+  "LUMX.N0000",
+  "LVEF.N0000",
+  "MBSL.N0000",
+  "MELS.N0000",
+  "MERC.N0000",
+  "MFPE.N0000",
+  "MGT.N0000",
+  "NAMU.N0000",
+  "NDB.N0000",
+  "NHL.N0000",
+  "OSEA.N0000",
+  "PABC.N0000",
+  "PAP.N0000",
+  "PARQ.N0000",
+  "PKME.N0000",
+  "PLC.N0000",
+  "PLR.N0000",
+  "RAL.N0000",
+  "RCL.N0000",
+  "REEF.N0000",
+  "RHL.N0000",
+  "RICH.N0000",
+  "RIL.N0000",
+  "RWSL.N0000",
+  "SAMP.N0000",
+  "SCAP.N0000",
+  "SEMB.N0000",
+  "SERV.N0000",
+  "SEYB.N0000",
+  "SEYB.X0000",
+  "SFIN.N0000",
+  "SHAW.N0000",
+  "SHL.N0000",
+  "SINS.N0000",
+  "SIRA.N0000",
+  "SLTL.N0000",
+  "SPEN.N0000",
+  "SUN.N0000",
+  "TAFL.N0000",
+  "TAP.N0000",
+  "TJL.N0000",
+  "TKYO.N0000",
+  "TKYO.X0000",
+  "UBF.N0000",
+  "UML.N0000",
+  "VFIN.N0000",
+  "VLL.N0000",
+  "VONE.N0000",
+  "VPEL.N0000",
+  "WAPO.N0000",
+  "WATA.N0000",
+  "WIND.N0000",
+  "YORK.N0000"
+ ],
+ "dropped": [
+  {
+   "symbol": "AAF.P0000",
+   "name": "ASIA ASSET FINANCE PLC",
+   "reason": "not an ordinary share (preference share)"
+  },
+  {
+   "symbol": "ABAN.N0000",
+   "name": "ABANS ELECTRICALS PLC",
+   "reason": "median daily turnover Rs 0.30 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ABNS.D0000",
+   "name": "ABANS PLC",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "ACAP.N0000",
+   "name": "ASIA CAPITAL PLC",
+   "reason": "traded on 12% of sessions < 80%"
+  },
+  {
+   "symbol": "AFIN",
+   "name": "Assetline Finance PLC",
+   "reason": "not an ordinary share (not an ordinary share)"
+  },
+  {
+   "symbol": "AFS.N0000",
+   "name": "ALPHA FIRE SERVICES PLC",
+   "reason": "median daily turnover Rs 0.63 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AFSL.N0000",
+   "name": "ABANS FINANCE PLC",
+   "reason": "median daily turnover Rs 0.10 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AGAL.N0000",
+   "name": "AGALAWATTE PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.64 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AGPL.N0000",
+   "name": "Agarapatana Plantations PLC",
+   "reason": "median daily turnover Rs 0.34 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AGST.X0000",
+   "name": "AGSTAR PLC",
+   "reason": "median daily turnover Rs 0.00 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AHPL.N0000",
+   "name": "ASIAN HOTELS & PROPERTIES PLC",
+   "reason": "median daily turnover Rs 0.31 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AINS.N0000",
+   "name": "ARPICO INSURANCE PLC",
+   "reason": "median daily turnover Rs 0.01 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ALHP.N0000",
+   "name": "ANILANA HOTELS AND PROPERTIES PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "AMCL.N0000",
+   "name": "AMW CAPITAL LEASING AND FINANCE PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "ATL.R0000",
+   "name": "AMANA TAKAFUL  PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "ATLL.N0000",
+   "name": "AMANA TAKAFUL LIFE PLC",
+   "reason": "median daily turnover Rs 0.10 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "AUTO.N0000",
+   "name": "THE AUTODROME PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BALA.N0000",
+   "name": "BALANGODA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.22 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BERU.N0000",
+   "name": "BERUWALA RESORTS PLC",
+   "reason": "median daily turnover Rs 0.43 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BFN.N0000",
+   "name": "JANASHAKTHI FINANCE PLC",
+   "reason": "median daily turnover Rs 0.06 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BLI.N0000",
+   "name": "BIMPUTH LANKA INVESTMENTS PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "BLUE.N0000",
+   "name": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "BLUE.X0000",
+   "name": "BLUE DIAMONDS JEWELLERY WORLDWIDE PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "BOC.D0000",
+   "name": "BANK OF CEYLON",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "BOPL.N0000",
+   "name": "BOGAWANTALAWA TEA ESTATES PLC",
+   "reason": "median daily turnover Rs 0.05 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BPPL.N0000",
+   "name": "B P P L HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.34 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "BREW.N0000",
+   "name": "CEYLON BEVERAGE HOLDINGS PLC",
+   "reason": "traded on 79% of sessions < 80%"
+  },
+  {
+   "symbol": "BRR.N0000",
+   "name": "BANSEI ROYAL RESORTS HIKKADUWA PLC",
+   "reason": "traded on 79% of sessions < 80%"
+  },
+  {
+   "symbol": "BUKI.N0000",
+   "name": "BUKIT DARAH PLC",
+   "reason": "median daily turnover Rs 0.18 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CABO.N0000",
+   "name": "CARGO BOAT DEVELOPMENT COMPANY PLC",
+   "reason": "median daily turnover Rs 0.13 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CALC.U0000",
+   "name": "CAL FIVE YEAR CLOSED END FUND (\u201cUnits\u201d)",
+   "reason": "not an ordinary share (fund units)"
+  },
+  {
+   "symbol": "CALF.N0000",
+   "name": "DIALOG FINANCE PLC",
+   "reason": "median daily turnover Rs 0.11 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CALI.U0000",
+   "name": "CAL FIVE YEAR OPTIMUM FUND (\u201cUnits\u201d)",
+   "reason": "not an ordinary share (fund units)"
+  },
+  {
+   "symbol": "CALU.U0000",
+   "name": "CAL THREE YEAR CLOSED END FUND (\u201cUnits\u201d)",
+   "reason": "not an ordinary share (fund units)"
+  },
+  {
+   "symbol": "CARE.N0000",
+   "name": "PRINTCARE  PLC",
+   "reason": "median daily turnover Rs 0.14 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CARE.R0000",
+   "name": "PRINTCARE  PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "CARG.N0000",
+   "name": "CARGILLS (CEYLON) PLC",
+   "reason": "median daily turnover Rs 0.43 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CARS.N0000",
+   "name": "CARSON CUMBERBATCH PLC",
+   "reason": "median daily turnover Rs 0.44 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CBCF.D0000",
+   "name": "CBC FINANCE PLC",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "CDB.N0000",
+   "name": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC",
+   "reason": "median daily turnover Rs 0.63 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CERA.N0000",
+   "name": "LANKA CERAMIC PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CFI.N0000",
+   "name": "COLOMBO FORT INVESTMENTS PLC",
+   "reason": "median daily turnover Rs 0.14 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CFLB.N0000",
+   "name": "THE COLOMBO FORT LAND & BUILDING PLC",
+   "reason": "median daily turnover Rs 0.08 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CHL.N0000",
+   "name": "CEYLON HOSPITALS PLC (DURDANS)",
+   "reason": "median daily turnover Rs 0.53 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CHL.X0000",
+   "name": "CEYLON HOSPITALS PLC (DURDANS)",
+   "reason": "median daily turnover Rs 0.15 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CHMX.N0000",
+   "name": "CHEMANEX PLC",
+   "reason": "median daily turnover Rs 0.14 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CHOT.N0000",
+   "name": "CEYLON HOTELS CORPORATION PLC",
+   "reason": "median daily turnover Rs 0.47 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CHOU.N0000",
+   "name": "CITY HOUSING & REAL ESTATE CO. PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "CINS.N0000",
+   "name": "CEYLINCO HOLDINGS PLC",
+   "reason": "traded on 78% of sessions < 80%"
+  },
+  {
+   "symbol": "CINS.X0000",
+   "name": "CEYLINCO HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.38 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CIT.N0000",
+   "name": "COLOMBO INVESTMENT TRUST PLC",
+   "reason": "median daily turnover Rs 0.09 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CITW.N0000",
+   "name": "WASKADUWA BEACH RESORT PLC",
+   "reason": "median daily turnover Rs 0.77 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "COCO.X0000",
+   "name": "RENUKA FOODS PLC",
+   "reason": "median daily turnover Rs 0.27 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "COF.U0000",
+   "name": "SENFIN SECURITIES LIMITED",
+   "reason": "not an ordinary share (fund units)"
+  },
+  {
+   "symbol": "COLO.N0000",
+   "name": "C M HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.27 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "COMD.N0000",
+   "name": "COMMERCIAL DEVELOPMENT COMPANY PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CONN.N0000",
+   "name": "HAYLEYS LEISURE  PLC",
+   "reason": "median daily turnover Rs 0.20 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CPRT.N0000",
+   "name": "KERNER HAUS GLOBAL SOLUTIONS PLC",
+   "reason": "median daily turnover Rs 0.44 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CSD.N0000",
+   "name": "SEYLAN DEVELOPMENTS PLC",
+   "reason": "median daily turnover Rs 0.28 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CSF.N0000",
+   "name": "NATION LANKA FINANCE PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "CTBL.N0000",
+   "name": "CEYLON TEA BROKERS PLC",
+   "reason": "median daily turnover Rs 0.46 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CTEA.N0000",
+   "name": "DILMAH CEYLON TEA COMPANY PLC",
+   "reason": "median daily turnover Rs 0.07 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CTHR.N0000",
+   "name": "C T HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.07 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CTLD.N0000",
+   "name": "C T LAND DEVELOPMENT PLC",
+   "reason": "median daily turnover Rs 0.15 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CWL.N0000",
+   "name": "CHRISSWORLD PLC",
+   "reason": "median daily turnover Rs 0.57 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "CWM.N0000",
+   "name": "C. W. MACKIE PLC",
+   "reason": "median daily turnover Rs 0.96 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "DPL.N0000",
+   "name": "DANKOTUWA PORCELAIN PLC",
+   "reason": "median daily turnover Rs 0.42 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ECL.N0000",
+   "name": "E-CHANNELLING PLC",
+   "reason": "median daily turnover Rs 0.11 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "EDEN.N0000",
+   "name": "EDEN HOTEL LANKA PLC",
+   "reason": "median daily turnover Rs 0.50 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ELPL.N0000",
+   "name": "ELPITIYA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.62 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "EMER.N0000",
+   "name": "EASTERN MERCHANTS PLC",
+   "reason": "median daily turnover Rs 0.60 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "EML.N0000",
+   "name": "E M L CONSULTANTS PLC",
+   "reason": "median daily turnover Rs 0.80 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ETWO.N0000",
+   "name": "EQUITY TWO PLC",
+   "reason": "median daily turnover Rs 0.14 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "EXT.N0000",
+   "name": "EXTERMINATORS PLC",
+   "reason": "median daily turnover Rs 0.71 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "FFL.D0000",
+   "name": "FINTREX FINANCE PLC",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "FVH.N0000",
+   "name": "FALCON VALLEY HYDRO LIMITED",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "GEST.N0000",
+   "name": "GESTETNER OF CEYLON PLC",
+   "reason": "median daily turnover Rs 0.39 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "GHLL.N0000",
+   "name": "GALADARI HOTELS (LANKA) PLC",
+   "reason": "median daily turnover Rs 0.53 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "GLAS.N0000",
+   "name": "PGP GLASS CEYLON PLC",
+   "reason": "median daily turnover Rs 0.89 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "GREG.N0000",
+   "name": "AMBEON HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.48 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "GUAR.N0000",
+   "name": "CEYLON GUARDIAN INVESTMENT TRUST PLC",
+   "reason": "median daily turnover Rs 0.69 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HAPU.N0000",
+   "name": "HAPUGASTENNE PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.02 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HARI.N0000",
+   "name": "HARISCHANDRA MILLS PLC",
+   "reason": "median daily turnover Rs 0.12 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HAYL.R0000",
+   "name": "HAYLEYS PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "HELA.N0000",
+   "name": "HELA APPAREL HOLDINGS PLC",
+   "reason": "traded on 53% of sessions < 80%"
+  },
+  {
+   "symbol": "HNBF.R0000",
+   "name": "HNB FINANCE PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "HNBF.R0001",
+   "name": "HNB FINANCE PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "HNBF.X0000",
+   "name": "HNB FINANCE PLC",
+   "reason": "median daily turnover Rs 0.84 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HOPL.N0000",
+   "name": "HORANA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.06 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HPFL.N0000",
+   "name": "LOTUS HYDRO POWER PLC",
+   "reason": "median daily turnover Rs 0.06 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HPL.N0000",
+   "name": "HATTON PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.43 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HPWR.N0000",
+   "name": "RESUS ENERGY PLC",
+   "reason": "median daily turnover Rs 0.67 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HSIG.N0000",
+   "name": "HOTEL SIGIRIYA PLC",
+   "reason": "median daily turnover Rs 0.17 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HUNA.N0000",
+   "name": "HUNAS HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.19 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "HUNT.N0000",
+   "name": "HUNTERS & COMPANY PLC",
+   "reason": "traded on 66% of sessions < 80%"
+  },
+  {
+   "symbol": "INME.N0000",
+   "name": "INSUREME INSURANCE BROKERS PLC",
+   "reason": "history 51 weeks < 52"
+  },
+  {
+   "symbol": "JKL.N0000",
+   "name": "JOHN KEELLS PLC",
+   "reason": "median daily turnover Rs 0.06 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "JXG.N0000",
+   "name": "JANASHAKTHI PLC",
+   "reason": "history 30 weeks < 52"
+  },
+  {
+   "symbol": "KAHA.N0000",
+   "name": "KAHAWATTE PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.08 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "KDL.N0000",
+   "name": "KELSEY DEVELOPMENTS PLC",
+   "reason": "history 0 weeks < 52"
+  },
+  {
+   "symbol": "KFP.N0000",
+   "name": "KEELLS FOOD PRODUCTS PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "KGAL.N0000",
+   "name": "KEGALLE PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.09 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "KHC.N0000",
+   "name": "THE KANDY HOTELS COMPANY (1938) PLC",
+   "reason": "median daily turnover Rs 0.16 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "KOTA.D0000",
+   "name": "KOTAGALA PLANTATIONS PLC",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "KVAL.N0000",
+   "name": "KELANI VALLEY PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.32 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LAMB.N0000",
+   "name": "KOTMALE HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.01 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LCEY.N0000",
+   "name": "LANKEM CEYLON PLC",
+   "reason": "median daily turnover Rs 0.18 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LDEV.N0000",
+   "name": "LANKEM DEVELOPMENTS PLC",
+   "reason": "median daily turnover Rs 0.22 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LGIL.N0000",
+   "name": "LOLC GENERAL INSURANCE PLC",
+   "reason": "median daily turnover Rs 0.20 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LGL.X0000",
+   "name": "LAUGFS GAS PLC",
+   "reason": "median daily turnover Rs 0.46 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LHCL.N0000",
+   "name": "THE LANKA HOSPITALS CORPORATION PLC",
+   "reason": "median daily turnover Rs 0.81 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LHL.N0000",
+   "name": "THE LIGHTHOUSE HOTEL PLC",
+   "reason": "median daily turnover Rs 0.03 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LION.N0000",
+   "name": "LION BREWERY CEYLON PLC",
+   "reason": "median daily turnover Rs 0.18 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LITE.N0000",
+   "name": "LAXAPANA PLC",
+   "reason": "median daily turnover Rs 0.22 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LPL.N0000",
+   "name": "LAUGFS POWER PLC",
+   "reason": "median daily turnover Rs 0.27 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LPL.X0000",
+   "name": "LAUGFS POWER PLC",
+   "reason": "median daily turnover Rs 0.11 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LPRT.N0000",
+   "name": "LAKE HOUSE PRINTERS AND PUBLISHERS PLC",
+   "reason": "median daily turnover Rs 0.03 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LVEF.R0000",
+   "name": "LVL ENERGY FUND PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "LVEN.N0000",
+   "name": "LANKA VENTURES PLC",
+   "reason": "excluded (conflict of interest)"
+  },
+  {
+   "symbol": "LWL.N0000",
+   "name": "LANKA WALLTILES PLC",
+   "reason": "median daily turnover Rs 1.00 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "LWL.R0000",
+   "name": "LANKA WALLTILES PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "MADU.N0000",
+   "name": "MADULSIMA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.10 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MAL.N0000",
+   "name": "MALWATTE VALLEY PLANTATIONS PLC",
+   "reason": "traded on 78% of sessions < 80%"
+  },
+  {
+   "symbol": "MAL.X0000",
+   "name": "MALWATTE VALLEY PLANTATIONS PLC",
+   "reason": "traded on 68% of sessions < 80%"
+  },
+  {
+   "symbol": "MARA.N0000",
+   "name": "MARAWILA RESORTS PLC",
+   "reason": "median daily turnover Rs 0.33 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MASK.N0000",
+   "name": "MASKELIYA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.28 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MBSL.P0000",
+   "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "reason": "not an ordinary share (preference share)"
+  },
+  {
+   "symbol": "MBSL.R0001",
+   "name": "MERCHANT BANK OF SRI LANKA & FINANCE PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "MCPL.N0000",
+   "name": "MAHAWELI COCONUT PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.11 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MDL.N0000",
+   "name": "MYLAND DEVELOPMENTS PLC",
+   "reason": "median daily turnover Rs 0.19 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MEL.N0000",
+   "name": "GREENTECH ENERGY PLC",
+   "reason": "median daily turnover Rs 0.44 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MERC.R0000",
+   "name": "MERCANTILE INVESTMENTS AND FINANCE PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "MHDL.N0000",
+   "name": "MILLENNIUM HOUSING DEVELOPERS PLC",
+   "reason": "median daily turnover Rs 0.45 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MIFL",
+   "name": "MAHINDRA IDEAL FINANCE PLC",
+   "reason": "not an ordinary share (not an ordinary share)"
+  },
+  {
+   "symbol": "MRH.N0000",
+   "name": "MAHAWELI REACH HOTELS PLC",
+   "reason": "median daily turnover Rs 0.01 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MSL.N0000",
+   "name": "MERCANTILE SHIPPING COMPANY PLC",
+   "reason": "median daily turnover Rs 0.13 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "MULL.N0000",
+   "name": "MULLER AND PHIPPS (CEYLON) PLC",
+   "reason": "median daily turnover Rs 0.68 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "NAVF.U0000",
+   "name": "NAMAL ACUITY VALUE FUND",
+   "reason": "not an ordinary share (fund units)"
+  },
+  {
+   "symbol": "NEH.N0000",
+   "name": "THE NUWARA ELIYA HOTELS COMPANY PLC",
+   "reason": "traded on 76% of sessions < 80%"
+  },
+  {
+   "symbol": "NTB.N0000",
+   "name": "NATIONS TRUST BANK PLC",
+   "reason": "excluded (conflict of interest)"
+  },
+  {
+   "symbol": "NTB.X0000",
+   "name": "NATIONS TRUST BANK PLC",
+   "reason": "median daily turnover Rs 0.03 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ODEL.N0000",
+   "name": "ODEL PLC",
+   "reason": "median daily turnover Rs 0.06 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "OFEQ.N0000",
+   "name": "OFFICE EQUIPMENT PLC",
+   "reason": "median daily turnover Rs 0.05 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "ONAL.N0000",
+   "name": "ON ALLY HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.08 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PACK.N0000",
+   "name": "EX-PACK CORRUGATED CARTONS PLC",
+   "reason": "median daily turnover Rs 0.65 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PALM.N0000",
+   "name": "PALM GARDEN HOTELS PLC",
+   "reason": "median daily turnover Rs 0.02 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PARA.N0000",
+   "name": "PARAGON CEYLON PLC",
+   "reason": "traded on 80% of sessions < 80%"
+  },
+  {
+   "symbol": "PEG.N0000",
+   "name": "PEGASUS HOTELS OF CEYLON PLC",
+   "reason": "median daily turnover Rs 0.03 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PHAR.N0000",
+   "name": "COLOMBO CITY HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.65 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PINS.N0000",
+   "name": "PEOPLE'S INSURANCE PLC",
+   "reason": "median daily turnover Rs 0.44 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "PMB.N0000",
+   "name": "PMF FINANCE PLC",
+   "reason": "median daily turnover Rs 0.44 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RCH.N0000",
+   "name": "RENUKA HOTELS PLC",
+   "reason": "median daily turnover Rs 0.07 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RENU.N0000",
+   "name": "RENUKA CITY HOTEL PLC",
+   "reason": "median daily turnover Rs 0.17 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "REXP.N0000",
+   "name": "RICHARD PIERIS EXPORTS PLC",
+   "reason": "median daily turnover Rs 0.32 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RFL.N0000",
+   "name": "RAMBODA FALLS PLC",
+   "reason": "median daily turnover Rs 0.08 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RGEM.N0000",
+   "name": "RADIANT GEMS INTERNATIONAL PLC",
+   "reason": "median daily turnover Rs 0.13 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RHL.X0000",
+   "name": "RENUKA HOLDINGS PLC",
+   "reason": "median daily turnover Rs 0.09 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RHTL.N0000",
+   "name": "THE FORTRESS RESORTS PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "RPBH.N0000",
+   "name": "ROYAL PALMS BEACH HOTELS PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SDB.N0000",
+   "name": "SANASA DEVELOPMENT BANK PLC",
+   "reason": "median daily turnover Rs 0.73 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SDF.N0000",
+   "name": "SARVODAYA DEVELOPMENT FINANCE PLC",
+   "reason": "median daily turnover Rs 0.40 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SEMB.X0000",
+   "name": "SMB FINANCE PLC",
+   "reason": "median daily turnover Rs 0.29 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SFCL.N0000",
+   "name": "SENKADAGALA FINANCE PLC",
+   "reason": "median daily turnover Rs 0.26 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SFIN.R0000",
+   "name": "SINGER FINANCE (LANKA) PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "SHL.W0000",
+   "name": "SOFTLOGIC HOLDINGS PLC",
+   "reason": "not an ordinary share (warrant)"
+  },
+  {
+   "symbol": "SHOT.N0000",
+   "name": "SERENDIB HOTELS PLC",
+   "reason": "median daily turnover Rs 0.13 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SHOT.X0000",
+   "name": "SERENDIB HOTELS PLC",
+   "reason": "median daily turnover Rs 0.09 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SIC.D0000",
+   "name": "SANASA LIFE INSURANCE COMPANY PLC",
+   "reason": "not an ordinary share (no equity prices (debt issuer))"
+  },
+  {
+   "symbol": "SIGV.N0000",
+   "name": "SIGIRIYA VILLAGE HOTELS PLC",
+   "reason": "median daily turnover Rs 0.32 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SIL.N0000",
+   "name": "SAMSON INTERNATIONAL PLC",
+   "reason": "median daily turnover Rs 0.56 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SING.N0000",
+   "name": "STANDARD CAPITAL PLC",
+   "reason": "traded on 37% of sessions < 80%"
+  },
+  {
+   "symbol": "SINH.N0000",
+   "name": "SINGHE HOSPITALS PLC",
+   "reason": "median daily turnover Rs 0.87 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SLFL",
+   "name": "SIYAPATHA FINANCE PLC",
+   "reason": "not an ordinary share (not an ordinary share)"
+  },
+  {
+   "symbol": "SLND.N0000",
+   "name": "SERENDIB LAND PLC",
+   "reason": "traded on 76% of sessions < 80%"
+  },
+  {
+   "symbol": "SMOT.N0000",
+   "name": "SATHOSA MOTORS PLC",
+   "reason": "median daily turnover Rs 0.50 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SOY.N0000",
+   "name": "CONVENIENCE  FOODS (LANKA )PLC",
+   "reason": "median daily turnover Rs 0.12 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "STAF.N0000",
+   "name": "DOLPHIN HOTELS PLC",
+   "reason": "median daily turnover Rs 0.55 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "SWAD.N0000",
+   "name": "SWADESHI INDUSTRIAL WORKS PLC",
+   "reason": "traded on 41% of sessions < 80%"
+  },
+  {
+   "symbol": "TAJ.N0000",
+   "name": "TAL LANKA HOTELS PLC",
+   "reason": "median daily turnover Rs 0.04 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TAJ.R0000",
+   "name": "TAL LANKA HOTELS PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "TANG.N0000",
+   "name": "TANGERINE BEACH HOTELS PLC",
+   "reason": "median daily turnover Rs 0.01 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TESS.N0000",
+   "name": "TESS AGRO PLC",
+   "reason": "median daily turnover Rs 0.45 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TESS.X0000",
+   "name": "TESS AGRO PLC",
+   "reason": "median daily turnover Rs 0.08 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TILE.N0000",
+   "name": "LANKA TILES PLC",
+   "reason": "median daily turnover Rs 0.73 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TPL.N0000",
+   "name": "TALAWAKELLE TEA ESTATES  PLC",
+   "reason": "median daily turnover Rs 0.39 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TRAN.N0000",
+   "name": "TRANS ASIA HOTELS PLC",
+   "reason": "median daily turnover Rs 0.02 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TSML.N0000",
+   "name": "TEA SMALLHOLDER FACTORIES PLC",
+   "reason": "median daily turnover Rs 0.11 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "TYRE.N0000",
+   "name": "KELANI TYRES PLC",
+   "reason": "median daily turnover Rs 0.79 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "UAL.N0000",
+   "name": "UNION ASSURANCE PLC",
+   "reason": "median daily turnover Rs 0.61 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "UBC.N0000",
+   "name": "UNION BANK OF COLOMBO PLC",
+   "reason": "median daily turnover Rs 0.63 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "UBC.R0000",
+   "name": "UNION BANK OF COLOMBO PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "UCAR.N0000",
+   "name": "UNION CHEMICALS LANKA PLC",
+   "reason": "median daily turnover Rs 0.16 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "UDPL.N0000",
+   "name": "UDAPUSSELLAWA PLANTATIONS PLC",
+   "reason": "median daily turnover Rs 0.05 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "VFIN.R0000",
+   "name": "VALLIBEL FINANCE PLC",
+   "reason": "not an ordinary share (rights)"
+  },
+  {
+   "symbol": "VLL.X0000",
+   "name": "VIDULLANKA PLC",
+   "reason": "median daily turnover Rs 0.17 mn < Rs 1.00 mn"
+  },
+  {
+   "symbol": "WLTH.N0000",
+   "name": "WEALTHTRUST SECURITIES PLC",
+   "reason": "history 45 weeks < 52"
+  }
+ ],
+ "needs_review": [
+  {
+   "id": "31382:COOP.N0000",
+   "symbol": "COOP.N0000",
+   "type": "cash_dividend",
+   "ex_date": "",
+   "amount_per_share": "0.05",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "no dated dividend record found: add ex_date when confirming",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20Dividend%20Disclosure%20Amended_22928640723600278.pdf",
+   "affects_holdings": true,
+   "missed": false
+  },
+  {
+   "id": "35997:VFIN.N0000",
+   "symbol": "VFIN.N0000",
+   "type": "rights",
+   "ex_date": "2026-03-27",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "8",
+   "factor": "",
+   "subscription_price": "72",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) new Ordinary Voting share for every Eight (08) existing Ordinary Voting shares he'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement%20to%20CSE_46311144186899941.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "33477:LCEY.N0000",
+   "symbol": "LCEY.N0000",
+   "type": "rights",
+   "ex_date": "2025-10-16",
+   "amount_per_share": "",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "70",
+   "status": "needs_review",
+   "note": "ratio read from text: '1:3'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/lcl366-09242025142031_32494949127701174.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "32466:SFIN.N0000",
+   "symbol": "SFIN.N0000",
+   "type": "rights",
+   "ex_date": "2025-09-01",
+   "amount_per_share": "",
+   "ratio_new": "6",
+   "ratio_held": "16",
+   "factor": "",
+   "subscription_price": "26.5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Six (06) New Ordinary Voting Shares for every Sixteen (16) existing Ordinary Voting Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Singer%20Finance%20%28Lanka%29%20PLC%20-Announcement%20-Rights%20Issue%20Dates_28267338103596207.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39304:SFIN.N0000",
+   "symbol": "SFIN.N0000",
+   "type": "rights",
+   "ex_date": "2026-10-16",
+   "amount_per_share": "",
+   "ratio_new": "8",
+   "ratio_held": "29",
+   "factor": "",
+   "subscription_price": "39.2",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Eight (8) New Ordinary Voting Shares for every Twenty Nine (29) existing Ordinary Voting S'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Singer%20Finance%20%28Lanka%29%20PLC%20-Rights%20Issue%20Dates_13120428806209786.pdf",
+   "affects_holdings": false,
+   "missed": true
+  },
+  {
+   "id": "36199:MERC.N0000",
+   "symbol": "MERC.N0000",
+   "type": "rights",
+   "ex_date": "2026-04-22",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "18",
+   "factor": "",
+   "subscription_price": "33",
+   "status": "needs_review",
+   "note": "ratio read from text: 'one (01) new ordinary share for every eighteen (18) existing ordinary shares held'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%20dates_47446986353691013.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "32539:DOCK.N0000",
+   "symbol": "DOCK.N0000",
+   "type": "rights",
+   "ex_date": "2025-09-10",
+   "amount_per_share": "",
+   "ratio_new": "9",
+   "ratio_held": "2",
+   "factor": "",
+   "subscription_price": "40",
+   "status": "needs_review",
+   "note": "ratio read from text: 'nine (9) new ordinary voting shares for every two (2) existing ordinary voting shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/11d%29CSE%20Announcement-RI%20timeline-11Aug2025-to%20CSE_28699970877945210.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "34271:DOCK.N0000",
+   "symbol": "DOCK.N0000",
+   "type": "rights",
+   "ex_date": "2025-12-05",
+   "amount_per_share": "",
+   "ratio_new": "9",
+   "ratio_held": "2",
+   "factor": "",
+   "subscription_price": "40",
+   "status": "needs_review",
+   "note": "ratio read from text: 'nine (9) new ordinary voting shares for every two (2) existing ordinary voting shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/07Nov2025-CSE%20Announcement%20%28RI%20dates%29-F_36298780603554308.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35051:SFCL.N0000",
+   "symbol": "SFCL.N0000",
+   "type": "rights",
+   "ex_date": "2026-01-20",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "20",
+   "factor": "",
+   "subscription_price": "240",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) new Ordinary Share for every Twenty (20) existing Ordinary Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20%28Rights%20Issue%20Dates%29_40807228884742259.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "33963:EBCR.N0000",
+   "symbol": "EBCR.N0000",
+   "type": "rights",
+   "ex_date": "2025-11-12",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "10",
+   "factor": "",
+   "subscription_price": "60",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) new Ordinary Share for every Ten (10) existing Ordinary Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/EBCPLC%20-%20Disclosure%20dated%2017.10.2025_34489412446584585.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "32857:WAPO.N0000",
+   "symbol": "WAPO.N0000",
+   "type": "scrip",
+   "ex_date": "2025-09-22",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "42.05405405",
+   "factor": "1.02377892",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "share-count check FAILED",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Market%20Announcement%20for%20Scrip%20Dividend_30081105140802539.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "32768:KOTA.N0000",
+   "symbol": "KOTA.N0000",
+   "type": "rights",
+   "ex_date": "2025-09-17",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "4",
+   "factor": "",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "ratio read from text: '1 new share for every 4 existing shares'; subscription price not found",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/KPPLC-%20Rights%20Issue%20Dates_29647303594731122.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35245:ACME.N0000",
+   "symbol": "ACME.N0000",
+   "type": "rights",
+   "ex_date": "2026-02-05",
+   "amount_per_share": "",
+   "ratio_new": "6",
+   "ratio_held": "1",
+   "factor": "",
+   "subscription_price": "2.5",
+   "status": "needs_review",
+   "note": "ratio read from text: '06 new ordinary shares for every 01 existing ordinary share'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/RA-20%20to%20CSE-Rights%20Issue%20of%20shares-25%20%2812.01.26%29_42069353788251595.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35217:MFPE.N0000",
+   "symbol": "MFPE.N0000",
+   "type": "rights",
+   "ex_date": "2026-02-02",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "10",
+   "factor": "",
+   "subscription_price": "9",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) new Ordinary Share for every Ten (10) existing issued Ordinary Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Letter%20to%20CSE%20-%2009.01.2025_41746542067129599.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "34575:TAP.N0000",
+   "symbol": "TAP.N0000",
+   "type": "cash_dividend",
+   "ex_date": "",
+   "amount_per_share": "1",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "no dated dividend record found: add ex_date when confirming",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20on%20Dividend%20-%20revised_38103910203938606.pdf",
+   "affects_holdings": true,
+   "missed": false
+  },
+  {
+   "id": "37897:AAF.N0000",
+   "symbol": "AAF.N0000",
+   "type": "rights",
+   "ex_date": "2026-07-31",
+   "amount_per_share": "",
+   "ratio_new": "4",
+   "ratio_held": "11",
+   "factor": "",
+   "subscription_price": "33.3",
+   "status": "needs_review",
+   "note": "ratio read from text: '04 (Four) new Ordinary Voting Shares will be provisionally allotted to every 11 (Eleven) O'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Disclosure-Rights%20issue_5922409743961601.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35419:CBNK.N0000",
+   "symbol": "CBNK.N0000",
+   "type": "rights",
+   "ex_date": "2026-02-23",
+   "amount_per_share": "",
+   "ratio_new": "14",
+   "ratio_held": "45",
+   "factor": "",
+   "subscription_price": "8.5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Fourteen (14) New Ordinary Shares for every Forty-Five (45) existing Ordinary Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/23.01.2026%20-%20Rights%20issue%202026_42955078816476031.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35920:HAYL.N0000",
+   "symbol": "HAYL.N0000",
+   "type": "rights",
+   "ex_date": "2026-03-18",
+   "amount_per_share": "",
+   "ratio_new": "3",
+   "ratio_held": "50",
+   "factor": "",
+   "subscription_price": "200",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Three (3) new Ordinary Voting Shares for every Fifty (50) existing Ordinary Voting Shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Hayleys%20PLC%20-%20Rights%20Issue%20%28Dates%29%20-%2026.02.2026%20sgd_45891024838432502.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "36197:LVEF.N0000",
+   "symbol": "LVEF.N0000",
+   "type": "rights",
+   "ex_date": "2026-04-22",
+   "amount_per_share": "",
+   "ratio_new": "3",
+   "ratio_held": "31",
+   "factor": "",
+   "subscription_price": "7.5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Three (03) new ordinary voting shares for every thirty one (31) ordinary voting shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/LVL%20-%20RI%20-%20Announcement%20-%20CSE%20%281%29_47445287005098943.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35715:KZOO.N0000",
+   "symbol": "KZOO.N0000",
+   "type": "rights",
+   "ex_date": "2026-03-04",
+   "amount_per_share": "",
+   "ratio_new": "2",
+   "ratio_held": "1",
+   "factor": "",
+   "subscription_price": "7",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Two (2) new Ordinary Voting Shares for every One (01) ordinary voting share'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CLE_RI_Disclosure_13022026_20260213_0001_44746328864154378.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "36348:ATL.N0000",
+   "symbol": "ATL.N0000",
+   "type": "rights",
+   "ex_date": "2026-04-17",
+   "amount_per_share": "",
+   "ratio_new": "3",
+   "ratio_held": "14",
+   "factor": "",
+   "subscription_price": "19",
+   "status": "needs_review",
+   "note": "ratio read from text: '03 Ordinary Voting share for every 14 existing Ordinary Voting shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Announcement%20-%20Dates%20to%20CSE_20260326_0001_48310802978913901.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35907:HNB.N0000",
+   "symbol": "HNB.N0000",
+   "type": "scrip",
+   "ex_date": "",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "107.29412199",
+   "factor": "1.00932018",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "no dated scrip record found: add ex_date when confirming",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Annoucement%20-%20Final%20Dividend%20for%20the%20financial%20year%20ended%2031.12.2025_45811315088505351.pdf",
+   "affects_holdings": true,
+   "missed": false
+  },
+  {
+   "id": "39027:CPRT.N0000",
+   "symbol": "CPRT.N0000",
+   "type": "rights",
+   "ex_date": "2026-10-05",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "4",
+   "factor": "",
+   "subscription_price": "40",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) New Ordinary Voting Share for every Four (04) existing Ordinary Voting Shares hel'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20Announcement%20-%20Rights%20Issue%20Dates_11733590680299175.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "36994:HNBF.N0000",
+   "symbol": "HNBF.N0000",
+   "type": "rights",
+   "ex_date": "2026-06-02",
+   "amount_per_share": "",
+   "ratio_new": "2",
+   "ratio_held": "9",
+   "factor": "",
+   "subscription_price": "5.5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Two (2) New Ordinary Voting Shares for every Nine (09) Existing Ordinary Voting Shares hel'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20Dates%20-%202026_1626983250008879.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "36994:HNBF.X0000",
+   "symbol": "HNBF.X0000",
+   "type": "rights",
+   "ex_date": "2026-06-02",
+   "amount_per_share": "",
+   "ratio_new": "2",
+   "ratio_held": "9",
+   "factor": "",
+   "subscription_price": "5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Two (2) New Ordinary Non-Voting Shares for every Nine (09) Existing Ordinary Non-Voting Sh'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Rights%20Issue%20Dates%20-%202026_1626983250008879.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "37302:MBSL.N0000",
+   "symbol": "MBSL.N0000",
+   "type": "rights",
+   "ex_date": "2026-07-07",
+   "amount_per_share": "",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "10",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Four new Preference Shares for existing 21 ordinary shares'",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2026.06.03-CSE%20Letter_3359355486620907.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "35907:HNB.X0000",
+   "symbol": "HNB.X0000",
+   "type": "scrip",
+   "ex_date": "",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "92.58825607",
+   "factor": "1.01080051",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "no dated scrip record found: add ex_date when confirming",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Annoucement%20-%20Final%20Dividend%20for%20the%20financial%20year%20ended%2031.12.2025_45811315088505351.pdf",
+   "affects_holdings": true,
+   "missed": false
+  },
+  {
+   "id": "39546:TAJ.N0000",
+   "symbol": "TAJ.N0000",
+   "type": "rights",
+   "ex_date": "2026-10-30",
+   "amount_per_share": "",
+   "ratio_new": "42",
+   "ratio_held": "108",
+   "factor": "",
+   "subscription_price": "28",
+   "status": "needs_review",
+   "note": "ratio read from text: '42 new ordinary voting shares for every 108 existing Ordinary Voting shares'; terms in announcement 37941",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/TAL%20Lanka%20-announcement%20-%20Rights%20Dates%20-%20SGD_14159547748724320.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39660:NTB.N0000",
+   "symbol": "NTB.N0000",
+   "type": "rights",
+   "ex_date": "2026-11-17",
+   "amount_per_share": "",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "ratio read from text: '0'; subscription price not found",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/11.%20NTB%20-%20Announcement%20of%20Rights%20Issue%20Dates_14928124992291641.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39660:NTB.X0000",
+   "symbol": "NTB.X0000",
+   "type": "rights",
+   "ex_date": "2026-11-17",
+   "amount_per_share": "",
+   "ratio_new": "3",
+   "ratio_held": "22",
+   "factor": "",
+   "subscription_price": "",
+   "status": "needs_review",
+   "note": "ratio read from text: '3 Ordinary Non-Voting Convertible shares for every 22 Ordinary Voting shares and /or Ordin'; subscription price not found",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/11.%20NTB%20-%20Announcement%20of%20Rights%20Issue%20Dates_14928124992291641.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39673:CRL.N0000",
+   "symbol": "CRL.N0000",
+   "type": "rights",
+   "ex_date": "2026-11-16",
+   "amount_per_share": "",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "2.5",
+   "status": "needs_review",
+   "note": "ratio read from text: 'Every 12 Ordinary Voting Shares, be provisionally allotted 5 new Ordinary Voting shares'; terms in announcement 39199",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20ANNOUNCEMENT%20FOR%20RIGHT%20ISSUE_14939066109246526.pdf",
+   "affects_holdings": false,
+   "missed": true
+  },
+  {
+   "id": "39800:CARE.N0000",
+   "symbol": "CARE.N0000",
+   "type": "rights",
+   "ex_date": "2026-11-17",
+   "amount_per_share": "",
+   "ratio_new": "19",
+   "ratio_held": "70",
+   "factor": "",
+   "subscription_price": "30",
+   "status": "needs_review",
+   "note": "ratio read from text: '19 new Ordinary Voting shares for every 70 Ordinary Voting shares'; terms in announcement 39156",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Final%20-%20CSE%20Announcement_20261028_0001_16056646723156638.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39864:UBC.N0000",
+   "symbol": "UBC.N0000",
+   "type": "rights",
+   "ex_date": "2026-12-04",
+   "amount_per_share": "",
+   "ratio_new": "",
+   "ratio_held": "",
+   "factor": "",
+   "subscription_price": "10.46",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One new share for every Sixteen'; terms in announcement 38774",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/03.11.2026%20UBC%20RIGHTS%20ISSUE%202026_16559348719798405.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "39922:WAPO.N0000",
+   "symbol": "WAPO.N0000",
+   "type": "rights",
+   "ex_date": "2026-11-23",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "1",
+   "factor": "",
+   "subscription_price": "16",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (01) new Ordinary Voting Share for every One (01) existing issued Ordinary voting shar'; terms in announcement 39511",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Right%20Issue%20-%20Dates%20Disclosure_16825690452703017.pdf",
+   "affects_holdings": false,
+   "missed": true
+  },
+  {
+   "id": "39940:LWL.N0000",
+   "symbol": "LWL.N0000",
+   "type": "rights",
+   "ex_date": "2026-12-03",
+   "amount_per_share": "",
+   "ratio_new": "8",
+   "ratio_held": "17",
+   "factor": "",
+   "subscription_price": "39",
+   "status": "needs_review",
+   "note": "ratio read from text: '8 new Ordinary Voting Shares for every 17 Ordinary Voting Shares held'; terms in announcement 39484",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/Annoucement_17082564365502538.pdf",
+   "affects_holdings": true,
+   "missed": false
+  },
+  {
+   "id": "39979:BERU.N0000",
+   "symbol": "BERU.N0000",
+   "type": "rights",
+   "ex_date": "2026-12-03",
+   "amount_per_share": "",
+   "ratio_new": "5",
+   "ratio_held": "11",
+   "factor": "",
+   "subscription_price": "1.25",
+   "status": "needs_review",
+   "note": "ratio read from text: 'To issue 5 new ordinary shares for every 11 existing issued ordinary shares'; terms in announcement 38139",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/12.11.2026%20-%20Rights%20Issue%20Dates_17350702030608131.pdf",
+   "affects_holdings": false,
+   "missed": false
+  },
+  {
+   "id": "40160:TAP.N0000",
+   "symbol": "TAP.N0000",
+   "type": "rights",
+   "ex_date": "2026-12-24",
+   "amount_per_share": "",
+   "ratio_new": "1",
+   "ratio_held": "10.22352863",
+   "factor": "",
+   "subscription_price": "32",
+   "status": "needs_review",
+   "note": "ratio read from text: 'One (1) new ordinary share for every ten decimal two two three five two eight six three (1'; terms in announcement 38064",
+   "source_url": "https://cdn.cse.lk/cmt/announcement_portal_prod/2.%20Ambeon%20Capital%20PLC_Rights%20Issue%20Dates_Market%20Announcement%20revised_18464155512144966.PDF",
+   "affects_holdings": true,
+   "missed": false
+  }
+ ],
+ "actions_used": 394,
+ "labels": {
+  "min_variance": "Minimum variance",
+  "risk_parity": "Risk parity",
+  "max_sharpe": "Maximum Sharpe",
+  "equal_weight": "Equal weight",
+  "market": "Market (ASPI)",
+  "my_book": "My book"
+ },
+ "weeks_available": 59,
+ "group_labels": {
+  "AKBARBROTHERS": "Akbar Brothers Pvt Ltd",
+  "AKPATHIRAGE": "Mr. A K Pathirage",
+  "AMBEONCONSOLIDATED": "AMBEON CONSOLIDATED (PRIVATE) LIMITED",
+  "ASHTHIHOLDINGS": "Ashthi Holdings (Private) Limited",
+  "AXIATAINVESTMENTSLABUAN": "Axiata Investments (Labuan) Limited",
+  "BANKOFCEYLONNO1": "Bank of Ceylon-No. 1",
+  "BGINVESTMENTS": "B G INVESTMENTS (PVT) LIMITED",
+  "BRITISHAMERICANTOBACCOINTERNATIONALHOLDINGSBV": "British American Tobacco International Holdings B.V.",
+  "CONSOLIDATEDTEAPLANTATIONS": "CONSOLIDATED TEA PLANTATIONS LIMITED",
+  "CULTUREFINANCIALHOLDINGS": "Culture Financial Holdings Ltd",
+  "EGNG": "MR. E.G. NG",
+  "EIGHTHWONDER": "EIGHTH WONDER",
+  "FIRSTCAPITAL": "First Capital Limited",
+  "GEORGESTEUARTANDCO": "GEORGE STEUART & CO LTD",
+  "GRAMANAN": "MR. G. RAMANAN *",
+  "GRAPHITKROPFMUHLGMBH": "GRAPHIT KROPFMUHL GMBH",
+  "GRPFERNANDO": "MR. G.R.P. FERNANDO",
+  "GTVGLOBALHOLDINGS": "G.T. V GLOBAL HOLDINGS (PRIVATE) LIMITED",
+  "HKJDHARMADASA": "Mr. H K J Dharmadasa",
+  "HNBINVESTMENTBANK": "HNB INVESTMENT BANK (PVT) LTD",
+  "HPDVHERATH": "MR. H.P.D.V. HERATH",
+  "ICONICTRUST": "Iconic Trust (Private) Limited",
+  "INDIANOILCORPORATIONINDIA": "Indian Oil Corporation Limited, India",
+  "ISHARACHINTHAKANANAYAKKARA": "Ishara Chinthaka Nanayakkara",
+  "JZHASSEN": "J.Z. Hassen",
+  "KDDPERERA": "Mr. K.D.D. Perera",
+  "LAMUREPINVESTMENTSAND04": "Lamurep Investments Limited & 04",
+  "LANKACOMMODITYBROKERS": "Lanka Commodity Brokers Limited",
+  "LANKACREDITANDBUSINESS": "Lanka Credit and Business Limited",
+  "LANKAOLEXCABLES": "Lanka Olex Cables (Private) Ltd",
+  "LAUGFSHOLDINGS": "LAUGFS HOLDINGS LTD",
+  "LISTED:ABL": "AMANA BANK PLC",
+  "LISTED:ALUM": "ALUMEX PLC",
+  "LISTED:ASHO": "LANKA ASHOK LEYLAND PLC",
+  "LISTED:ATL": "AMANA TAKAFUL  PLC",
+  "LISTED:BFL": "BAIRAHA FARMS PLC",
+  "LISTED:CDB": "CITIZENS DEVELOPMENT BUSINESS FINANCE PLC",
+  "LISTED:CFIN": "CENTRAL FINANCE COMPANY PLC",
+  "LISTED:COMB": "COMMERCIAL BANK OF CEYLON PLC",
+  "LISTED:COOP": "CO-OPERATIVE INSURANCE COMPANY PLC",
+  "LISTED:CTHR": "C T HOLDINGS PLC",
+  "LISTED:DFCC": "DFCC BANK PLC",
+  "LISTED:DIMO": "DIESEL & MOTOR ENGINEERING PLC",
+  "LISTED:HBS": "HSENID BUSINESS SOLUTIONS PLC",
+  "LISTED:HDFC": "HOUSING DEVELOPMENT FINANCE CORPORATION BANK OF SRI LANKA",
+  "LISTED:HHL": "HEMAS HOLDINGS PLC",
+  "LISTED:HNB": "HATTON NATIONAL BANK PLC",
+  "LISTED:HNBF": "HNB FINANCE PLC",
+  "LISTED:JAT": "JAT HOLDINGS PLC",
+  "LISTED:JETS": "JETWING SYMPHONY PLC",
+  "LISTED:JKH": "JOHN KEELLS HOLDINGS PLC",
+  "LISTED:KZOO": "CEYLON LAND & EQUITY PLC",
+  "LISTED:LALU": "LANKA ALUMINIUM INDUSTRIES PLC",
+  "LISTED:LLUB": "CHEVRON LUBRICANTS LANKA PLC",
+  "LISTED:MERC": "MERCANTILE INVESTMENTS AND FINANCE PLC",
+  "LISTED:NDB": "NATIONAL DEVELOPMENT BANK PLC",
+  "LISTED:PAP": "PANASIAN POWER PLC",
+  "LISTED:RHL": "RENUKA HOLDINGS PLC",
+  "LISTED:SAMP": "SAMPATH BANK PLC",
+  "LISTED:SEMB": "SMB FINANCE PLC",
+  "LISTED:SEYB": "SEYLAN BANK PLC",
+  "LISTED:SFIN": "SINGER FINANCE (LANKA) PLC",
+  "LISTED:SLTL": "SRI LANKA TELECOM PLC",
+  "LISTED:TJL": "TEEJAY LANKA PLC",
+  "LISTED:TKYO": "TOKYO CEMENT COMPANY (LANKA) PLC",
+  "LISTED:WAPO": "GALLE FACE CAPITAL PARTNERS PLC",
+  "LOLCCEYLONHOLDINGS": "LOLC Ceylon Holdings PLC",
+  "MADANAYAKEHAS": "MADANAYAKE H.A.S.",
+  "MAZAGONDOCKSHIPBUILDERS": "MAZAGON DOCK SHIPBUILDERS LIMITED",
+  "MILFORDEXPORTSCEYLON": "MILFORD EXPORTS (CEYLON) (PVT) LIMITED",
+  "MUTHOOTFINANCE": "MUTHOOT FINANCE LIMITED",
+  "PAINTSANDGENERALINDUSTRIES": "Paints & General Industries Limited",
+  "PEOPLESBANK": "PEOPLES' BANK",
+  "PRIMASINGAPORE": "Prima Limited, Singapore",
+  "PRIMELANDS": "Prime Lands (Pvt) Ltd",
+  "RAIGAMMARKETINGSERVICES": "RAIGAM MARKETING SERVICES (PVT) LTD",
+  "RENUKAENTERPRISES": "Renuka Enterprises (Private) Limited",
+  "RIYAZMSANGANI": "Mr. Riyaz M. Sangani",
+  "RKEPDESILVA": "Mr.R.K.E.P. de Silva",
+  "RPCPLANTATIONMANAGEMENTSERVICES": "RPC Plantation Management Services (Pvt) Ltd",
+  "RRTAKAHASHI": "Mrs. R.R. Takahashi",
+  "RUBBERINVESTMENTTRUST": "RUBBER INVESTMENT TRUST LTD",
+  "SCHAFFTERS": "Schaffters (Private) Limited",
+  "SENTHILVERLHOLDINGS": "Senthilverl Holdings (Pvt) Ltd",
+  "SHINGKWANINVESTMENTCO": "SHING KWAN INVESTMENT COMPANY LIMITED 1",
+  "SJSPERERA": "Mr. S J S Perera",
+  "SKYWORLDOVERSEASHOLDINGS": "Skyworld Overseas Holdings Limited",
+  "SUNSHINEWILMAR": "SUNSHINE WILMAR (PRIVATE) LIMITED",
+  "VALLIBELINVESTMENTS": "Vallibel Investments (Pvt) Limited",
+  "VALLIBELPOWER": "Vallibel Power Limited"
+ },
+ "stocks": [
+  {
+   "symbol": "AAF.N0000",
+   "sector": "Diversified Financials",
+   "group": "MUTHOOTFINANCE",
+   "er": 0.16888249825106116,
+   "vol": 0.3631503175826525,
+   "beta": 1.164708304184353,
+   "beta_current": 1.1588928607909383,
+   "beta_lag": 0.005815443393414508,
+   "amihud": 0.003331258703032158,
+   "median_turnover": 2136120.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.854448
+  },
+  {
+   "symbol": "AAIC.N0000",
+   "sector": "Insurance",
+   "group": "AKPATHIRAGE",
+   "er": 0.13392252234668298,
+   "vol": 0.35234618706607496,
+   "beta": 0.5820420391113827,
+   "beta_current": 0.8359157012746083,
+   "beta_lag": -0.25387366216322554,
+   "amihud": 0.0006172257273346603,
+   "median_turnover": 11081655.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.432662
+  },
+  {
+   "symbol": "ABL.N0000",
+   "sector": "Banks",
+   "group": "LISTED:ABL",
+   "er": 0.12892778520172793,
+   "vol": 0.30013963928837484,
+   "beta": 0.49879642002879865,
+   "beta_current": 0.7866677640908273,
+   "beta_lag": -0.28787134406202863,
+   "amihud": 0.002080900558258012,
+   "median_turnover": 1884224.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.75368968
+  },
+  {
+   "symbol": "ACL.N0000",
+   "sector": "Capital Goods",
+   "group": "MADANAYAKEHAS",
+   "er": 0.19056128280876794,
+   "vol": 0.36387741697720327,
+   "beta": 1.526021380146132,
+   "beta_current": 1.4838838166889199,
+   "beta_lag": 0.04213756345721201,
+   "amihud": 0.0001886185614966854,
+   "median_turnover": 27524070.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 11.009628
+  },
+  {
+   "symbol": "ACME.N0000",
+   "sector": "Materials",
+   "group": "SENTHILVERLHOLDINGS",
+   "er": 0.307755502625379,
+   "vol": 1.2350688763328659,
+   "beta": 3.4792583770896504,
+   "beta_current": 2.620379829314539,
+   "beta_lag": 0.8588785477751113,
+   "amihud": 0.006335812722298679,
+   "median_turnover": 2766809.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.1067238
+  },
+  {
+   "symbol": "AEL.N0000",
+   "sector": "Capital Goods",
+   "group": "SJSPERERA",
+   "er": 0.16375818003244857,
+   "vol": 0.32030595545605545,
+   "beta": 1.0793030005408097,
+   "beta_current": 1.0819347522197247,
+   "beta_lag": -0.002631751678914997,
+   "amihud": 0.00017599710566326655,
+   "median_turnover": 28080018.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 11.2320074
+  },
+  {
+   "symbol": "AGST.N0000",
+   "sector": "Materials",
+   "group": "ISHARACHINTHAKANANAYAKKARA",
+   "er": 0.18685912479965594,
+   "vol": 0.48126768723213864,
+   "beta": 1.464318746660932,
+   "beta_current": 1.3718474426939389,
+   "beta_lag": 0.0924713039669932,
+   "amihud": 0.0018766672652640636,
+   "median_turnover": 3660269.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.4641076800000001
+  },
+  {
+   "symbol": "AHUN.N0000",
+   "sector": "Consumer Services",
+   "group": "MILFORDEXPORTSCEYLON",
+   "er": 0.1799082049755558,
+   "vol": 0.3431410247900161,
+   "beta": 1.3484700829259297,
+   "beta_current": 1.163911112976609,
+   "beta_lag": 0.1845589699493206,
+   "amihud": 0.0021585191564334333,
+   "median_turnover": 1955318.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7821272000000001
+  },
+  {
+   "symbol": "ALLI.N0000",
+   "sector": "Diversified Financials",
+   "group": "RKEPDESILVA",
+   "er": 0.15257280136311335,
+   "vol": 0.29778996347098935,
+   "beta": 0.8928800227185559,
+   "beta_current": 0.837801893637248,
+   "beta_lag": 0.05507812908130792,
+   "amihud": 0.004528074031528133,
+   "median_turnover": 1093459.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4373838
+  },
+  {
+   "symbol": "ALUM.N0000",
+   "sector": "Materials",
+   "group": "LISTED:ALUM",
+   "er": 0.171095572357441,
+   "vol": 0.353284632490025,
+   "beta": 1.2015928726240168,
+   "beta_current": 1.2457421466261736,
+   "beta_lag": -0.04414927400215672,
+   "amihud": 0.0021063593154075533,
+   "median_turnover": 2460217.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.984087
+  },
+  {
+   "symbol": "AMSL.N0000",
+   "sector": "Health Care Equipment & Services",
+   "group": "AKPATHIRAGE",
+   "er": 0.22595061364171376,
+   "vol": 0.7615385016583653,
+   "beta": 2.1158435606952293,
+   "beta_current": 1.8602213628196187,
+   "beta_lag": 0.2556221978756106,
+   "amihud": 0.005393663023339785,
+   "median_turnover": 1589778.9,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.63591156
+  },
+  {
+   "symbol": "APLA.N0000",
+   "sector": "Materials",
+   "group": "MADANAYAKEHAS",
+   "er": 0.16765809869927,
+   "vol": 0.39343812190977034,
+   "beta": 1.1443016449878336,
+   "beta_current": 1.2193722122368045,
+   "beta_lag": -0.07507056724897081,
+   "amihud": 0.0026832434680908574,
+   "median_turnover": 2286144.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.9144576
+  },
+  {
+   "symbol": "ASCO.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "EIGHTHWONDER",
+   "er": 0.23349987081208842,
+   "vol": 0.5149689931999701,
+   "beta": 2.2416645135348072,
+   "beta_current": 2.2528711131820947,
+   "beta_lag": -0.011206599647287383,
+   "amihud": 0.0013334386855556682,
+   "median_turnover": 8018621.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.2074484800000005
+  },
+  {
+   "symbol": "ASHO.N0000",
+   "sector": "Capital Goods",
+   "group": "LISTED:ASHO",
+   "er": 0.21136564411276962,
+   "vol": 0.45967500419251844,
+   "beta": 1.872760735212827,
+   "beta_current": 2.035738261196581,
+   "beta_lag": -0.16297752598375403,
+   "amihud": 0.00622179833221015,
+   "median_turnover": 1237179.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4948716
+  },
+  {
+   "symbol": "ASIR.N0000",
+   "sector": "Health Care Equipment & Services",
+   "group": "AKPATHIRAGE",
+   "er": 0.2132078464881029,
+   "vol": 0.48134662824289454,
+   "beta": 1.9034641081350483,
+   "beta_current": 1.6997202807347074,
+   "beta_lag": 0.20374382740034097,
+   "amihud": 0.0028977722195639155,
+   "median_turnover": 2667477.9,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.06699116
+  },
+  {
+   "symbol": "ASIY.N0000",
+   "sector": "Diversified Financials",
+   "group": "LANKACOMMODITYBROKERS",
+   "er": 0.19777259650072698,
+   "vol": 0.6381694008406232,
+   "beta": 1.6462099416787828,
+   "beta_current": 1.890972829059002,
+   "beta_lag": -0.24476288738021917,
+   "amihud": 0.0024937499858113895,
+   "median_turnover": 4347037.4,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.7388149600000002
+  },
+  {
+   "symbol": "ASPH.N0000",
+   "sector": "Materials",
+   "group": "GRAMANAN",
+   "er": 0.20530369675106858,
+   "vol": 0.9090669288205502,
+   "beta": 1.771728279184476,
+   "beta_current": 0.7504526451968734,
+   "beta_lag": 1.0212756339876026,
+   "amihud": 0.012730457147325505,
+   "median_turnover": 1213647.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.485459
+  },
+  {
+   "symbol": "ATL.N0000",
+   "sector": "Insurance",
+   "group": "LISTED:ATL",
+   "er": 0.15382564244236224,
+   "vol": 0.38612312647988134,
+   "beta": 0.9137607073727042,
+   "beta_current": 0.9059751183364037,
+   "beta_lag": 0.007785589036300533,
+   "amihud": 0.005590274486031412,
+   "median_turnover": 1134120.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.453648
+  },
+  {
+   "symbol": "BFL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "LISTED:BFL",
+   "er": 0.16634487465311976,
+   "vol": 0.40393267937457666,
+   "beta": 1.122414577551996,
+   "beta_current": 1.4369696649921704,
+   "beta_lag": -0.3145550874401743,
+   "amihud": 0.0009962010760370503,
+   "median_turnover": 6530925.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.6123702
+  },
+  {
+   "symbol": "BIL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "ISHARACHINTHAKANANAYAKKARA",
+   "er": 0.15736668326959208,
+   "vol": 0.3138125813941692,
+   "beta": 0.9727780544932015,
+   "beta_current": 0.9892704136828264,
+   "beta_lag": -0.016492359189624932,
+   "amihud": 0.0003874432576086365,
+   "median_turnover": 11908160.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.763264
+  },
+  {
+   "symbol": "BOGA.N0000",
+   "sector": "Materials",
+   "group": "GRAPHITKROPFMUHLGMBH",
+   "er": 0.17808430838108555,
+   "vol": 0.5351545149926443,
+   "beta": 1.3180718063514258,
+   "beta_current": 1.5952305570070573,
+   "beta_lag": -0.27715875065563145,
+   "amihud": 0.0032159246154134565,
+   "median_turnover": 2284672.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.913869
+  },
+  {
+   "symbol": "BRWN.N0000",
+   "sector": "Capital Goods",
+   "group": "ISHARACHINTHAKANANAYAKKARA",
+   "er": 0.17264343911219365,
+   "vol": 0.38254811795321325,
+   "beta": 1.2273906518698943,
+   "beta_current": 1.1411509754059672,
+   "beta_lag": 0.08623967646392701,
+   "amihud": 0.003493379647184803,
+   "median_turnover": 1584081.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.6336324
+  },
+  {
+   "symbol": "CALH.N0000",
+   "sector": "Diversified Financials",
+   "group": "ASHTHIHOLDINGS",
+   "er": 0.1731281802164653,
+   "vol": 0.32456724851081453,
+   "beta": 1.235469670274422,
+   "beta_current": 1.0846881300000824,
+   "beta_lag": 0.15078154027433957,
+   "amihud": 0.00320551527586204,
+   "median_turnover": 1976749.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7906998
+  },
+  {
+   "symbol": "CALT.N0000",
+   "sector": "Diversified Financials",
+   "group": "ASHTHIHOLDINGS",
+   "er": 0.14091028167123915,
+   "vol": 0.35875228476755044,
+   "beta": 0.6985046945206521,
+   "beta_current": 0.60022970275073,
+   "beta_lag": 0.09827499176992219,
+   "amihud": 0.001923160685050765,
+   "median_turnover": 2130223.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.8520895199999999
+  },
+  {
+   "symbol": "CBNK.N0000",
+   "sector": "Banks",
+   "group": "LISTED:CTHR",
+   "er": 0.12217990500839718,
+   "vol": 0.262084804258275,
+   "beta": 0.3863317501399528,
+   "beta_current": 0.4607411353439155,
+   "beta_lag": -0.07440938520396269,
+   "amihud": 0.0010805795239084983,
+   "median_turnover": 3393348.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.3573392000000002
+  },
+  {
+   "symbol": "CCS.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "LISTED:JKH",
+   "er": 0.13344036760272698,
+   "vol": 0.3223382390972841,
+   "beta": 0.5740061267121161,
+   "beta_current": 0.910781735366732,
+   "beta_lag": -0.33677560865461587,
+   "amihud": 0.0004559555389614881,
+   "median_turnover": 13030980.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 5.212392
+  },
+  {
+   "symbol": "CDB.X0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:CDB",
+   "er": 0.15520141611067345,
+   "vol": 0.3392959446085443,
+   "beta": 0.9366902685112244,
+   "beta_current": 0.9958410412437186,
+   "beta_lag": -0.05915077273249426,
+   "amihud": 0.0024977067233017893,
+   "median_turnover": 1875643.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.75025752
+  },
+  {
+   "symbol": "CFIN.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:CFIN",
+   "er": 0.18037558303924672,
+   "vol": 0.3304885891295882,
+   "beta": 1.3562597173207787,
+   "beta_current": 1.2012499560194692,
+   "beta_lag": 0.1550097613013095,
+   "amihud": 0.0007368669278734282,
+   "median_turnover": 5605850.25,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.2423401
+  },
+  {
+   "symbol": "CFVF.N0000",
+   "sector": "Diversified Financials",
+   "group": "SCHAFFTERS",
+   "er": 0.1991087467752799,
+   "vol": 0.40255364042711583,
+   "beta": 1.6684791129213317,
+   "beta_current": 1.7370629928402272,
+   "beta_lag": -0.06858387991889564,
+   "amihud": 0.0029891101810822955,
+   "median_turnover": 2600404.4,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.04016176
+  },
+  {
+   "symbol": "CIC.N0000",
+   "sector": "Materials",
+   "group": "PAINTSANDGENERALINDUSTRIES",
+   "er": 0.17674649623013666,
+   "vol": 0.331520247651439,
+   "beta": 1.2957749371689444,
+   "beta_current": 1.231805839756864,
+   "beta_lag": 0.06396909741208046,
+   "amihud": 0.00043528940583371803,
+   "median_turnover": 10922580.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.3690323200000005
+  },
+  {
+   "symbol": "CIC.X0000",
+   "sector": "Materials",
+   "group": "PAINTSANDGENERALINDUSTRIES",
+   "er": 0.1679165848133787,
+   "vol": 0.34843931354833013,
+   "beta": 1.148609746889645,
+   "beta_current": 1.2464677142618974,
+   "beta_lag": -0.09785796737225248,
+   "amihud": 0.0005523906260436465,
+   "median_turnover": 9659540.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.863816
+  },
+  {
+   "symbol": "CIND.N0000",
+   "sector": "Capital Goods",
+   "group": "LISTED:CFIN",
+   "er": 0.172922283428937,
+   "vol": 0.34029871511315657,
+   "beta": 1.2320380571489502,
+   "beta_current": 1.2659974771988312,
+   "beta_lag": -0.03395942004988098,
+   "amihud": 0.002284247568371908,
+   "median_turnover": 2317250.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.9269
+  },
+  {
+   "symbol": "CINV.N0000",
+   "sector": "Diversified Financials",
+   "group": "RUBBERINVESTMENTTRUST",
+   "er": 0.15952319262283798,
+   "vol": 0.3662293154742835,
+   "beta": 1.0087198770472998,
+   "beta_current": 1.3316815332221887,
+   "beta_lag": -0.32296165617488903,
+   "amihud": 0.00721055612414039,
+   "median_turnover": 1064254.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4257018
+  },
+  {
+   "symbol": "CITH.N0000",
+   "sector": "Consumer Services",
+   "group": "GEORGESTEUARTANDCO",
+   "er": 0.2396844783557467,
+   "vol": 0.6503234325736953,
+   "beta": 2.3447413059291113,
+   "beta_current": 2.1998602876552598,
+   "beta_lag": 0.1448810182738516,
+   "amihud": 0.003619879121745504,
+   "median_turnover": 3047220.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.218888
+  },
+  {
+   "symbol": "CLND.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "EGNG",
+   "er": 0.1856093600643432,
+   "vol": 0.44881799657550914,
+   "beta": 1.4434893344057202,
+   "beta_current": 1.3971261579147898,
+   "beta_lag": 0.046363176490930434,
+   "amihud": 0.0020618061732718884,
+   "median_turnover": 4107719.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.6430876
+  },
+  {
+   "symbol": "COCO.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "RENUKAENTERPRISES",
+   "er": 0.18351946237056,
+   "vol": 0.49694867436959483,
+   "beta": 1.4086577061759997,
+   "beta_current": 1.6386022408720895,
+   "beta_lag": -0.2299445346960899,
+   "amihud": 0.004593580917783915,
+   "median_turnover": 2466692.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.9866770800000001
+  },
+  {
+   "symbol": "COCR.N0000",
+   "sector": "Diversified Financials",
+   "group": "BGINVESTMENTS",
+   "er": 0.15316966241117863,
+   "vol": 0.3695282680587585,
+   "beta": 0.9028277068529769,
+   "beta_current": 1.26596363894577,
+   "beta_lag": -0.3631359320927931,
+   "amihud": 0.0006024412570937842,
+   "median_turnover": 12347468.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.9389872
+  },
+  {
+   "symbol": "COMB.N0000",
+   "sector": "Banks",
+   "group": "LISTED:COMB",
+   "er": 0.16798891376469002,
+   "vol": 0.3120092355370746,
+   "beta": 1.1498152294115003,
+   "beta_current": 1.168306079652158,
+   "beta_lag": -0.018490850240657695,
+   "amihud": 5.135046778439661e-05,
+   "median_turnover": 50434221.75,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 20.173688700000003
+  },
+  {
+   "symbol": "COMB.X0000",
+   "sector": "Banks",
+   "group": "LISTED:COMB",
+   "er": 0.14089349846437338,
+   "vol": 0.2925305267281108,
+   "beta": 0.698224974406223,
+   "beta_current": 0.9023479071563614,
+   "beta_lag": -0.20412293275013832,
+   "amihud": 0.0004404507685782334,
+   "median_turnover": 7553899.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.0215596
+  },
+  {
+   "symbol": "COOP.N0000",
+   "sector": "Insurance",
+   "group": "LISTED:COOP",
+   "er": 0.16051371145180027,
+   "vol": 0.45587072798937683,
+   "beta": 1.025228524196671,
+   "beta_current": 1.5578402613124356,
+   "beta_lag": -0.5326117371157646,
+   "amihud": 0.0022211980113058514,
+   "median_turnover": 2827090.1,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.13083604
+  },
+  {
+   "symbol": "CRL.N0000",
+   "sector": "Diversified Financials",
+   "group": "AKPATHIRAGE",
+   "er": 0.19253113448165593,
+   "vol": 0.6412426745095313,
+   "beta": 1.5588522413609323,
+   "beta_current": 2.125933556284921,
+   "beta_lag": -0.5670813149239888,
+   "amihud": 0.006120451570550667,
+   "median_turnover": 1886749.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7546996800000001
+  },
+  {
+   "symbol": "CSLK.N0000",
+   "sector": "Capital Goods",
+   "group": "MADANAYAKEHAS",
+   "er": 0.17071826285592115,
+   "vol": 0.34486886821053914,
+   "beta": 1.1953043809320192,
+   "beta_current": 0.983416035481496,
+   "beta_lag": 0.21188834545052312,
+   "amihud": 0.002317240945543538,
+   "median_turnover": 2932562.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.17302512
+  },
+  {
+   "symbol": "CTC.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "BRITISHAMERICANTOBACCOINTERNATIONALHOLDINGSBV",
+   "er": 0.10921259767206716,
+   "vol": 0.23743214859276252,
+   "beta": 0.17020996120111923,
+   "beta_current": 0.17069807236381998,
+   "beta_lag": -0.0004881111627007622,
+   "amihud": 0.00041994176829660354,
+   "median_turnover": 2579032.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.031613
+  },
+  {
+   "symbol": "DFCC.N0000",
+   "sector": "Banks",
+   "group": "LISTED:DFCC",
+   "er": 0.16781836111573784,
+   "vol": 0.3370668410201088,
+   "beta": 1.1469726852622975,
+   "beta_current": 1.2632173301604663,
+   "beta_lag": -0.11624464489816888,
+   "amihud": 0.00039932391219447326,
+   "median_turnover": 11525125.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.61005
+  },
+  {
+   "symbol": "DIAL.N0000",
+   "sector": "Telecommunication Services",
+   "group": "AXIATAINVESTMENTSLABUAN",
+   "er": 0.16806195384791212,
+   "vol": 0.35210957589401415,
+   "beta": 1.1510325641318688,
+   "beta_current": 1.0974424720316143,
+   "beta_lag": 0.053590092100254595,
+   "amihud": 0.00020381686324452326,
+   "median_turnover": 26183324.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 10.473329880000001
+  },
+  {
+   "symbol": "DIMO.N0000",
+   "sector": "Retailing",
+   "group": "LISTED:DIMO",
+   "er": 0.16572902648222185,
+   "vol": 0.3735075005001716,
+   "beta": 1.112150441370364,
+   "beta_current": 1.1450326582674593,
+   "beta_lag": -0.032882216897095314,
+   "amihud": 0.004464183672286895,
+   "median_turnover": 1093863.25,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4375453
+  },
+  {
+   "symbol": "DIPD.N0000",
+   "sector": "Materials",
+   "group": "KDDPERERA",
+   "er": 0.18654792854923985,
+   "vol": 0.343864675634393,
+   "beta": 1.459132142487331,
+   "beta_current": 1.2358551648476839,
+   "beta_lag": 0.22327697763964713,
+   "amihud": 0.00041203251577120466,
+   "median_turnover": 10854281.4,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.341712560000001
+  },
+  {
+   "symbol": "DIST.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "MILFORDEXPORTSCEYLON",
+   "er": 0.1386791356515818,
+   "vol": 0.3009121440847702,
+   "beta": 0.6613189275263631,
+   "beta_current": 0.7690568598407533,
+   "beta_lag": -0.10773793231439016,
+   "amihud": 0.0011134362796240192,
+   "median_turnover": 3549490.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.4197962800000004
+  },
+  {
+   "symbol": "DOCK.N0000",
+   "sector": "Capital Goods",
+   "group": "MAZAGONDOCKSHIPBUILDERS",
+   "er": 0.16845977018841984,
+   "vol": 0.7857715304161026,
+   "beta": 1.1576628364736643,
+   "beta_current": 1.619450739593725,
+   "beta_lag": -0.4617879031200608,
+   "amihud": 0.00033853402971620837,
+   "median_turnover": 29312685.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 11.725074
+  },
+  {
+   "symbol": "EAST.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "KDDPERERA",
+   "er": 0.15081504103006485,
+   "vol": 0.3935877769690023,
+   "beta": 0.8635840171677474,
+   "beta_current": 0.988332041293962,
+   "beta_lag": -0.12474802412621463,
+   "amihud": 0.007611766895257641,
+   "median_turnover": 1792912.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7171648
+  },
+  {
+   "symbol": "EBCR.N0000",
+   "sector": "Capital Goods",
+   "group": "SENTHILVERLHOLDINGS",
+   "er": 0.1818328003136212,
+   "vol": 0.3661439350824558,
+   "beta": 1.3805466718936867,
+   "beta_current": 1.3736854037687953,
+   "beta_lag": 0.006861268124891334,
+   "amihud": 0.0030799906792015113,
+   "median_turnover": 1458919.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.5835676
+  },
+  {
+   "symbol": "FCT.N0000",
+   "sector": "Diversified Financials",
+   "group": "FIRSTCAPITAL",
+   "er": 0.15544325408163157,
+   "vol": 0.35598718084724507,
+   "beta": 0.9407209013605263,
+   "beta_current": 1.0666809040954637,
+   "beta_lag": -0.12596000273493732,
+   "amihud": 0.0038952877531506034,
+   "median_turnover": 1130069.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.45202768
+  },
+  {
+   "symbol": "GRAN.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "PRIMASINGAPORE",
+   "er": 0.18524578741958378,
+   "vol": 0.363786467192984,
+   "beta": 1.4374297903263964,
+   "beta_current": 1.329757525488083,
+   "beta_lag": 0.10767226483831342,
+   "amihud": 0.0011361178424870112,
+   "median_turnover": 3958185.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.583274
+  },
+  {
+   "symbol": "HASU.N0000",
+   "sector": "Insurance",
+   "group": "LISTED:HNB",
+   "er": 0.13145135562632665,
+   "vol": 0.356513235304811,
+   "beta": 0.5408559271054441,
+   "beta_current": 0.7023428425262339,
+   "beta_lag": -0.16148691542078986,
+   "amihud": 0.0027350481576765857,
+   "median_turnover": 2264748.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.9058994
+  },
+  {
+   "symbol": "HAYC.N0000",
+   "sector": "Materials",
+   "group": "KDDPERERA",
+   "er": 0.17436311036351307,
+   "vol": 0.347773327900478,
+   "beta": 1.2560518393918845,
+   "beta_current": 0.9452667651788397,
+   "beta_lag": 0.3107850742130448,
+   "amihud": 0.0004378851914391905,
+   "median_turnover": 15239848.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 6.0959392
+  },
+  {
+   "symbol": "HAYL.N0000",
+   "sector": "Capital Goods",
+   "group": "KDDPERERA",
+   "er": 0.17298642951231052,
+   "vol": 0.34272358756325133,
+   "beta": 1.233107158538509,
+   "beta_current": 1.0894292797289653,
+   "beta_lag": 0.14367787880954366,
+   "amihud": 0.00016026967017025167,
+   "median_turnover": 19320665.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 7.728266
+  },
+  {
+   "symbol": "HBS.N0000",
+   "sector": "Software & Services",
+   "group": "LISTED:HBS",
+   "er": 0.19479718158644166,
+   "vol": 0.4268718380084642,
+   "beta": 1.5966196931073608,
+   "beta_current": 1.3545729363382373,
+   "beta_lag": 0.2420467567691236,
+   "amihud": 0.002623443542739586,
+   "median_turnover": 5415340.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.166136
+  },
+  {
+   "symbol": "HDFC.N0000",
+   "sector": "Banks",
+   "group": "LISTED:HDFC",
+   "er": 0.2119111466296983,
+   "vol": 0.5338430110061709,
+   "beta": 1.881852443828305,
+   "beta_current": 1.756027340114289,
+   "beta_lag": 0.12582510371401623,
+   "amihud": 0.005377778087540493,
+   "median_turnover": 1891584.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.75663388
+  },
+  {
+   "symbol": "HEXP.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "group": "KDDPERERA",
+   "er": 0.2056711397035597,
+   "vol": 0.5510448530719155,
+   "beta": 1.7778523283926617,
+   "beta_current": 1.6706036861530993,
+   "beta_lag": 0.10724864223956236,
+   "amihud": 0.004176574677692156,
+   "median_turnover": 2900436.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.1601744000000003
+  },
+  {
+   "symbol": "HHL.N0000",
+   "sector": "Capital Goods",
+   "group": "LISTED:HHL",
+   "er": 0.15945484910108287,
+   "vol": 0.3034622216409347,
+   "beta": 1.0075808183513812,
+   "beta_current": 1.0626957257571834,
+   "beta_lag": -0.05511490740580209,
+   "amihud": 0.00018719530339583658,
+   "median_turnover": 18991698.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 7.5966792
+  },
+  {
+   "symbol": "HNB.N0000",
+   "sector": "Banks",
+   "group": "LISTED:HNB",
+   "er": 0.14978869739933348,
+   "vol": 0.2822861720317031,
+   "beta": 0.8464782899888915,
+   "beta_current": 0.8877790130145795,
+   "beta_lag": -0.04130072302568802,
+   "amihud": 7.796205862836111e-05,
+   "median_turnover": 32109082.75,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 12.843633100000002
+  },
+  {
+   "symbol": "HNB.X0000",
+   "sector": "Banks",
+   "group": "LISTED:HNB",
+   "er": 0.17758788266617745,
+   "vol": 0.3254983855905304,
+   "beta": 1.3097980444362909,
+   "beta_current": 1.2634119013259022,
+   "beta_lag": 0.04638614311038861,
+   "amihud": 0.0002462029237260106,
+   "median_turnover": 24629277.25,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 9.8517109
+  },
+  {
+   "symbol": "HNBF.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:HNBF",
+   "er": 0.15335128669194387,
+   "vol": 0.4579886712062438,
+   "beta": 0.9058547781990646,
+   "beta_current": 1.417802527031951,
+   "beta_lag": -0.5119477488328864,
+   "amihud": 0.0009832654950671972,
+   "median_turnover": 8514333.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.4057333200000004
+  },
+  {
+   "symbol": "HVA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "GEORGESTEUARTANDCO",
+   "er": 0.10105585974844297,
+   "vol": 0.8058582990541697,
+   "beta": 0.03426432914071609,
+   "beta_current": 1.388993553143206,
+   "beta_lag": -1.35472922400249,
+   "amihud": 0.008457929411633723,
+   "median_turnover": 1816798.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7267194
+  },
+  {
+   "symbol": "JAT.N0000",
+   "sector": "Materials",
+   "group": "LISTED:JAT",
+   "er": 0.1727743881470462,
+   "vol": 0.3696046268728685,
+   "beta": 1.2295731357841038,
+   "beta_current": 1.2848924958681476,
+   "beta_lag": -0.055319360084043784,
+   "amihud": 0.0011384430662099668,
+   "median_turnover": 5269047.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.10761908
+  },
+  {
+   "symbol": "JETS.N0000",
+   "sector": "Consumer Services",
+   "group": "LISTED:JETS",
+   "er": 0.15713677809679194,
+   "vol": 0.34938157959130683,
+   "beta": 0.9689463016131987,
+   "beta_current": 1.0604363639106396,
+   "beta_lag": -0.09149006229744079,
+   "amihud": 0.0025262828159245475,
+   "median_turnover": 2002125.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.80085
+  },
+  {
+   "symbol": "JFP.N0000",
+   "sector": "Materials",
+   "group": "SENTHILVERLHOLDINGS",
+   "er": 0.19847559501332612,
+   "vol": 0.3679610802146791,
+   "beta": 1.6579265835554355,
+   "beta_current": 1.4403648774760767,
+   "beta_lag": 0.21756170607935885,
+   "amihud": 0.0034031008676019777,
+   "median_turnover": 1869472.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.7477888
+  },
+  {
+   "symbol": "JINS.N0000",
+   "sector": "Insurance",
+   "group": "SCHAFFTERS",
+   "er": 0.21558802623812684,
+   "vol": 0.4321472311241339,
+   "beta": 1.9431337706354475,
+   "beta_current": 1.7212244762904194,
+   "beta_lag": 0.22190929434502815,
+   "amihud": 0.0023896081669797908,
+   "median_turnover": 3852090.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.540836
+  },
+  {
+   "symbol": "JKH.N0000",
+   "sector": "Capital Goods",
+   "group": "LISTED:JKH",
+   "er": 0.16195055294251004,
+   "vol": 0.294250658788811,
+   "beta": 1.0491758823751673,
+   "beta_current": 0.9985504829887556,
+   "beta_lag": 0.05062539938641166,
+   "amihud": 4.1099874323683515e-05,
+   "median_turnover": 84540390.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 33.816156
+  },
+  {
+   "symbol": "KCAB.N0000",
+   "sector": "Capital Goods",
+   "group": "LANKAOLEXCABLES",
+   "er": 0.20673761504511345,
+   "vol": 0.38598818589435996,
+   "beta": 1.7956269174185577,
+   "beta_current": 1.663969947653265,
+   "beta_lag": 0.13165696976529265,
+   "amihud": 0.0012602310233696483,
+   "median_turnover": 4730017.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.8920068
+  },
+  {
+   "symbol": "KHL.N0000",
+   "sector": "Consumer Services",
+   "group": "LISTED:JKH",
+   "er": 0.16982160582212907,
+   "vol": 0.351941524364779,
+   "beta": 1.1803600970354846,
+   "beta_current": 1.196422610044537,
+   "beta_lag": -0.01606251300905232,
+   "amihud": 0.0017265022292516708,
+   "median_turnover": 3026017.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.2104068
+  },
+  {
+   "symbol": "KOTA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "CONSOLIDATEDTEAPLANTATIONS",
+   "er": 0.1672571495712152,
+   "vol": 0.37566687939389454,
+   "beta": 1.1376191595202534,
+   "beta_current": 1.3357541013016387,
+   "beta_lag": -0.19813494178138547,
+   "amihud": 0.003987276497244347,
+   "median_turnover": 2349089.6,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.93963584
+  },
+  {
+   "symbol": "KPHL.N0000",
+   "sector": "Retailing",
+   "group": "HPDVHERATH",
+   "er": 0.28747313666348684,
+   "vol": 0.8256033599945474,
+   "beta": 3.141218944391448,
+   "beta_current": 2.9118210499136294,
+   "beta_lag": 0.22939789447781844,
+   "amihud": 0.011132702146074851,
+   "median_turnover": 1519956.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.60798252
+  },
+  {
+   "symbol": "KZOO.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "LISTED:KZOO",
+   "er": 0.2759624768657064,
+   "vol": 0.7747780228037098,
+   "beta": 2.9493746144284403,
+   "beta_current": 2.6037516717135594,
+   "beta_lag": 0.34562294271488075,
+   "amihud": 0.002279434713662807,
+   "median_turnover": 6423178.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.5692712
+  },
+  {
+   "symbol": "LALU.N0000",
+   "sector": "Materials",
+   "group": "LISTED:LALU",
+   "er": 0.18520504890789924,
+   "vol": 0.373697021325316,
+   "beta": 1.436750815131654,
+   "beta_current": 1.5482771414414978,
+   "beta_lag": -0.11152632630984378,
+   "amihud": 0.005271067409655953,
+   "median_turnover": 1229860.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.49194408
+  },
+  {
+   "symbol": "LCBF.N0000",
+   "sector": "Diversified Financials",
+   "group": "LANKACREDITANDBUSINESS",
+   "er": 0.16394347466842685,
+   "vol": 0.5959640941892037,
+   "beta": 1.0823912444737807,
+   "beta_current": 1.8200874526465987,
+   "beta_lag": -0.7376962081728179,
+   "amihud": 0.0013918420283021856,
+   "median_turnover": 7533473.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.0133893200000004
+  },
+  {
+   "symbol": "LFIN.N0000",
+   "sector": "Diversified Financials",
+   "group": "KDDPERERA",
+   "er": 0.18003535864847398,
+   "vol": 0.3227452540116033,
+   "beta": 1.3505893108078992,
+   "beta_current": 1.0758182984142304,
+   "beta_lag": 0.27477101239366886,
+   "amihud": 0.0005259043634045477,
+   "median_turnover": 5900910.75,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.3603643000000005
+  },
+  {
+   "symbol": "LGL.N0000",
+   "sector": "Energy",
+   "group": "LAUGFSHOLDINGS",
+   "er": 0.19552388899518353,
+   "vol": 0.4439417480731743,
+   "beta": 1.608731483253059,
+   "beta_current": 1.4681796644109928,
+   "beta_lag": 0.14055181884206613,
+   "amihud": 0.00420421148589206,
+   "median_turnover": 2684424.4,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.07376976
+  },
+  {
+   "symbol": "LIOC.N0000",
+   "sector": "Energy",
+   "group": "INDIANOILCORPORATIONINDIA",
+   "er": 0.14039289487574336,
+   "vol": 0.27466718623349534,
+   "beta": 0.6898815812623893,
+   "beta_current": 0.5264737959106388,
+   "beta_lag": 0.1634077853517505,
+   "amihud": 0.0002663337982235925,
+   "median_turnover": 11192960.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.477184
+  },
+  {
+   "symbol": "LLUB.N0000",
+   "sector": "Materials",
+   "group": "LISTED:LLUB",
+   "er": 0.1449125383319564,
+   "vol": 0.2684620731527524,
+   "beta": 0.7652089721992729,
+   "beta_current": 0.7158748921400115,
+   "beta_lag": 0.04933408005926131,
+   "amihud": 0.0002602477958761926,
+   "median_turnover": 6757415.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.702966
+  },
+  {
+   "symbol": "LMF.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "MILFORDEXPORTSCEYLON",
+   "er": 0.1463269675353994,
+   "vol": 0.38824061854887865,
+   "beta": 0.7887827922566565,
+   "beta_current": 1.3034520757154002,
+   "beta_lag": -0.5146692834587437,
+   "amihud": 0.00026859473805679345,
+   "median_turnover": 20124804.6,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 8.049921840000001
+  },
+  {
+   "symbol": "LOFC.N0000",
+   "sector": "Diversified Financials",
+   "group": "LOLCCEYLONHOLDINGS",
+   "er": 0.1407959938716834,
+   "vol": 0.3205182154217367,
+   "beta": 0.6965998978613899,
+   "beta_current": 0.741349802432106,
+   "beta_lag": -0.0447499045707161,
+   "amihud": 0.0009661548053771344,
+   "median_turnover": 4516156.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.8064626
+  },
+  {
+   "symbol": "LOLC.N0000",
+   "sector": "Diversified Financials",
+   "group": "ISHARACHINTHAKANANAYAKKARA",
+   "er": 0.15484814773679942,
+   "vol": 0.29882295519278057,
+   "beta": 0.9308024622799902,
+   "beta_current": 0.7746914013774497,
+   "beta_lag": 0.15611106090254048,
+   "amihud": 0.0004719024952981643,
+   "median_turnover": 9108552.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.6434208
+  },
+  {
+   "symbol": "LUMX.N0000",
+   "sector": "Capital Goods",
+   "group": "GRPFERNANDO",
+   "er": 0.1591584620286476,
+   "vol": 0.5733169657789082,
+   "beta": 1.0026410338107936,
+   "beta_current": 1.2884945689165934,
+   "beta_lag": -0.28585353510579975,
+   "amihud": 0.0056425045547722754,
+   "median_turnover": 1552579.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.6210316800000001
+  },
+  {
+   "symbol": "LVEF.N0000",
+   "sector": "Utilities",
+   "group": "HNBINVESTMENTBANK",
+   "er": 0.1588077603470507,
+   "vol": 0.3993979145119529,
+   "beta": 0.9967960057841785,
+   "beta_current": 1.3944495860927582,
+   "beta_lag": -0.3976535803085796,
+   "amihud": 0.0019703156878562115,
+   "median_turnover": 4051005.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.620402
+  },
+  {
+   "symbol": "MBSL.N0000",
+   "sector": "Diversified Financials",
+   "group": "BANKOFCEYLONNO1",
+   "er": 0.2100681247795158,
+   "vol": 0.5712834022742252,
+   "beta": 1.8511354129919302,
+   "beta_current": 2.0151552091805494,
+   "beta_lag": -0.1640197961886192,
+   "amihud": 0.008397966439571898,
+   "median_turnover": 1368066.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.5472264
+  },
+  {
+   "symbol": "MELS.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "MILFORDEXPORTSCEYLON",
+   "er": 0.15202610941127312,
+   "vol": 0.2762974574517167,
+   "beta": 0.8837684901878852,
+   "beta_current": 0.8030822285061388,
+   "beta_lag": 0.08068626168174639,
+   "amihud": 0.0004048256355813362,
+   "median_turnover": 10191505.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.0766022
+  },
+  {
+   "symbol": "MERC.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:MERC",
+   "er": 0.1437245598489877,
+   "vol": 0.33729973479286407,
+   "beta": 0.7454093308164617,
+   "beta_current": 0.8490559442779297,
+   "beta_lag": -0.10364661346146808,
+   "amihud": 0.00446558386722015,
+   "median_turnover": 1080396.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4321584
+  },
+  {
+   "symbol": "MFPE.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "GTVGLOBALHOLDINGS",
+   "er": 0.15219937437869524,
+   "vol": 0.3973477071089414,
+   "beta": 0.8866562396449209,
+   "beta_current": 0.9373922641799308,
+   "beta_lag": -0.05073602453500997,
+   "amihud": 0.004038161478096564,
+   "median_turnover": 1409706.6,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.56388264
+  },
+  {
+   "symbol": "MGT.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "group": "KDDPERERA",
+   "er": 0.16912078938919795,
+   "vol": 0.3466129233636656,
+   "beta": 1.1686798231532993,
+   "beta_current": 0.9563562949443764,
+   "beta_lag": 0.21232352820892308,
+   "amihud": 0.0015247453060371141,
+   "median_turnover": 3317760.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.327104
+  },
+  {
+   "symbol": "NAMU.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "RPCPLANTATIONMANAGEMENTSERVICES",
+   "er": 0.21972003133284718,
+   "vol": 0.4817473621736962,
+   "beta": 2.0120005222141195,
+   "beta_current": 1.5350080271356474,
+   "beta_lag": 0.476992495078472,
+   "amihud": 0.007040524124646599,
+   "median_turnover": 1037952.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.41518080000000007
+  },
+  {
+   "symbol": "NDB.N0000",
+   "sector": "Banks",
+   "group": "LISTED:NDB",
+   "er": 0.15963274629186872,
+   "vol": 0.3330652313819028,
+   "beta": 1.0105457715311452,
+   "beta_current": 0.8213009175520749,
+   "beta_lag": 0.1892448539790704,
+   "amihud": 0.0003783470120090927,
+   "median_turnover": 12066300.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.82652
+  },
+  {
+   "symbol": "NHL.N0000",
+   "sector": "Health Care Equipment & Services",
+   "group": "HKJDHARMADASA",
+   "er": 0.22303003482632472,
+   "vol": 0.5544544366685297,
+   "beta": 2.0671672471054117,
+   "beta_current": 2.095519525687882,
+   "beta_lag": -0.02835227858247024,
+   "amihud": 0.0054865274096589514,
+   "median_turnover": 1606465.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.6425860800000001
+  },
+  {
+   "symbol": "OSEA.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "SHINGKWANINVESTMENTCO",
+   "er": 0.20554004645071577,
+   "vol": 0.39267368307553857,
+   "beta": 1.7756674408452628,
+   "beta_current": 1.5828955856091287,
+   "beta_lag": 0.19277185523613413,
+   "amihud": 0.0004926497458549125,
+   "median_turnover": 11984154.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.793661600000001
+  },
+  {
+   "symbol": "PABC.N0000",
+   "sector": "Banks",
+   "group": "KDDPERERA",
+   "er": 0.17374464658692168,
+   "vol": 0.3464931591789723,
+   "beta": 1.2457441097820283,
+   "beta_current": 1.3260253233678494,
+   "beta_lag": -0.08028121358582112,
+   "amihud": 0.0007749162126120297,
+   "median_turnover": 6888753.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.7555012800000003
+  },
+  {
+   "symbol": "PAP.N0000",
+   "sector": "Utilities",
+   "group": "LISTED:PAP",
+   "er": 0.1505831401482949,
+   "vol": 0.4285443214802029,
+   "beta": 0.8597190024715816,
+   "beta_current": 1.2498788638851397,
+   "beta_lag": -0.3901598614135581,
+   "amihud": 0.001824765305582786,
+   "median_turnover": 4293798.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.7175193199999998
+  },
+  {
+   "symbol": "PARQ.N0000",
+   "sector": "Materials",
+   "group": "KDDPERERA",
+   "er": 0.14106578009696885,
+   "vol": 0.33258709821410226,
+   "beta": 0.701096334949481,
+   "beta_current": 0.8091965706561993,
+   "beta_lag": -0.10810023570671838,
+   "amihud": 0.001279367523367266,
+   "median_turnover": 4997024.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.99880988
+  },
+  {
+   "symbol": "PKME.N0000",
+   "sector": "Transportation",
+   "group": "JZHASSEN",
+   "er": 0.16394345258219756,
+   "vol": 0.3413338549120123,
+   "beta": 1.0823908763699592,
+   "beta_current": 1.1637761745297892,
+   "beta_lag": -0.08138529815982988,
+   "amihud": 0.00022433486815590407,
+   "median_turnover": 16441554.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 6.576621600000001
+  },
+  {
+   "symbol": "PLC.N0000",
+   "sector": "Diversified Financials",
+   "group": "PEOPLESBANK",
+   "er": 0.16442167314340478,
+   "vol": 0.34648047773517043,
+   "beta": 1.0903612190567464,
+   "beta_current": 1.2837937847505079,
+   "beta_lag": -0.1934325656937615,
+   "amihud": 0.0012400103180001665,
+   "median_turnover": 3630925.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.45237
+  },
+  {
+   "symbol": "PLR.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "PRIMELANDS",
+   "er": 0.22177476748725178,
+   "vol": 0.5181924918167542,
+   "beta": 2.0462461247875297,
+   "beta_current": 2.2213936777769785,
+   "beta_lag": -0.1751475529894488,
+   "amihud": 0.0005023847197415999,
+   "median_turnover": 20183292.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 8.073317
+  },
+  {
+   "symbol": "RAL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "RENUKAENTERPRISES",
+   "er": 0.19460358472763822,
+   "vol": 0.5036442732303635,
+   "beta": 1.59339307879397,
+   "beta_current": 1.9582696702037057,
+   "beta_lag": -0.3648765914097356,
+   "amihud": 0.0010847489231496786,
+   "median_turnover": 13188401.1,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 5.275360440000001
+  },
+  {
+   "symbol": "RCL.N0000",
+   "sector": "Capital Goods",
+   "group": "KDDPERERA",
+   "er": 0.18028071019674818,
+   "vol": 0.33606356408393806,
+   "beta": 1.3546785032791366,
+   "beta_current": 1.292184476167543,
+   "beta_lag": 0.06249402711159376,
+   "amihud": 0.0006453746281638501,
+   "median_turnover": 12777117.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 5.110846800000001
+  },
+  {
+   "symbol": "REEF.N0000",
+   "sector": "Consumer Services",
+   "group": "GEORGESTEUARTANDCO",
+   "er": 0.18469981220594073,
+   "vol": 0.4628357406307274,
+   "beta": 1.4283302034323453,
+   "beta_current": 1.5140559553196389,
+   "beta_lag": -0.08572575188729359,
+   "amihud": 0.004087946871864761,
+   "median_turnover": 1584480.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.6337921200000001
+  },
+  {
+   "symbol": "RHL.N0000",
+   "sector": "Capital Goods",
+   "group": "LISTED:RHL",
+   "er": 0.18152161629322455,
+   "vol": 0.40506185820090734,
+   "beta": 1.3753602715537427,
+   "beta_current": 1.0175802075962785,
+   "beta_lag": 0.3577800639574642,
+   "amihud": 0.016601204599265267,
+   "median_turnover": 1001484.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.40059360000000005
+  },
+  {
+   "symbol": "RICH.N0000",
+   "sector": "Capital Goods",
+   "group": "SKYWORLDOVERSEASHOLDINGS",
+   "er": 0.152995009345949,
+   "vol": 0.382290784654251,
+   "beta": 0.8999168224324832,
+   "beta_current": 1.2252053705779828,
+   "beta_lag": -0.32528854814549973,
+   "amihud": 0.007572769637543889,
+   "median_turnover": 1085111.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.43404467999999996
+  },
+  {
+   "symbol": "RIL.N0000",
+   "sector": "Retailing",
+   "group": "RRTAKAHASHI",
+   "er": 0.19302932303472436,
+   "vol": 0.4505015872361382,
+   "beta": 1.5671553839120724,
+   "beta_current": 1.8966999221211729,
+   "beta_lag": -0.3295445382091004,
+   "amihud": 0.000491719835648017,
+   "median_turnover": 19596262.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 7.838505
+  },
+  {
+   "symbol": "RWSL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "RAIGAMMARKETINGSERVICES",
+   "er": 0.17827093697300767,
+   "vol": 0.44417090117811386,
+   "beta": 1.321182282883461,
+   "beta_current": 1.5858511096258456,
+   "beta_lag": -0.2646688267423847,
+   "amihud": 0.007619856213440813,
+   "median_turnover": 1220472.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.4881888
+  },
+  {
+   "symbol": "SAMP.N0000",
+   "sector": "Banks",
+   "group": "LISTED:SAMP",
+   "er": 0.14592868082709556,
+   "vol": 0.2810105691349097,
+   "beta": 0.7821446804515926,
+   "beta_current": 0.8457214365735441,
+   "beta_lag": -0.06357675612195153,
+   "amihud": 4.30704345686823e-05,
+   "median_turnover": 56338408.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 22.535363200000003
+  },
+  {
+   "symbol": "SCAP.N0000",
+   "sector": "Insurance",
+   "group": "AKPATHIRAGE",
+   "er": 0.14623444312177958,
+   "vol": 0.7506408821079661,
+   "beta": 0.7872407186963264,
+   "beta_current": 1.8379574694398113,
+   "beta_lag": -1.050716750743485,
+   "amihud": 0.0014287364299168247,
+   "median_turnover": 10651403.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.26056128
+  },
+  {
+   "symbol": "SEMB.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:SEMB",
+   "er": 0.16813761360199278,
+   "vol": 0.5469992683875801,
+   "beta": 1.152293560033213,
+   "beta_current": 1.0996751424004292,
+   "beta_lag": 0.05261841763278363,
+   "amihud": 0.002374831988944296,
+   "median_turnover": 2366533.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.9466135199999999
+  },
+  {
+   "symbol": "SERV.N0000",
+   "sector": "Consumer Services",
+   "group": "KDDPERERA",
+   "er": 0.1789992672331005,
+   "vol": 0.41038937168155615,
+   "beta": 1.3333211205516753,
+   "beta_current": 1.6869416030842368,
+   "beta_lag": -0.3536204825325615,
+   "amihud": 0.0037244282843496225,
+   "median_turnover": 1472405.9,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.58896236
+  },
+  {
+   "symbol": "SEYB.N0000",
+   "sector": "Banks",
+   "group": "LISTED:SEYB",
+   "er": 0.15926243471045642,
+   "vol": 0.2987505713671387,
+   "beta": 1.0043739118409405,
+   "beta_current": 1.0041510335632249,
+   "beta_lag": 0.0002228782777156038,
+   "amihud": 0.0022422111395991075,
+   "median_turnover": 1381485.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.552594
+  },
+  {
+   "symbol": "SEYB.X0000",
+   "sector": "Banks",
+   "group": "LISTED:SEYB",
+   "er": 0.15631867844408895,
+   "vol": 0.3172074445270823,
+   "beta": 0.9553113074014825,
+   "beta_current": 1.1118089607580983,
+   "beta_lag": -0.15649765335661578,
+   "amihud": 0.0008285821590592413,
+   "median_turnover": 5579433.6,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.23177344
+  },
+  {
+   "symbol": "SFIN.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:SFIN",
+   "er": 0.23148805258952196,
+   "vol": 0.4676663799116623,
+   "beta": 2.208134209825366,
+   "beta_current": 2.1155303967061134,
+   "beta_lag": 0.09260381311925221,
+   "amihud": 0.0056732597206373934,
+   "median_turnover": 1462656.8,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.5850627200000001
+  },
+  {
+   "symbol": "SHAW.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "EIGHTHWONDER",
+   "er": 0.1757624914969775,
+   "vol": 0.5084747006803768,
+   "beta": 1.2793748582829585,
+   "beta_current": 1.421564713626599,
+   "beta_lag": -0.14218985534364043,
+   "amihud": 0.015394884554517034,
+   "median_turnover": 1311199.75,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.5244799
+  },
+  {
+   "symbol": "SHL.N0000",
+   "sector": "Capital Goods",
+   "group": "AKPATHIRAGE",
+   "er": 0.18722654974164182,
+   "vol": 0.9206650065161069,
+   "beta": 1.47044249569403,
+   "beta_current": 2.499481637001234,
+   "beta_lag": -1.0290391413072038,
+   "amihud": 0.005018743531890675,
+   "median_turnover": 3019290.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.2077162
+  },
+  {
+   "symbol": "SINS.N0000",
+   "sector": "Retailing",
+   "group": "KDDPERERA",
+   "er": 0.1941426410458848,
+   "vol": 0.42188685304185963,
+   "beta": 1.5857106840980797,
+   "beta_current": 1.7632387019659739,
+   "beta_lag": -0.17752801786789416,
+   "amihud": 0.0008371909023088619,
+   "median_turnover": 9726912.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 3.8907648
+  },
+  {
+   "symbol": "SIRA.N0000",
+   "sector": "Capital Goods",
+   "group": "ICONICTRUST",
+   "er": 0.17703288069239614,
+   "vol": 0.3968558840238075,
+   "beta": 1.3005480115399355,
+   "beta_current": 1.547664476225084,
+   "beta_lag": -0.2471164646851485,
+   "amihud": 0.00035373174686235216,
+   "median_turnover": 25058633.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 10.0234534
+  },
+  {
+   "symbol": "SLTL.N0000",
+   "sector": "Telecommunication Services",
+   "group": "LISTED:SLTL",
+   "er": 0.1754425759671175,
+   "vol": 0.3371284358895914,
+   "beta": 1.2740429327852913,
+   "beta_current": 1.0483325446595295,
+   "beta_lag": 0.22571038812576188,
+   "amihud": 0.0025371165002876315,
+   "median_turnover": 2225054.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.8900216
+  },
+  {
+   "symbol": "SPEN.N0000",
+   "sector": "Capital Goods",
+   "group": "MILFORDEXPORTSCEYLON",
+   "er": 0.16388387063783205,
+   "vol": 0.2950026401894491,
+   "beta": 1.0813978439638676,
+   "beta_current": 0.7709912863424349,
+   "beta_lag": 0.3104065576214327,
+   "amihud": 0.0006434434881200416,
+   "median_turnover": 2688312.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.0753248
+  },
+  {
+   "symbol": "SUN.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "LAMUREPINVESTMENTSAND04",
+   "er": 0.1616508572754065,
+   "vol": 0.34395479191597544,
+   "beta": 1.0441809545901086,
+   "beta_current": 1.3086069831774676,
+   "beta_lag": -0.2644260285873591,
+   "amihud": 0.0004292490617159338,
+   "median_turnover": 11234665.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.4938662
+  },
+  {
+   "symbol": "TAFL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "PRIMASINGAPORE",
+   "er": 0.19546416213751058,
+   "vol": 0.3836866082758837,
+   "beta": 1.6077360356251764,
+   "beta_current": 1.374850461558888,
+   "beta_lag": 0.23288557406628843,
+   "amihud": 0.0013955405237641076,
+   "median_turnover": 4046094.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.6184376
+  },
+  {
+   "symbol": "TAP.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "group": "AMBEONCONSOLIDATED",
+   "er": 0.14559232829251778,
+   "vol": 0.34520861888648047,
+   "beta": 0.7765388048752963,
+   "beta_current": 1.1067291685164584,
+   "beta_lag": -0.33019036364116217,
+   "amihud": 0.0013173052236285,
+   "median_turnover": 5976579.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.3906316
+  },
+  {
+   "symbol": "TJL.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "group": "LISTED:TJL",
+   "er": 0.1958239601433212,
+   "vol": 0.3669324572282392,
+   "beta": 1.6137326690553535,
+   "beta_current": 1.3568568973358486,
+   "beta_lag": 0.25687577171950493,
+   "amihud": 0.00109447502665369,
+   "median_turnover": 5171757.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.0687028
+  },
+  {
+   "symbol": "TKYO.N0000",
+   "sector": "Materials",
+   "group": "LISTED:TKYO",
+   "er": 0.17058374933499865,
+   "vol": 0.36448594222110176,
+   "beta": 1.1930624889166441,
+   "beta_current": 1.330183554881196,
+   "beta_lag": -0.1371210659645518,
+   "amihud": 0.0012743088501037984,
+   "median_turnover": 4996655.2,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.9986620800000001
+  },
+  {
+   "symbol": "TKYO.X0000",
+   "sector": "Materials",
+   "group": "LISTED:TKYO",
+   "er": 0.18086693790640185,
+   "vol": 0.35089298842807887,
+   "beta": 1.3644489651066976,
+   "beta_current": 1.2042575873158634,
+   "beta_lag": 0.16019137779083417,
+   "amihud": 0.0005512837714912917,
+   "median_turnover": 10056841.3,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 4.0227365200000005
+  },
+  {
+   "symbol": "UBF.N0000",
+   "sector": "Diversified Financials",
+   "group": "CULTUREFINANCIALHOLDINGS",
+   "er": 0.18860886522663983,
+   "vol": 0.483838197761803,
+   "beta": 1.493481087110664,
+   "beta_current": 1.74002041424398,
+   "beta_lag": -0.24653932713331583,
+   "amihud": 0.004298726239275183,
+   "median_turnover": 2205789.6,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.8823158400000001
+  },
+  {
+   "symbol": "UML.N0000",
+   "sector": "Retailing",
+   "group": "RRTAKAHASHI",
+   "er": 0.19815624541980859,
+   "vol": 0.452208865275627,
+   "beta": 1.6526040903301433,
+   "beta_current": 1.7843775074434154,
+   "beta_lag": -0.13177341711327212,
+   "amihud": 0.0018171145781374742,
+   "median_turnover": 5089596.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 2.0358384
+  },
+  {
+   "symbol": "VFIN.N0000",
+   "sector": "Diversified Financials",
+   "group": "VALLIBELINVESTMENTS",
+   "er": 0.1682169968274726,
+   "vol": 0.3665947376628671,
+   "beta": 1.15361661379121,
+   "beta_current": 1.3844024213193022,
+   "beta_lag": -0.2307858075280922,
+   "amihud": 0.001989584943548374,
+   "median_turnover": 3096471.0,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.2385884000000003
+  },
+  {
+   "symbol": "VLL.N0000",
+   "sector": "Utilities",
+   "group": "RIYAZMSANGANI",
+   "er": 0.1398125676313077,
+   "vol": 0.3474947676845331,
+   "beta": 0.6802094605217951,
+   "beta_current": 0.8728670320644119,
+   "beta_lag": -0.19265757154261678,
+   "amihud": 0.003635216727755759,
+   "median_turnover": 1466403.4,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.5865613599999999
+  },
+  {
+   "symbol": "VONE.N0000",
+   "sector": "Utilities",
+   "group": "KDDPERERA",
+   "er": 0.18006410585951785,
+   "vol": 0.3213022971217147,
+   "beta": 1.351068430991964,
+   "beta_current": 1.2442468761547396,
+   "beta_lag": 0.10682155483722439,
+   "amihud": 0.0008527061221931325,
+   "median_turnover": 3377497.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.350999
+  },
+  {
+   "symbol": "VPEL.N0000",
+   "sector": "Utilities",
+   "group": "VALLIBELPOWER",
+   "er": 0.15005160031073342,
+   "vol": 0.309957648018913,
+   "beta": 0.8508600051788904,
+   "beta_current": 0.929448314246194,
+   "beta_lag": -0.07858830906730363,
+   "amihud": 0.0025462372525674524,
+   "median_turnover": 1482826.1,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.59313044
+  },
+  {
+   "symbol": "WAPO.N0000",
+   "sector": "Diversified Financials",
+   "group": "LISTED:WAPO",
+   "er": 0.22179147234817692,
+   "vol": 0.48993754172677445,
+   "beta": 2.046524539136282,
+   "beta_current": 2.0446914301102734,
+   "beta_lag": 0.0018331090260087688,
+   "amihud": 0.007902690337749745,
+   "median_turnover": 1357992.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.543197
+  },
+  {
+   "symbol": "WATA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "group": "SUNSHINEWILMAR",
+   "er": 0.15315705028030296,
+   "vol": 0.3741902564406622,
+   "beta": 0.9026175046717158,
+   "beta_current": 1.2527470412396318,
+   "beta_lag": -0.350129536567916,
+   "amihud": 0.0011857856830252535,
+   "median_turnover": 4396717.1,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.7586868399999998
+  },
+  {
+   "symbol": "WIND.N0000",
+   "sector": "Utilities",
+   "group": "AKBARBROTHERS",
+   "er": 0.16118331238276482,
+   "vol": 0.355809289031829,
+   "beta": 1.036388539712747,
+   "beta_current": 1.1671152611632394,
+   "beta_lag": -0.13072672145049227,
+   "amihud": 0.0010119858081150614,
+   "median_turnover": 3848285.7,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 1.5393142800000004
+  },
+  {
+   "symbol": "YORK.N0000",
+   "sector": "Real Estate Management & Development",
+   "group": "SENTHILVERLHOLDINGS",
+   "er": 0.46566207647475155,
+   "vol": 2.0065834953970803,
+   "beta": 6.111034607912526,
+   "beta_current": 4.236638026111113,
+   "beta_lag": 1.8743965818014123,
+   "amihud": 0.005430056956729469,
+   "median_turnover": 1507792.5,
+   "turnover_source": "mixed",
+   "cap": 0.1,
+   "liq_cap": 0.603117
+  }
+ ],
+ "weeks": [
+  "2025-12-03",
+  "2026-11-25"
+ ],
+ "n_weeks": 52,
+ "shrinkage": 0.23413304976479138,
+ "rf": 0.099,
+ "portfolios": {
+  "min_variance": {
+   "groups": {
+    "MILFORDEXPORTSCEYLON": 0.15975059072813985,
+    "ISHARACHINTHAKANANAYAKKARA": 0.05711561302125967,
+    "LISTED:HNB": 0.053170425796879875,
+    "ASHTHIHOLDINGS": 0.04676985858041751,
+    "KDDPERERA": 0.042609006527887,
+    "LISTED:COMB": 0.025512165941968964,
+    "MADANAYAKEHAS": 0.016775267664239323,
+    "LISTED:JKH": 0.0028896518583299445,
+    "AKPATHIRAGE": 1.4144020400012474e-06
+   },
+   "name": "Minimum variance",
+   "er": 0.14188591063038963,
+   "vol": 0.12502950544653718,
+   "sharpe": 0.3430063206058806,
+   "holdings": [
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.10000001863804396,
+     "risk_contribution": 0.05431738511568443,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.10921259767206716
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.1000000181245365,
+     "risk_contribution": 0.08829386029669171,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12217990500839718
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.10000001754429563,
+     "risk_contribution": 0.097355069650712,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.14039289487574336
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.0787509921506148,
+     "risk_contribution": 0.08550486749980896,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1449125383319564
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.060124538635452446,
+     "risk_contribution": 0.06528096496352485,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16388387063783205
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.05711561302125967,
+     "risk_contribution": 0.062013985865476386,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15484814773679942
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.05486024085431967,
+     "risk_contribution": 0.05956518610928603,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15202610941127312
+    },
+    {
+     "symbol": "CALT.N0000",
+     "weight": 0.04676985858041751,
+     "risk_contribution": 0.050780953559918574,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.14091028167123915
+    },
+    {
+     "symbol": "DIST.N0000",
+     "weight": 0.044765811238367724,
+     "risk_contribution": 0.048605032987731035,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1386791356515818
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.038873396271530164,
+     "risk_contribution": 0.04220727174880141,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15963274629186872
+    },
+    {
+     "symbol": "MERC.N0000",
+     "weight": 0.03808115748845303,
+     "risk_contribution": 0.04134708906844786,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1437245598489877
+    },
+    {
+     "symbol": "ALLI.N0000",
+     "weight": 0.03535423725136156,
+     "risk_contribution": 0.03838630110552108,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15257280136311335
+    },
+    {
+     "symbol": "PARQ.N0000",
+     "weight": 0.03474996264231392,
+     "risk_contribution": 0.037730203042319624,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.14106578009696885
+    },
+    {
+     "symbol": "SAMP.N0000",
+     "weight": 0.02837118945889572,
+     "risk_contribution": 0.03080437024255431,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14592868082709556
+    },
+    {
+     "symbol": "HNB.N0000",
+     "weight": 0.02820858371197171,
+     "risk_contribution": 0.03062781856878611,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14978869739933348
+    },
+    {
+     "symbol": "ABL.N0000",
+     "weight": 0.02683798961134671,
+     "risk_contribution": 0.02913967861286288,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12892778520172793
+    },
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.025512165941968964,
+     "risk_contribution": 0.027700149200101967,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14089349846437338
+    },
+    {
+     "symbol": "HASU.N0000",
+     "weight": 0.024961842084908162,
+     "risk_contribution": 0.02710262946034409,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13145135562632665
+    },
+    {
+     "symbol": "LOFC.N0000",
+     "weight": 0.02451435264513136,
+     "risk_contribution": 0.026616761941097095,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1407959938716834
+    },
+    {
+     "symbol": "ASPH.N0000",
+     "weight": 0.018927319993925135,
+     "risk_contribution": 0.02055057455850526,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.20530369675106858
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.016775267664239323,
+     "risk_contribution": 0.01821395454389206,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17071826285592115
+    },
+    {
+     "symbol": "VPEL.N0000",
+     "weight": 0.005575881325532313,
+     "risk_contribution": 0.006054082206982004,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.15005160031073342
+    },
+    {
+     "symbol": "MGT.N0000",
+     "weight": 0.005319324174693411,
+     "risk_contribution": 0.005775522470762369,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.16912078938919795
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.0028896518583299445,
+     "risk_contribution": 0.003137475284584504,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.13344036760272698
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.0025397197108796747,
+     "risk_contribution": 0.002757533202123212,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17436311036351307
+    },
+    {
+     "symbol": "VLL.N0000",
+     "weight": 0.00011890885762179007,
+     "risk_contribution": 0.0001291567624464965,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1398125676313077
+    },
+    {
+     "symbol": "AAIC.N0000",
+     "weight": 1.4144020400012474e-06,
+     "risk_contribution": 1.5442018092098391e-06,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13392252234668298
+    }
+   ],
+   "sectors": {
+    "Banks": 0.24780334312024976,
+    "Food, Beverage & Tobacco": 0.2025157225890613,
+    "Diversified Financials": 0.20183521898662313,
+    "Materials": 0.13496799449773353,
+    "Energy": 0.10000001754429563,
+    "Capital Goods": 0.07690021316407795,
+    "Insurance": 0.024963256486948162,
+    "Utilities": 0.005694790183154104,
+    "Consumer Durables & Apparel": 0.005319324174693411
+   },
+   "n": 27,
+   "constraints": {
+    "sum": 0.9999999999999999,
+    "min": 0.0,
+    "max_over_cap": 1.8638043955410133e-08,
+    "max_sector_over": -0.052196656879750225,
+    "max_group_over": -0.04024940927186016,
+    "ok": true
+   }
+  },
+  "risk_parity": {
+   "groups": {
+    "KDDPERERA": 0.09875132071800474,
+    "MILFORDEXPORTSCEYLON": 0.047202591180842704,
+    "ISHARACHINTHAKANANAYAKKARA": 0.03403044160040931,
+    "AKPATHIRAGE": 0.02886364006856974,
+    "LISTED:HNB": 0.027583384915288982,
+    "LISTED:JKH": 0.024767128426450718,
+    "MADANAYAKEHAS": 0.023723013408792407,
+    "ASHTHIHOLDINGS": 0.02099795875569896,
+    "SENTHILVERLHOLDINGS": 0.01853832849522727,
+    "LISTED:COMB": 0.017343631926037363,
+    "LISTED:TKYO": 0.01674651953267878,
+    "LISTED:SEYB": 0.016411025424829744,
+    "LISTED:CFIN": 0.015442957555228481,
+    "PAINTSANDGENERALINDUSTRIES": 0.01384929315918583,
+    "GEORGESTEUARTANDCO": 0.01318690321870835,
+    "PRIMASINGAPORE": 0.013184168263608508,
+    "SCHAFFTERS": 0.010371112651564356,
+    "EIGHTHWONDER": 0.009507968218322296,
+    "RENUKAENTERPRISES": 0.009145365122470172,
+    "RRTAKAHASHI": 0.009113988511605617
+   },
+   "name": "Risk parity",
+   "er": 0.16753684461187734,
+   "vol": 0.1937958517855904,
+   "sharpe": 0.35365485886511305,
+   "holdings": [
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.03743091967027608,
+     "risk_contribution": 0.00735257339455612,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.10921259767206716
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.017778299913502656,
+     "risk_contribution": 0.0073522764473879995,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12217990500839718
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.016797257364180005,
+     "risk_contribution": 0.0073528050759073425,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.14039289487574336
+    },
+    {
+     "symbol": "CALT.N0000",
+     "weight": 0.012825990855040758,
+     "risk_contribution": 0.007352693670695404,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.14091028167123915
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.012183285190749437,
+     "risk_contribution": 0.007352976028126689,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15484814773679942
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.012149843488545812,
+     "risk_contribution": 0.007353279264048188,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16388387063783205
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.012089210721709485,
+     "risk_contribution": 0.0073528060113537495,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1449125383319564
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.011422589067744187,
+     "risk_contribution": 0.0073527638853659975,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15963274629186872
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.01114822533307067,
+     "risk_contribution": 0.007353208919360148,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15202610941127312
+    },
+    {
+     "symbol": "PARQ.N0000",
+     "weight": 0.01085510298326616,
+     "risk_contribution": 0.0073527205524019194,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.14106578009696885
+    },
+    {
+     "symbol": "ASPH.N0000",
+     "weight": 0.010789900497629644,
+     "risk_contribution": 0.007353509792654544,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.20530369675106858
+    },
+    {
+     "symbol": "SAMP.N0000",
+     "weight": 0.010433498607841424,
+     "risk_contribution": 0.007352922038983255,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14592868082709556
+    },
+    {
+     "symbol": "DIST.N0000",
+     "weight": 0.010417151922002132,
+     "risk_contribution": 0.0073529591398335745,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1386791356515818
+    },
+    {
+     "symbol": "LOFC.N0000",
+     "weight": 0.010367769655246507,
+     "risk_contribution": 0.00735286473464191,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1407959938716834
+    },
+    {
+     "symbol": "HASU.N0000",
+     "weight": 0.010365796342762678,
+     "risk_contribution": 0.007352345627008402,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13145135562632665
+    },
+    {
+     "symbol": "MERC.N0000",
+     "weight": 0.010303876019986214,
+     "risk_contribution": 0.007352973354467085,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1437245598489877
+    },
+    {
+     "symbol": "ALLI.N0000",
+     "weight": 0.010159346565267752,
+     "risk_contribution": 0.007352901777635441,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15257280136311335
+    },
+    {
+     "symbol": "HNB.N0000",
+     "weight": 0.01007624243120731,
+     "risk_contribution": 0.007353015909379087,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14978869739933348
+    },
+    {
+     "symbol": "VLL.N0000",
+     "weight": 0.009705636036552319,
+     "risk_contribution": 0.007352619360375818,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1398125676313077
+    },
+    {
+     "symbol": "ABL.N0000",
+     "weight": 0.00953446677712904,
+     "risk_contribution": 0.0073538340300584445,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12892778520172793
+    },
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.009526330500080258,
+     "risk_contribution": 0.007352922048034419,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14089349846437338
+    },
+    {
+     "symbol": "MGT.N0000",
+     "weight": 0.009507378151191851,
+     "risk_contribution": 0.007353583063384981,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.16912078938919795
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.00945451304192661,
+     "risk_contribution": 0.007353831470843184,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17071826285592115
+    },
+    {
+     "symbol": "VPEL.N0000",
+     "weight": 0.009395783755359084,
+     "risk_contribution": 0.007352869348886518,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.15005160031073342
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.009226483387285584,
+     "risk_contribution": 0.007352817464246794,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17436311036351307
+    },
+    {
+     "symbol": "JKH.N0000",
+     "weight": 0.009103127424292257,
+     "risk_contribution": 0.007352862607997696,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16195055294251004
+    },
+    {
+     "symbol": "SEYB.N0000",
+     "weight": 0.008975822776282009,
+     "risk_contribution": 0.007352503604998724,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15926243471045642
+    },
+    {
+     "symbol": "TKYO.X0000",
+     "weight": 0.008948105773191578,
+     "risk_contribution": 0.007352907520855829,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18086693790640185
+    },
+    {
+     "symbol": "MFPE.N0000",
+     "weight": 0.008915741575364174,
+     "risk_contribution": 0.007352397980410744,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15219937437869524
+    },
+    {
+     "symbol": "AEL.N0000",
+     "weight": 0.008856259044477378,
+     "risk_contribution": 0.007352886229995909,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16375818003244857
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.008829451812175726,
+     "risk_contribution": 0.007354701497444234,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.13344036760272698
+    },
+    {
+     "symbol": "SLTL.N0000",
+     "weight": 0.0087486194892703,
+     "risk_contribution": 0.00735257345546325,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.1754425759671175
+    },
+    {
+     "symbol": "BIL.N0000",
+     "weight": 0.008748185528859427,
+     "risk_contribution": 0.007352430637344259,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15736668326959208
+    },
+    {
+     "symbol": "EAST.N0000",
+     "weight": 0.008715419199596829,
+     "risk_contribution": 0.007353104156142265,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.15081504103006485
+    },
+    {
+     "symbol": "HHL.N0000",
+     "weight": 0.008517807197371241,
+     "risk_contribution": 0.0073528474959340395,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.15945484910108287
+    },
+    {
+     "symbol": "AAIC.N0000",
+     "weight": 0.008514246835137969,
+     "risk_contribution": 0.007352334953211031,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13392252234668298
+    },
+    {
+     "symbol": "HAYL.N0000",
+     "weight": 0.008365167634763325,
+     "risk_contribution": 0.0073527411699035984,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17298642951231052
+    },
+    {
+     "symbol": "CALH.N0000",
+     "weight": 0.008171967900658201,
+     "risk_contribution": 0.00735210360140547,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1731281802164653
+    },
+    {
+     "symbol": "ATL.N0000",
+     "weight": 0.008141522824902823,
+     "risk_contribution": 0.007352985385862041,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.15382564244236224
+    },
+    {
+     "symbol": "CDB.X0000",
+     "weight": 0.008135332851796573,
+     "risk_contribution": 0.007352883826243891,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15520141611067345
+    },
+    {
+     "symbol": "LFIN.N0000",
+     "weight": 0.008098351408514682,
+     "risk_contribution": 0.007353166176333834,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18003535864847398
+    },
+    {
+     "symbol": "FCT.N0000",
+     "weight": 0.008066976218751631,
+     "risk_contribution": 0.007352152203490061,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15544325408163157
+    },
+    {
+     "symbol": "WIND.N0000",
+     "weight": 0.008019346475272896,
+     "risk_contribution": 0.007352942769906046,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.16118331238276482
+    },
+    {
+     "symbol": "DIAL.N0000",
+     "weight": 0.007979438698419243,
+     "risk_contribution": 0.007351373024440844,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.16806195384791212
+    },
+    {
+     "symbol": "ALUM.N0000",
+     "weight": 0.007957987018302514,
+     "risk_contribution": 0.007352783281725346,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.171095572357441
+    },
+    {
+     "symbol": "CIND.N0000",
+     "weight": 0.00793584819647661,
+     "risk_contribution": 0.007353242781206378,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.172922283428937
+    },
+    {
+     "symbol": "RHL.N0000",
+     "weight": 0.007909720736297603,
+     "risk_contribution": 0.0073527653094548435,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18152161629322455
+    },
+    {
+     "symbol": "COMB.N0000",
+     "weight": 0.007817301425957107,
+     "risk_contribution": 0.007353410522975888,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.16798891376469002
+    },
+    {
+     "symbol": "TKYO.N0000",
+     "weight": 0.007798413759487204,
+     "risk_contribution": 0.0073518659078136905,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17058374933499865
+    },
+    {
+     "symbol": "DIPD.N0000",
+     "weight": 0.007680735840094722,
+     "risk_contribution": 0.007353472182969969,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18654792854923985
+    },
+    {
+     "symbol": "CFIN.N0000",
+     "weight": 0.0075071093587518725,
+     "risk_contribution": 0.007352614810928846,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18037558303924672
+    },
+    {
+     "symbol": "SEYB.X0000",
+     "weight": 0.0074352026485477365,
+     "risk_contribution": 0.0073541662503661814,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15631867844408895
+    },
+    {
+     "symbol": "APLA.N0000",
+     "weight": 0.007387468724930394,
+     "risk_contribution": 0.007353367949589881,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.16765809869927
+    },
+    {
+     "symbol": "VONE.N0000",
+     "weight": 0.007324730195129974,
+     "risk_contribution": 0.007352568739193202,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.18006410585951785
+    },
+    {
+     "symbol": "JETS.N0000",
+     "weight": 0.0072938071999541654,
+     "risk_contribution": 0.007352859552814272,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.15713677809679194
+    },
+    {
+     "symbol": "RICH.N0000",
+     "weight": 0.0072646161420947195,
+     "risk_contribution": 0.007353653672027371,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.152995009345949
+    },
+    {
+     "symbol": "AHUN.N0000",
+     "weight": 0.0072631406332767205,
+     "risk_contribution": 0.007352910048945794,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.1799082049755558
+    },
+    {
+     "symbol": "PKME.N0000",
+     "weight": 0.007242339943726399,
+     "risk_contribution": 0.0073529165704244006,
+     "cap": 0.1,
+     "sector": "Transportation",
+     "er": 0.16394345258219756
+    },
+    {
+     "symbol": "NAMU.N0000",
+     "weight": 0.007241238222445046,
+     "risk_contribution": 0.007353497456322036,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.21972003133284718
+    },
+    {
+     "symbol": "AAF.N0000",
+     "weight": 0.007211541078329353,
+     "risk_contribution": 0.007352654605933605,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16888249825106116
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.007160421941107106,
+     "risk_contribution": 0.00735283532393625,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.1958239601433212
+    },
+    {
+     "symbol": "BRWN.N0000",
+     "weight": 0.007152342897877546,
+     "risk_contribution": 0.007353181214011084,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17264343911219365
+    },
+    {
+     "symbol": "HNB.X0000",
+     "weight": 0.007141346141318995,
+     "risk_contribution": 0.0073525408745993325,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.17758788266617745
+    },
+    {
+     "symbol": "CIC.N0000",
+     "weight": 0.007029123917301732,
+     "risk_contribution": 0.0073539619089168186,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17674649623013666
+    },
+    {
+     "symbol": "DIMO.N0000",
+     "weight": 0.006992949899069818,
+     "risk_contribution": 0.00735286486215812,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.16572902648222185
+    },
+    {
+     "symbol": "DFCC.N0000",
+     "weight": 0.0069530392654275994,
+     "risk_contribution": 0.007352856626863865,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.16781836111573784
+    },
+    {
+     "symbol": "RCL.N0000",
+     "weight": 0.006920842555075666,
+     "risk_contribution": 0.007352372985596567,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18028071019674818
+    },
+    {
+     "symbol": "TAP.N0000",
+     "weight": 0.0069042062133585075,
+     "risk_contribution": 0.007352203003453774,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.14559232829251778
+    },
+    {
+     "symbol": "ACL.N0000",
+     "weight": 0.006881031641935403,
+     "risk_contribution": 0.007352932603472006,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.19056128280876794
+    },
+    {
+     "symbol": "SEMB.N0000",
+     "weight": 0.006873307129739725,
+     "risk_contribution": 0.007353117968137071,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16813761360199278
+    },
+    {
+     "symbol": "KHL.N0000",
+     "weight": 0.006834549189982735,
+     "risk_contribution": 0.00735272624671752,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.16982160582212907
+    },
+    {
+     "symbol": "WATA.N0000",
+     "weight": 0.006823438824376094,
+     "risk_contribution": 0.007353326613965579,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15315705028030296
+    },
+    {
+     "symbol": "CIC.X0000",
+     "weight": 0.006820169241884098,
+     "risk_contribution": 0.007352121614369672,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1679165848133787
+    },
+    {
+     "symbol": "EBCR.N0000",
+     "weight": 0.006746966520154553,
+     "risk_contribution": 0.007352919804484262,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.1818328003136212
+    },
+    {
+     "symbol": "JAT.N0000",
+     "weight": 0.006699065810404933,
+     "risk_contribution": 0.00735327642027404,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1727743881470462
+    },
+    {
+     "symbol": "GRAN.N0000",
+     "weight": 0.006693338506959509,
+     "risk_contribution": 0.007352144395746905,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.18524578741958378
+    },
+    {
+     "symbol": "PABC.N0000",
+     "weight": 0.006631283606753624,
+     "risk_contribution": 0.00735420933614585,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.17374464658692168
+    },
+    {
+     "symbol": "HBS.N0000",
+     "weight": 0.006610195735572216,
+     "risk_contribution": 0.007352825937912117,
+     "cap": 0.1,
+     "sector": "Software & Services",
+     "er": 0.19479718158644166
+    },
+    {
+     "symbol": "TAFL.N0000",
+     "weight": 0.006490829756648999,
+     "risk_contribution": 0.007352841390956288,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.19546416213751058
+    },
+    {
+     "symbol": "LUMX.N0000",
+     "weight": 0.006398338166112455,
+     "risk_contribution": 0.007352923859274092,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.1591584620286476
+    },
+    {
+     "symbol": "SUN.N0000",
+     "weight": 0.006370344127790043,
+     "risk_contribution": 0.007354703355069703,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1616508572754065
+    },
+    {
+     "symbol": "PLC.N0000",
+     "weight": 0.00632754403268292,
+     "risk_contribution": 0.007352826421540256,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16442167314340478
+    },
+    {
+     "symbol": "KCAB.N0000",
+     "weight": 0.006306720284540349,
+     "risk_contribution": 0.007352431664882611,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.20673761504511345
+    },
+    {
+     "symbol": "CINV.N0000",
+     "weight": 0.006240116212595981,
+     "risk_contribution": 0.007352161919095454,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15952319262283798
+    },
+    {
+     "symbol": "LMF.N0000",
+     "weight": 0.006224229803947366,
+     "risk_contribution": 0.00735273174554394,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1463269675353994
+    },
+    {
+     "symbol": "JFP.N0000",
+     "weight": 0.006166652655123591,
+     "risk_contribution": 0.0073527821385781416,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.19847559501332612
+    },
+    {
+     "symbol": "COCR.N0000",
+     "weight": 0.0060962874837339935,
+     "risk_contribution": 0.007355082988778101,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15316966241117863
+    },
+    {
+     "symbol": "PAP.N0000",
+     "weight": 0.006082836680210201,
+     "risk_contribution": 0.007352761169215332,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1505831401482949
+    },
+    {
+     "symbol": "VFIN.N0000",
+     "weight": 0.006079648442901328,
+     "risk_contribution": 0.007352854968744122,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1682169968274726
+    },
+    {
+     "symbol": "KOTA.N0000",
+     "weight": 0.006015055789868698,
+     "risk_contribution": 0.0073515087264863395,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1672571495712152
+    },
+    {
+     "symbol": "SIRA.N0000",
+     "weight": 0.005967332086864634,
+     "risk_contribution": 0.007353292049127959,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17703288069239614
+    },
+    {
+     "symbol": "AGST.N0000",
+     "weight": 0.005946627982922898,
+     "risk_contribution": 0.007352486992073136,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18685912479965594
+    },
+    {
+     "symbol": "LALU.N0000",
+     "weight": 0.005890973343170607,
+     "risk_contribution": 0.007352797626645119,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18520504890789924
+    },
+    {
+     "symbol": "OSEA.N0000",
+     "weight": 0.005823239617676902,
+     "risk_contribution": 0.007352868718360425,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.20554004645071577
+    },
+    {
+     "symbol": "LVEF.N0000",
+     "weight": 0.005779434310034541,
+     "risk_contribution": 0.00735250114931153,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1588077603470507
+    },
+    {
+     "symbol": "SHAW.N0000",
+     "weight": 0.005728131470190804,
+     "risk_contribution": 0.007352996471789191,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.1757624914969775
+    },
+    {
+     "symbol": "CLND.N0000",
+     "weight": 0.0056507206033229425,
+     "risk_contribution": 0.007352406234371822,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.1856093600643432
+    },
+    {
+     "symbol": "LGL.N0000",
+     "weight": 0.0055845992898977586,
+     "risk_contribution": 0.0073529691887496175,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.19552388899518353
+    },
+    {
+     "symbol": "BFL.N0000",
+     "weight": 0.005527890691806605,
+     "risk_contribution": 0.007352839547537735,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.16634487465311976
+    },
+    {
+     "symbol": "HNBF.N0000",
+     "weight": 0.005453777297355662,
+     "risk_contribution": 0.007352690480139804,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15335128669194387
+    },
+    {
+     "symbol": "DOCK.N0000",
+     "weight": 0.005374989036218391,
+     "risk_contribution": 0.007353167392065192,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16845977018841984
+    },
+    {
+     "symbol": "BOGA.N0000",
+     "weight": 0.005314713406852356,
+     "risk_contribution": 0.007352994537420929,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17808430838108555
+    },
+    {
+     "symbol": "CFVF.N0000",
+     "weight": 0.00529561690713887,
+     "risk_contribution": 0.007352805096273859,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1991087467752799
+    },
+    {
+     "symbol": "RWSL.N0000",
+     "weight": 0.005214451621933907,
+     "risk_contribution": 0.007351994926038265,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.17827093697300767
+    },
+    {
+     "symbol": "REEF.N0000",
+     "weight": 0.005189476522068785,
+     "risk_contribution": 0.007352838872682574,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.18469981220594073
+    },
+    {
+     "symbol": "HEXP.N0000",
+     "weight": 0.00518131490143399,
+     "risk_contribution": 0.007353022362018627,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.2056711397035597
+    },
+    {
+     "symbol": "SINS.N0000",
+     "weight": 0.005158481811755578,
+     "risk_contribution": 0.007352848098765543,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.1941426410458848
+    },
+    {
+     "symbol": "ASIR.N0000",
+     "weight": 0.005155183877068452,
+     "risk_contribution": 0.007355588817121557,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.2132078464881029
+    },
+    {
+     "symbol": "SERV.N0000",
+     "weight": 0.0050860290431427625,
+     "risk_contribution": 0.007352862752802224,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.1789992672331005
+    },
+    {
+     "symbol": "JINS.N0000",
+     "weight": 0.005075495744425487,
+     "risk_contribution": 0.007352879257838958,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.21558802623812684
+    },
+    {
+     "symbol": "COOP.N0000",
+     "weight": 0.005052778599034681,
+     "risk_contribution": 0.007352831840844918,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.16051371145180027
+    },
+    {
+     "symbol": "COCO.N0000",
+     "weight": 0.0050015871249407505,
+     "risk_contribution": 0.007352950733006103,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.18351946237056
+    },
+    {
+     "symbol": "UBF.N0000",
+     "weight": 0.00492138378886674,
+     "risk_contribution": 0.007352401965179415,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18860886522663983
+    },
+    {
+     "symbol": "HDFC.N0000",
+     "weight": 0.004890093324520067,
+     "risk_contribution": 0.007352934374927458,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.2119111466296983
+    },
+    {
+     "symbol": "UML.N0000",
+     "weight": 0.004755185192281165,
+     "risk_contribution": 0.0073530385275797075,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.19815624541980859
+    },
+    {
+     "symbol": "AMSL.N0000",
+     "weight": 0.004607471126458918,
+     "risk_contribution": 0.007353076238907858,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.22595061364171376
+    },
+    {
+     "symbol": "WAPO.N0000",
+     "weight": 0.004394810213082336,
+     "risk_contribution": 0.007352825177745913,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.22179147234817692
+    },
+    {
+     "symbol": "ASIY.N0000",
+     "weight": 0.004366996527905917,
+     "risk_contribution": 0.007353003976368928,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.19777259650072698
+    },
+    {
+     "symbol": "RIL.N0000",
+     "weight": 0.004358803319324452,
+     "risk_contribution": 0.007352717811287046,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.19302932303472436
+    },
+    {
+     "symbol": "SFIN.N0000",
+     "weight": 0.00433073277861095,
+     "risk_contribution": 0.007352715617140563,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.23148805258952196
+    },
+    {
+     "symbol": "HVA.N0000",
+     "weight": 0.0042675247331447844,
+     "risk_contribution": 0.007352764310834464,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.10105585974844297
+    },
+    {
+     "symbol": "ASHO.N0000",
+     "weight": 0.0042372979949090025,
+     "risk_contribution": 0.007353821307765755,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.21136564411276962
+    },
+    {
+     "symbol": "MBSL.N0000",
+     "weight": 0.004211422711381312,
+     "risk_contribution": 0.007352929104368976,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.2100681247795158
+    },
+    {
+     "symbol": "RAL.N0000",
+     "weight": 0.004143777997529422,
+     "risk_contribution": 0.007352916438261773,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.19460358472763822
+    },
+    {
+     "symbol": "NHL.N0000",
+     "weight": 0.004089856872452748,
+     "risk_contribution": 0.00735290049726916,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.22303003482632472
+    },
+    {
+     "symbol": "LCBF.N0000",
+     "weight": 0.004042609718930859,
+     "risk_contribution": 0.007352927456664102,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16394347466842685
+    },
+    {
+     "symbol": "SCAP.N0000",
+     "weight": 0.003945371263400984,
+     "risk_contribution": 0.00735302631432557,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.14623444312177958
+    },
+    {
+     "symbol": "PLR.N0000",
+     "weight": 0.003864583698177797,
+     "risk_contribution": 0.007355116483078918,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.22177476748725178
+    },
+    {
+     "symbol": "ASCO.N0000",
+     "weight": 0.003779836748131492,
+     "risk_contribution": 0.007352114771331377,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.23349987081208842
+    },
+    {
+     "symbol": "CRL.N0000",
+     "weight": 0.003772862817696211,
+     "risk_contribution": 0.007352928471486184,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.19253113448165593
+    },
+    {
+     "symbol": "CITH.N0000",
+     "weight": 0.003729901963494779,
+     "risk_contribution": 0.007353031789685296,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.2396844783557467
+    },
+    {
+     "symbol": "KZOO.N0000",
+     "weight": 0.0035624832049524643,
+     "risk_contribution": 0.007352696574206517,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.2759624768657064
+    },
+    {
+     "symbol": "ACME.N0000",
+     "weight": 0.0034262654424980546,
+     "risk_contribution": 0.007353385933144072,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.307755502625379
+    },
+    {
+     "symbol": "KPHL.N0000",
+     "weight": 0.0030477226998241068,
+     "risk_contribution": 0.007353047762945575,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.28747313666348684
+    },
+    {
+     "symbol": "SHL.N0000",
+     "weight": 0.0028685041488072053,
+     "risk_contribution": 0.007353020223290374,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18722654974164182
+    },
+    {
+     "symbol": "YORK.N0000",
+     "weight": 0.0021984438774510714,
+     "risk_contribution": 0.007353277288582411,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.46566207647475155
+    }
+   ],
+   "sectors": {
+    "Diversified Financials": 0.1754386631657158,
+    "Food, Beverage & Tobacco": 0.15550338304313943,
+    "Capital Goods": 0.13841126823874075,
+    "Materials": 0.13002700050605556,
+    "Banks": 0.11861551648631201,
+    "Utilities": 0.04630776745255902,
+    "Insurance": 0.04109521160966462,
+    "Real Estate Management & Development": 0.039322858419500305,
+    "Consumer Services": 0.03539690455191995,
+    "Consumer Durables & Apparel": 0.028753321207091453,
+    "Retailing": 0.02431314292225512,
+    "Energy": 0.022381856654077763,
+    "Telecommunication Services": 0.01672805818768954,
+    "Health Care Equipment & Services": 0.01385251187598012,
+    "Transportation": 0.007242339943726399,
+    "Software & Services": 0.006610195735572216
+   },
+   "n": 136,
+   "constraints": {
+    "sum": 1.0,
+    "min": 0.0021984438774510714,
+    "max_over_cap": -0.06256908032972393,
+    "max_sector_over": -0.12456133683428419,
+    "max_group_over": -0.10124867928199527,
+    "ok": true
+   }
+  },
+  "max_sharpe": {
+   "groups": {
+    "KDDPERERA": 0.17622646017898785,
+    "MILFORDEXPORTSCEYLON": 0.14868356761874957,
+    "LISTED:TKYO": 0.06725332040300547,
+    "SENTHILVERLHOLDINGS": 0.06685428832515156,
+    "MADANAYAKEHAS": 0.05558617967523666,
+    "AKPATHIRAGE": 0.028569098870307504,
+    "ISHARACHINTHAKANANAYAKKARA": 0.02621611468111046,
+    "PRIMASINGAPORE": 0.02427338729722733,
+    "ASHTHIHOLDINGS": 0.0024741158642793653
+   },
+   "name": "Maximum Sharpe",
+   "er": 0.19378865766005346,
+   "vol": 0.21042668884825053,
+   "sharpe": 0.4504592938228022,
+   "holdings": [
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.10000000190708602,
+     "risk_contribution": 0.06705974455534142,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16388387063783205
+    },
+    {
+     "symbol": "NAMU.N0000",
+     "weight": 0.09012022068666008,
+     "risk_contribution": 0.11491376933082052,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.21972003133284718
+    },
+    {
+     "symbol": "DIPD.N0000",
+     "weight": 0.07818202515616489,
+     "risk_contribution": 0.07233071055508175,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18654792854923985
+    },
+    {
+     "symbol": "TKYO.X0000",
+     "weight": 0.06725332040300547,
+     "risk_contribution": 0.058189225382862905,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18086693790640185
+    },
+    {
+     "symbol": "KCAB.N0000",
+     "weight": 0.05661618257097008,
+     "risk_contribution": 0.0644379721741398,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.20673761504511345
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.05309940635010955,
+     "risk_contribution": 0.05432164547148117,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.1958239601433212
+    },
+    {
+     "symbol": "LFIN.N0000",
+     "weight": 0.05131299897974218,
+     "risk_contribution": 0.04394709945345664,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18003535864847398
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.05056680349244811,
+     "risk_contribution": 0.038337638211929446,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17071826285592115
+    },
+    {
+     "symbol": "ASPH.N0000",
+     "weight": 0.04510563315787088,
+     "risk_contribution": 0.05065485062895662,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.20530369675106858
+    },
+    {
+     "symbol": "JFP.N0000",
+     "weight": 0.04276078095586877,
+     "risk_contribution": 0.04494124400068815,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.19847559501332612
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.03291906696487192,
+     "risk_contribution": 0.02110798251793,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15963274629186872
+    },
+    {
+     "symbol": "HBS.N0000",
+     "weight": 0.03158564815490215,
+     "risk_contribution": 0.03197053974228571,
+     "cap": 0.1,
+     "sector": "Software & Services",
+     "er": 0.19479718158644166
+    },
+    {
+     "symbol": "AHUN.N0000",
+     "weight": 0.031388681723604005,
+     "risk_contribution": 0.026840780139405676,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.1799082049755558
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.030859156106523213,
+     "risk_contribution": 0.013523472815689283,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.14039289487574336
+    },
+    {
+     "symbol": "AMSL.N0000",
+     "weight": 0.028569098870307504,
+     "risk_contribution": 0.0383068094987171,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.22595061364171376
+    },
+    {
+     "symbol": "KZOO.N0000",
+     "weight": 0.027169698890312743,
+     "risk_contribution": 0.05076555261860882,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.2759624768657064
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.02621611468111046,
+     "risk_contribution": 0.015486695645198402,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15484814773679942
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.024958824644884782,
+     "risk_contribution": 0.019882463943181543,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17436311036351307
+    },
+    {
+     "symbol": "TAFL.N0000",
+     "weight": 0.02427338729722733,
+     "risk_contribution": 0.02473997409265999,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.19546416213751058
+    },
+    {
+     "symbol": "MGT.N0000",
+     "weight": 0.021772611398196,
+     "risk_contribution": 0.016140150541725674,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.16912078938919795
+    },
+    {
+     "symbol": "YORK.N0000",
+     "weight": 0.018394377694485986,
+     "risk_contribution": 0.07118168305794671,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.46566207647475155
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.01729488398805954,
+     "risk_contribution": 0.00970173842469113,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15202610941127312
+    },
+    {
+     "symbol": "RHL.N0000",
+     "weight": 0.01548609952044622,
+     "risk_contribution": 0.013505911931830835,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18152161629322455
+    },
+    {
+     "symbol": "LGL.N0000",
+     "weight": 0.010871115679554035,
+     "risk_contribution": 0.011086931870674497,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.19552388899518353
+    },
+    {
+     "symbol": "AEL.N0000",
+     "weight": 0.006772847338372114,
+     "risk_contribution": 0.004637577480717516,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16375818003244857
+    },
+    {
+     "symbol": "ACME.N0000",
+     "weight": 0.0056991296747967955,
+     "risk_contribution": 0.012560150579179703,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.307755502625379
+    },
+    {
+     "symbol": "ACL.N0000",
+     "weight": 0.00501937618278855,
+     "risk_contribution": 0.004856235555337727,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.19056128280876794
+    },
+    {
+     "symbol": "SLTL.N0000",
+     "weight": 0.003258391665351272,
+     "risk_contribution": 0.0026327762921824595,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.1754425759671175
+    },
+    {
+     "symbol": "CALH.N0000",
+     "weight": 0.0024741158642793653,
+     "risk_contribution": 0.0019386734872787325,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1731281802164653
+    }
+   ],
+   "sectors": {
+    "Materials": 0.2639597139925916,
+    "Capital Goods": 0.2344613110121111,
+    "Food, Beverage & Tobacco": 0.13168849197194693,
+    "Diversified Financials": 0.080003229525132,
+    "Consumer Durables & Apparel": 0.07487201774830554,
+    "Real Estate Management & Development": 0.04556407658479873,
+    "Energy": 0.041730271786077244,
+    "Banks": 0.03291906696487192,
+    "Software & Services": 0.03158564815490215,
+    "Consumer Services": 0.031388681723604005,
+    "Health Care Equipment & Services": 0.028569098870307504,
+    "Telecommunication Services": 0.003258391665351272
+   },
+   "n": 29,
+   "constraints": {
+    "sum": 1.0,
+    "min": 0.0,
+    "max_over_cap": 1.907086016883497e-09,
+    "max_sector_over": -0.036040286007408384,
+    "max_group_over": -0.023773539821012157,
+    "ok": true
+   }
+  },
+  "equal_weight": {
+   "groups": {
+    "KDDPERERA": 0.09558823529411764,
+    "AKPATHIRAGE": 0.044117647058823525,
+    "MILFORDEXPORTSCEYLON": 0.03676470588235294,
+    "ISHARACHINTHAKANANAYAKKARA": 0.029411764705882353,
+    "SENTHILVERLHOLDINGS": 0.029411764705882353,
+    "GEORGESTEUARTANDCO": 0.022058823529411763,
+    "LISTED:HNB": 0.022058823529411763,
+    "LISTED:JKH": 0.022058823529411763,
+    "MADANAYAKEHAS": 0.022058823529411763,
+    "ASHTHIHOLDINGS": 0.014705882352941176,
+    "EIGHTHWONDER": 0.014705882352941176,
+    "LISTED:CFIN": 0.014705882352941176,
+    "LISTED:COMB": 0.014705882352941176,
+    "LISTED:SEYB": 0.014705882352941176,
+    "LISTED:TKYO": 0.014705882352941176,
+    "PAINTSANDGENERALINDUSTRIES": 0.014705882352941176,
+    "PRIMASINGAPORE": 0.014705882352941176,
+    "RENUKAENTERPRISES": 0.014705882352941176,
+    "RRTAKAHASHI": 0.014705882352941176,
+    "SCHAFFTERS": 0.014705882352941176
+   },
+   "name": "Equal weight",
+   "er": 0.1771270845925909,
+   "vol": 0.22581015966763548,
+   "sharpe": 0.3459856930599769,
+   "holdings": [
+    {
+     "symbol": "AAF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006375981068411805,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16888249825106116
+    },
+    {
+     "symbol": "AAIC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005658361764503367,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13392252234668298
+    },
+    {
+     "symbol": "ABL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004770768888325672,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12892778520172793
+    },
+    {
+     "symbol": "ACL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006535961707969187,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.19056128280876794
+    },
+    {
+     "symbol": "ACME.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.01572289535234078,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.307755502625379
+    },
+    {
+     "symbol": "AEL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005021641369442707,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16375818003244857
+    },
+    {
+     "symbol": "AGST.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008060571773525751,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18685912479965594
+    },
+    {
+     "symbol": "AHUN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006184760223899697,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.1799082049755558
+    },
+    {
+     "symbol": "ALLI.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004507168082033532,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15257280136311335
+    },
+    {
+     "symbol": "ALUM.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005707558729885577,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.171095572357441
+    },
+    {
+     "symbol": "AMSL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0106541496447663,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.22595061364171376
+    },
+    {
+     "symbol": "APLA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006007731111026387,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.16765809869927
+    },
+    {
+     "symbol": "ASCO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.012385147042085808,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.23349987081208842
+    },
+    {
+     "symbol": "ASHO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.010935218227123473,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.21136564411276962
+    },
+    {
+     "symbol": "ASIR.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009447974312590432,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.2132078464881029
+    },
+    {
+     "symbol": "ASIY.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.011110540523300341,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.19777259650072698
+    },
+    {
+     "symbol": "ASPH.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.003591728370557856,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.20530369675106858
+    },
+    {
+     "symbol": "ATL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005625502772071178,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.15382564244236224
+    },
+    {
+     "symbol": "BFL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008089225097963098,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.16634487465311976
+    },
+    {
+     "symbol": "BIL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005307771845741872,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15736668326959208
+    },
+    {
+     "symbol": "BOGA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008612828562944912,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17808430838108555
+    },
+    {
+     "symbol": "BRWN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0068074498411615485,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17264343911219365
+    },
+    {
+     "symbol": "CALH.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005658544396144467,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1731281802164653
+    },
+    {
+     "symbol": "CALT.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.003393498897658408,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.14091028167123915
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0024866937561826992,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.12217990500839718
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005192920372670408,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.13344036760272698
+    },
+    {
+     "symbol": "CDB.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005637088021944222,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15520141611067345
+    },
+    {
+     "symbol": "CFIN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006176065061145785,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18037558303924672
+    },
+    {
+     "symbol": "CFVF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008730971443519376,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1991087467752799
+    },
+    {
+     "symbol": "CIC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006534568959327335,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17674649623013666
+    },
+    {
+     "symbol": "CIC.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0068027714963561125,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1679165848133787
+    },
+    {
+     "symbol": "CIND.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005763166793327835,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.172922283428937
+    },
+    {
+     "symbol": "CINV.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007346508665319013,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15952319262283798
+    },
+    {
+     "symbol": "CITH.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.012302124242261334,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.2396844783557467
+    },
+    {
+     "symbol": "CLND.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0083891114069651,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.1856093600643432
+    },
+    {
+     "symbol": "COCO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00944505082692478,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.18351946237056
+    },
+    {
+     "symbol": "COCR.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007565731875116768,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15316966241117863
+    },
+    {
+     "symbol": "COMB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0058199362819288955,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.16798891376469002
+    },
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004818570700433422,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14089349846437338
+    },
+    {
+     "symbol": "COOP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009280052608859553,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.16051371145180027
+    },
+    {
+     "symbol": "CRL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.012893019430233325,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.19253113448165593
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0047667833689696276,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17071826285592115
+    },
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0009252433455791244,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.10921259767206716
+    },
+    {
+     "symbol": "DFCC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006652016068002781,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.16781836111573784
+    },
+    {
+     "symbol": "DIAL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005689620128531488,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.16806195384791212
+    },
+    {
+     "symbol": "DIMO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006490089820179143,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.16572902648222185
+    },
+    {
+     "symbol": "DIPD.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005755321183189946,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18654792854923985
+    },
+    {
+     "symbol": "DIST.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004293150475242772,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1386791356515818
+    },
+    {
+     "symbol": "DOCK.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00869926497167595,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16845977018841984
+    },
+    {
+     "symbol": "EAST.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005089865078310761,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.15081504103006485
+    },
+    {
+     "symbol": "EBCR.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006649401298442436,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.1818328003136212
+    },
+    {
+     "symbol": "FCT.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005668173466128413,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15544325408163157
+    },
+    {
+     "symbol": "GRAN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006822523346204665,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.18524578741958378
+    },
+    {
+     "symbol": "HASU.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00440467813059111,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.13145135562632665
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004877107702672889,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17436311036351307
+    },
+    {
+     "symbol": "HAYL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005335647240549593,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17298642951231052
+    },
+    {
+     "symbol": "HBS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0071797089820888746,
+     "cap": 0.1,
+     "sector": "Software & Services",
+     "er": 0.19479718158644166
+    },
+    {
+     "symbol": "HDFC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009532497855465645,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.2119111466296983
+    },
+    {
+     "symbol": "HEXP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009104010845059128,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.2056711397035597
+    },
+    {
+     "symbol": "HHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005316059157596354,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.15945484910108287
+    },
+    {
+     "symbol": "HNB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00452274846151763,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14978869739933348
+    },
+    {
+     "symbol": "HNB.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006536846504710343,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.17758788266617745
+    },
+    {
+     "symbol": "HNBF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008895966739427337,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15335128669194387
+    },
+    {
+     "symbol": "HVA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.011849036237871851,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.10105585974844297
+    },
+    {
+     "symbol": "JAT.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0068857120355461585,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1727743881470462
+    },
+    {
+     "symbol": "JETS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006279231903880151,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.15713677809679194
+    },
+    {
+     "symbol": "JFP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007416164246007656,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.19847559501332612
+    },
+    {
+     "symbol": "JINS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009144228284293334,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.21558802623812684
+    },
+    {
+     "symbol": "JKH.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005047589907932009,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16195055294251004
+    },
+    {
+     "symbol": "KCAB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007183463974342702,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.20673761504511345
+    },
+    {
+     "symbol": "KHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006649090503914226,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.16982160582212907
+    },
+    {
+     "symbol": "KOTA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007735347539992847,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1672571495712152
+    },
+    {
+     "symbol": "KPHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.015641370433631042,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.28747313666348684
+    },
+    {
+     "symbol": "KZOO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.013083951371878936,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.2759624768657064
+    },
+    {
+     "symbol": "LALU.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007897798615309082,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18520504890789924
+    },
+    {
+     "symbol": "LCBF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.01190751822640824,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16394347466842685
+    },
+    {
+     "symbol": "LFIN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005674104419220255,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18003535864847398
+    },
+    {
+     "symbol": "LGL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00822489357734422,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.19552388899518353
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0027614200795892745,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.14039289487574336
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0037001714350770923,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.1449125383319564
+    },
+    {
+     "symbol": "LMF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007423512844106892,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1463269675353994
+    },
+    {
+     "symbol": "LOFC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004495437003663281,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1407959938716834
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0038271806236588137,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.15484814773679942
+    },
+    {
+     "symbol": "LUMX.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007516757018900565,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.1591584620286476
+    },
+    {
+     "symbol": "LVEF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00800490647420195,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1588077603470507
+    },
+    {
+     "symbol": "MBSL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.011359978393289838,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.2100681247795158
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004097672574296765,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15202610941127312
+    },
+    {
+     "symbol": "MERC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004502490605825056,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1437245598489877
+    },
+    {
+     "symbol": "MFPE.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005052448384826842,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15219937437869524
+    },
+    {
+     "symbol": "MGT.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00484990973674196,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.16912078938919795
+    },
+    {
+     "symbol": "NAMU.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006123535299220777,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.21972003133284718
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00390671134997651,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15963274629186872
+    },
+    {
+     "symbol": "NHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.011783816317170542,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.22303003482632472
+    },
+    {
+     "symbol": "OSEA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008043197171247077,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.20554004645071577
+    },
+    {
+     "symbol": "PABC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00687310165234715,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.17374464658692168
+    },
+    {
+     "symbol": "PAP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007654200929357532,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1505831401482949
+    },
+    {
+     "symbol": "PARQ.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004072356740390728,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.14106578009696885
+    },
+    {
+     "symbol": "PKME.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006349280597319288,
+     "cap": 0.1,
+     "sector": "Transportation",
+     "er": 0.16394345258219756
+    },
+    {
+     "symbol": "PLC.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007315198722777218,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16442167314340478
+    },
+    {
+     "symbol": "PLR.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.012414039298185757,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.22177476748725178
+    },
+    {
+     "symbol": "RAL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.011260690339919758,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.19460358472763822
+    },
+    {
+     "symbol": "RCL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0067712095201331495,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18028071019674818
+    },
+    {
+     "symbol": "REEF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00894172392487413,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.18469981220594073
+    },
+    {
+     "symbol": "RHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00599415692525129,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18152161629322455
+    },
+    {
+     "symbol": "RICH.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006344313417353804,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.152995009345949
+    },
+    {
+     "symbol": "RIL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.010772425691962195,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.19302932303472436
+    },
+    {
+     "symbol": "RWSL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008920663349939774,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.17827093697300767
+    },
+    {
+     "symbol": "SAMP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004353352352715448,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.14592868082709556
+    },
+    {
+     "symbol": "SCAP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.01251772412792106,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.14623444312177958
+    },
+    {
+     "symbol": "SEMB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006788762196394855,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.16813761360199278
+    },
+    {
+     "symbol": "SERV.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008897895572880558,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.1789992672331005
+    },
+    {
+     "symbol": "SEYB.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005024215412674092,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15926243471045642
+    },
+    {
+     "symbol": "SEYB.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006198048805497964,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.15631867844408895
+    },
+    {
+     "symbol": "SFIN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.01053690685879692,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.23148805258952196
+    },
+    {
+     "symbol": "SHAW.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008073652562051857,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.1757624914969775
+    },
+    {
+     "symbol": "SHL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.017552163228817034,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.18722654974164182
+    },
+    {
+     "symbol": "SINS.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.008870486538187224,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.1941426410458848
+    },
+    {
+     "symbol": "SIRA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007730497770332378,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.17703288069239614
+    },
+    {
+     "symbol": "SLTL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005198244767997001,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.1754425759671175
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.0036870643711381414,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.16388387063783205
+    },
+    {
+     "symbol": "SUN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007217701135633732,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.1616508572754065
+    },
+    {
+     "symbol": "TAFL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006970484903802658,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.19546416213751058
+    },
+    {
+     "symbol": "TAP.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006769905269209181,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.14559232829251778
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00640087021380926,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.1958239601433212
+    },
+    {
+     "symbol": "TKYO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005757580918019666,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.17058374933499865
+    },
+    {
+     "symbol": "TKYO.X0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004883815869913867,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.18086693790640185
+    },
+    {
+     "symbol": "UBF.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.009638474809728875,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.18860886522663983
+    },
+    {
+     "symbol": "UML.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.00988116246593561,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.19815624541980859
+    },
+    {
+     "symbol": "VFIN.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.007591215719332391,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.1682169968274726
+    },
+    {
+     "symbol": "VLL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004400480141544406,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.1398125676313077
+    },
+    {
+     "symbol": "VONE.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006201170627380747,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.18006410585951785
+    },
+    {
+     "symbol": "VPEL.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.004838045309264404,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.15005160031073342
+    },
+    {
+     "symbol": "WAPO.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.01063940898716647,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.22179147234817692
+    },
+    {
+     "symbol": "WATA.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.006647068438893857,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.15315705028030296
+    },
+    {
+     "symbol": "WIND.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.005531217255999047,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.16118331238276482
+    },
+    {
+     "symbol": "YORK.N0000",
+     "weight": 0.007352941176470588,
+     "risk_contribution": 0.024886319951657205,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.46566207647475155
+    }
+   ],
+   "sectors": {
+    "Diversified Financials": 0.1838235294117647,
+    "Capital Goods": 0.13970588235294118,
+    "Food, Beverage & Tobacco": 0.1323529411764706,
+    "Materials": 0.125,
+    "Banks": 0.09558823529411764,
+    "Real Estate Management & Development": 0.058823529411764705,
+    "Consumer Services": 0.044117647058823525,
+    "Insurance": 0.044117647058823525,
+    "Utilities": 0.044117647058823525,
+    "Retailing": 0.03676470588235294,
+    "Consumer Durables & Apparel": 0.029411764705882353,
+    "Health Care Equipment & Services": 0.022058823529411763,
+    "Energy": 0.014705882352941176,
+    "Telecommunication Services": 0.014705882352941176,
+    "Software & Services": 0.007352941176470588,
+    "Transportation": 0.007352941176470588
+   },
+   "n": 136,
+   "constraints": null
+  }
+ },
+ "frontier": [
+  {
+   "er": 0.14188950245670318,
+   "vol": 0.125029513457076
+  },
+  {
+   "er": 0.1472752380925137,
+   "vol": 0.12775198244718128
+  },
+  {
+   "er": 0.1526645656258568,
+   "vol": 0.133758023919404
+  },
+  {
+   "er": 0.15805389314943666,
+   "vol": 0.1413937911769915
+  },
+  {
+   "er": 0.16344322066268183,
+   "vol": 0.1501945627116182
+  },
+  {
+   "er": 0.16883254819358345,
+   "vol": 0.1597399431576237
+  },
+  {
+   "er": 0.1742218757368114,
+   "vol": 0.16986271253220797
+  },
+  {
+   "er": 0.17961120324241198,
+   "vol": 0.18046269251751634
+  },
+  {
+   "er": 0.18500053078619766,
+   "vol": 0.1915086066702429
+  },
+  {
+   "er": 0.19038985830942728,
+   "vol": 0.20297955900327094
+  },
+  {
+   "er": 0.19577918583806705,
+   "vol": 0.21488399158426844
+  },
+  {
+   "er": 0.2011685133650965,
+   "vol": 0.22733153767338074
+  },
+  {
+   "er": 0.2065578408960919,
+   "vol": 0.24053151531072867
+  },
+  {
+   "er": 0.21194716842562747,
+   "vol": 0.2547377946617186
+  },
+  {
+   "er": 0.21733649595302348,
+   "vol": 0.2698261210890438
+  },
+  {
+   "er": 0.22272582348404818,
+   "vol": 0.2856436807465997
+  },
+  {
+   "er": 0.22811515101446933,
+   "vol": 0.3021325233045076
+  },
+  {
+   "er": 0.23350447854397613,
+   "vol": 0.31934134563835415
+  },
+  {
+   "er": 0.23889380608006927,
+   "vol": 0.3377566199269756
+  },
+  {
+   "er": 0.2442831336047246,
+   "vol": 0.3572683989445097
+  },
+  {
+   "er": 0.24967246113622452,
+   "vol": 0.3778039690193729
+  },
+  {
+   "er": 0.2550617886630915,
+   "vol": 0.3995281864549307
+  },
+  {
+   "er": 0.26045111619525596,
+   "vol": 0.4240185823650603
+  },
+  {
+   "er": 0.2658404437228733,
+   "vol": 0.455490654565946
+  },
+  {
+   "er": 0.27122977135752346,
+   "vol": 0.5087286600028941
+  }
+ ],
+ "record_status": "updated 2026-11-27 \u2192 2026-11-30",
+ "record_written": {
+  "nav.csv": 5,
+  "holdings.csv": 361,
+  "trades.csv": 0
+ },
+ "trade_lists": {
+  "min_variance": {
+   "executed_today": [],
+   "next_close": []
+  },
+  "risk_parity": {
+   "executed_today": [],
+   "next_close": []
+  },
+  "max_sharpe": {
+   "executed_today": [],
+   "next_close": []
+  },
+  "equal_weight": {
+   "executed_today": [],
+   "next_close": []
+  }
+ },
+ "status": "ok",
+ "message": "136 stocks, 52 weekly returns; updated 2026-11-27 \u2192 2026-11-30"
+}

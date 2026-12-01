@@ -252,3 +252,7 @@ run_at_utc,command,status,session,message
 2026-11-28T09:51:26Z,ownership-annual,ok,,"ownership annual: 282 companies, 0 new annual reports (0 download failures)"
 2026-11-28T09:51:41Z,ownership-analyse,ok,2026-11-27,"ownership: 244/282 companies with a verified shareholder table (93.3% of market cap); 2911 owners; report status {'ok': 257, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
 2026-12-01T00:11:56Z,fetch,ok,2026-11-30,"session 2026-11-30: prices +283, indices +24, market +1, announcements +32 (100 API calls)"
+2026-12-01T00:12:04Z,lab,ok,2026-11-30,"136 stocks, 52 weekly returns; updated 2026-11-27 → 2026-11-30"
+2026-12-01T00:12:24Z,ownership-analyse,ok,2026-11-30,"ownership: 243/281 companies with a verified shareholder table (93.3% of market cap); 2903 owners; report status {'ok': 256, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
+2026-12-01T00:12:25Z,dealings,ok,,"dealings: 0 notices fetched; 2383 transactions (667 buys, 1705 sells, 11 other)"
+2026-12-01T00:13:00Z,fundamentals,ok,,"fundamentals: 1214/1590 report EPS and 1094 NAV/share reconciled; 216 companies with P/B, 160 with trailing-12-month EPS"
