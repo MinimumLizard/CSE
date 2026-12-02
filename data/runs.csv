@@ -256,3 +256,4 @@ run_at_utc,command,status,session,message
 2026-12-01T00:12:24Z,ownership-analyse,ok,2026-11-30,"ownership: 243/281 companies with a verified shareholder table (93.3% of market cap); 2903 owners; report status {'ok': 256, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
 2026-12-01T00:12:25Z,dealings,ok,,"dealings: 0 notices fetched; 2383 transactions (667 buys, 1705 sells, 11 other)"
 2026-12-01T00:13:00Z,fundamentals,ok,,"fundamentals: 1214/1590 report EPS and 1094 NAV/share reconciled; 216 companies with P/B, 160 with trailing-12-month EPS"
+2026-12-02T09:09:26Z,fetch,failed,,ApiError: tradeSummary is for 2026-12-02 but dailyMarketSummery says 2026-12-01
