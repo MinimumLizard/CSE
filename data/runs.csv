@@ -257,3 +257,4 @@ run_at_utc,command,status,session,message
 2026-12-01T00:12:25Z,dealings,ok,,"dealings: 0 notices fetched; 2383 transactions (667 buys, 1705 sells, 11 other)"
 2026-12-01T00:13:00Z,fundamentals,ok,,"fundamentals: 1214/1590 report EPS and 1094 NAV/share reconciled; 216 companies with P/B, 160 with trailing-12-month EPS"
 2026-12-02T09:09:26Z,fetch,failed,,ApiError: tradeSummary is for 2026-12-02 but dailyMarketSummery says 2026-12-01
+2026-12-03T13:38:21Z,fetch,ok,2026-12-03,"session 2026-12-03: prices +290, indices +26, market +2, announcements +54 (134 API calls)"
