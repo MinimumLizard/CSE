@@ -270,3 +270,4 @@ run_at_utc,command,status,session,message
 2026-12-05T10:14:10Z,ownership-collect,ok,,"ownership collect: 281 companies, 0 new reports (0 download failures)"
 2026-12-05T10:14:14Z,ownership-annual,ok,,"ownership annual: 281 companies, 1 new annual reports (0 download failures)"
 2026-12-05T10:14:41Z,ownership-analyse,ok,2026-12-04,"ownership: 243/281 companies with a verified shareholder table (93.3% of market cap); 2903 owners; report status {'ok': 256, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
+2026-12-08T00:38:17Z,fetch,ok,2026-12-07,"session 2026-12-07: prices +284, indices +24, market +1, announcements +18 (74 API calls)"
