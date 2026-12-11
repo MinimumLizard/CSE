@@ -285,3 +285,8 @@ run_at_utc,command,status,session,message
 2026-12-10T01:37:06Z,ownership-analyse,ok,2026-12-09,"ownership: 243/281 companies with a verified shareholder table (93.2% of market cap); 2903 owners; report status {'ok': 256, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
 2026-12-10T01:37:06Z,dealings,ok,,"dealings: 0 notices fetched; 2423 transactions (674 buys, 1738 sells, 11 other)"
 2026-12-10T01:37:41Z,fundamentals,ok,,"fundamentals: 1214/1590 report EPS and 1094 NAV/share reconciled; 216 companies with P/B, 160 with trailing-12-month EPS"
+2026-12-11T04:30:52Z,fetch,failed,,"ValueError: validation failed for tradeSummary: 206 validation errors for TradeSummary
+reqTradeSummery.0.closingPrice
+  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/greater_than
+reqTradeSumm"
