@@ -785,3 +785,6 @@ date,series,portfolio,symbol,action,shares,price,value,cost,reason
 2026-12-09,v1-52w-grp20,max_sharpe,VLL.N0000,dividend,7853,,1963.25,0,ex 2026-12-09 Rs 0.25/sh net of 0% WHT
 2026-12-09,v1-52w-grp20,equal_weight,CFIN.N0000,dividend,340,,935,0,ex 2026-12-09 Rs 2.75/sh net of 0% WHT
 2026-12-09,v1-52w-grp20,equal_weight,VLL.N0000,dividend,3188,,797,0,ex 2026-12-09 Rs 0.25/sh net of 0% WHT
+2026-12-11,v1-52w-grp20,min_variance,AEL.N0000,dividend,612,,612,0,ex 2026-12-11 Rs 1/sh net of 0% WHT
+2026-12-11,v1-52w-grp20,risk_parity,AEL.N0000,dividend,1058,,1058,0,ex 2026-12-11 Rs 1/sh net of 0% WHT
+2026-12-11,v1-52w-grp20,equal_weight,AEL.N0000,dividend,885,,885,0,ex 2026-12-11 Rs 1/sh net of 0% WHT
