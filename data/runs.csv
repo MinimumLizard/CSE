@@ -303,3 +303,4 @@ reqTradeSummery.0.closingPrice
   Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]
     For further information visit https://errors.pydantic.dev/2.13/v/greater_than
 reqTradeSumm"
+2026-12-15T12:46:30Z,refill,ok,2026-12-14,"refilled 2026-12-01, 2026-12-02, 2026-12-10, 2026-12-14: prices +1144, indices +90, market +1 (310 securities, history period 3); ASI official 2026-12-02,2026-12-10,2026-12-14; ASI from price history 2026-12-01; market totals and TRI no longer served for 2026-12-01 (338 API calls)"
