@@ -25,7 +25,7 @@ from pathlib import Path
 
 from . import storage
 from .config import EQUITY_SUFFIXES, ROOT
-from .fetch import Paths, log_run
+from .fetch import Paths, log_run, market_closed
 from .http import ApiError, CseClient
 from .models import (DailyMarketSummary, IndexChart, MarketStatus, SectorList, SecurityList, StockChart,
                      ms_to_date, validate)
@@ -66,8 +66,8 @@ def run(client: CseClient | None = None, root: Path = ROOT) -> str:
     client = client or CseClient()
     try:
         status = validate(MarketStatus, client.call("marketStatus").data, "marketStatus")
-        if "OPEN" in status.status.upper() and "CLOSE" not in status.status.upper():
-            raise ApiError(f"market status is {status.status!r}; run the backfill after the close")
+        if not market_closed(status.status):
+            raise ApiError(f"market status is {status.status!r}, not closed; run the backfill after the close")
         session = validate(DailyMarketSummary, client.call("dailyMarketSummery").data,
                            "dailyMarketSummery").latest.session.isoformat()
         raw = paths.raw(session)

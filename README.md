@@ -29,6 +29,7 @@ cse/                 python package
   models.py          pydantic models for every response used
   fetch.py           daily job          -> data/raw/<session>/, data/history/*.csv
   backfill.py        one-off history    -> prices.csv / indices.csv (source=backfill)
+  refill.py          missed sessions    -> prices.csv / indices.csv / market.csv, from the history endpoints
   build.py           static site        -> site/index.html
   metrics.py         Panel A/B computations
   tags.py            disclosure tagging rules (one tested file)
@@ -60,7 +61,7 @@ data/
   raw/ownership/     interim-report text per report id + reports.csv index (append-only)
   ownership/         holdings.csv, companies.csv, owners.csv (rebuilt from raw/ownership each week)
   fundamentals/      reports.csv (EPS, NAV per report), latest.csv (P/E, P/B, ROE, yield per company)
-  runs.csv           one line per run (ok / no_new_session / failed / waiting / infeasible)
+  runs.csv           one line per run (ok / no_new_session / not_ready / failed / waiting / infeasible)
 record/              live record: nav.csv, holdings.csv, trades.csv (append-only)
 tests/               pytest; fixtures are real API responses
 ```
@@ -77,6 +78,8 @@ python -m pytest -q          # all tests run offline against recorded real respo
 python -m cse.fetch          # today's session (about 5-15 min; the API is slow and we are polite)
 python -m cse.backfill       # one-off: ~1 year of history for every equity (about 20 min cold;
                              #   it reuses any raw responses already saved under data/raw/)
+python -m cse.refill --dry-run   # list sessions with no saved data (a few API calls)
+python -m cse.refill         # fill them from the history endpoints (about 10-15 min if any are missing)
 python -m cse.corpactions    # one-off: ~1 year of corporate actions (about 1 h cold; cached)
 python -m cse.lab            # portfolio lab (seconds); --dry-run computes without writing
 python -m cse.build          # writes site/index.html (and site/ownership.html); open it in a browser
@@ -88,12 +91,13 @@ python -m cse.ownership.analyse   # parse + graph -> data/ownership/ (seconds, n
 python -m cse.ownership.parents   # evidence sheet -> docs/OWNERSHIP_PARENTS_EVIDENCE.md
 ```
 
-The daily workflow runs `fetch`, `lab` and `build`. New corporate actions in the daily announcement
+The daily workflow runs `fetch`, `refill`, `lab` and `build`. New corporate actions in the daily announcement
 feed are picked up by `lab` automatically; `cse.corpactions` is only needed once.
 
-You can run `fetch` and `backfill` in either order, and re-run either one. Neither can create
+You can run `fetch`, `backfill` and `refill` in any order, and re-run any of them. None can create
 duplicate rows. If the API's session date equals the last stored one, `fetch` prints
-`no new session` and writes nothing.
+`no new session` and writes nothing. If the market is trading, or the end-of-day update (about
+14:57 SLT) hasn't happened yet, it prints `not ready` and writes nothing; that is not an error.
 
 ## Editing the config
 
@@ -154,10 +158,16 @@ Values are the brief's, plus `series`, `history_adjusted` and `my_book`. Lines m
 4. Run it once by hand: **Actions → daily → Run workflow**. The site URL appears on the
    `deploy` job and under Settings → Pages.
 
-Schedule: weekdays 11:23 UTC (16:53 Sri Lanka time). The CSE trades 09:30–14:30 SLT, and the API
-finishes updating at about 14:57. GitHub often starts scheduled runs hours late (so far 22:30–01:00 Sri Lanka time); that is harmless. The workflow installs, tests, fetches, builds, commits `data/`
-and deploys `site/`. **If the fetch fails, the job fails, nothing is written, and the previous
-site stays up.** The failure is recorded in `data/runs.csv`, and the live page shows a stale-data
+Schedule: weekdays 11:23, 15:23, 19:23 and 23:23 UTC (16:53, 20:53, 00:53 and 04:53 Sri Lanka time).
+The CSE trades 09:30–14:30 SLT, and the API finishes updating at about 14:57. GitHub starts
+scheduled runs late, so far by 7–22 hours, and a run that lands between the next open and its
+end-of-day update can't collect the session it was meant for (that lost 1, 2, 10 and 14 Dec 2026;
+docs/API_NOTES.md section 8). So there are four slots: the first run after the close collects the
+session, later ones find `no new session` and stop without rebuilding, a run that lands mid-session
+ends `not ready` without failing, and any session no run caught is filled by `cse.refill` from the
+history endpoints (closes identical, no turnover; see `cse/refill.py`). The workflow installs, tests,
+fetches, refills, builds, commits `data/` and deploys `site/`. **If the fetch fails, the job fails,
+nothing is written, and the previous site stays up.** The failure is recorded in `data/runs.csv`, and the live page shows a stale-data
 banner once its data falls a session behind. No secrets are needed.
 
 ## Ownership tracker
@@ -262,8 +272,9 @@ email from GitHub, and a stale-data banner on the site. Good data is never overw
    `data/raw/<session>/`.
 4. Update `cse/models.py` (and the code that reads the field). Add the new real response to
    `tests/fixtures/` and update `docs/API_NOTES.md`.
-5. `python -m pytest -q`, then push. The next scheduled run catches up. Missed sessions can't be
-   recovered from this API beyond what `cse.backfill` provides (about 1 year of closes and volumes).
+5. `python -m pytest -q`, then push. The next scheduled run catches up, and `cse.refill` fills the
+   sessions missed meanwhile from the history endpoints (about 1 year back): closes, highs, lows,
+   volumes and indices, but no turnover, and market totals and TRI only for the latest two sessions.
 
 If an endpoint disappears entirely, don't substitute another data source without deciding to.
 That's a change of source, and per the original brief it needs an explicit decision.

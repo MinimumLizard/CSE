@@ -364,3 +364,38 @@ Options as originally presented:
 - Proposed: parse the title/remarks, never infer amounts, mark `needs_review`, and list them on the site for
   you to confirm. *Update:* with `getGeneralAnnouncementById` the dates are structured too, so this
   fallback should be rare (mainly free-text rights ratios that don't parse).
+
+## 8. Session timing and missed sessions (verified 2026-12-15)
+
+**Between the open and the end-of-day update the API is half-way between two sessions.** Three
+scheduled runs failed that way in December 2026, all because GitHub started them 7-22 h late:
+
+| Run started (SLT) | marketStatus | What the API served | Old outcome |
+|---|---|---|---|
+| Wed 2 Dec 14:38 (after the close) | Market Closed | `tradeSummary` already 2 Dec; `dailyMarketSummery` still 1 Dec | `ApiError: tradeSummary is for 2026-12-02 but dailyMarketSummery says 2026-12-01` |
+| Fri 11 Dec 10:00 (mid-session) | not "Market Closed", and without "OPEN" (the old guard let it through) | `closingPrice` 0 on all 206 traded rows | `validation failed for tradeSummary: ... closingPrice greater than 0` |
+| Tue 15 Dec 14:16 (mid-session) | as above | `closingPrice` 0 on all 279 rows | as above |
+
+So `closingPrice` is set only at the close, `dailyMarketSummery` rolls over at the end-of-day
+update (not at the open), and `marketStatus` reads "Market Closed" in every saved response but
+something else, not containing "OPEN", during trading. The exact in-session wording is still
+unrecorded. `cse.fetch` now treats only "Market Closed" as closed, and independently checks that
+`tradeSummary` is not ahead of `dailyMarketSummery` and that closing prices are set; otherwise
+it ends "not_ready", writes nothing and does not fail.
+
+**A session no run collects is gone from `tradeSummary` once the next one opens.** That lost
+the prices and indices of 1, 2, 10 and 14 Dec 2026 (and of 5 Oct 2026, when nothing ran while the
+project was being set up). `cse.refill` takes such sessions from the history endpoints.
+Their agreement with the daily data, measured over every day both exist (2026-10-19 to 12-11):
+
+| Field | Source for a refilled session | Agreement with the daily job's value |
+|---|---|---|
+| close | `companyChartDataByStock` `p` | 10,117 / 10,117 stock-days identical |
+| high / low | `h` / `l` | 99.94% / 99.97% identical |
+| volume | `q` | 98.3% identical; the rest higher by round amounts (JKH +1,500,000, SAMP +700,000): `q` includes negotiated/crossing trades that `sharevolume` leaves out |
+| turnover | not served | empty; `turnover_est` = close × volume (D2) |
+| 20 sector indices, S&P SL20 | `chartData` | 100% identical |
+| ASPI | `chartData` id 1 | **differs on 20 of 46 days, by up to 0.23%** (e.g. 3 Dec: 21,192.71 vs the official 21,144.56). The 2026-10-02 fixtures show it too (1 Oct: 20,877.65 vs 20,880.90). Refill uses the official `asi` from `dailyMarketSummery`/`market.csv` where one exists. |
+| market totals, ASTRI, S&P SL20 TRI | `dailyMarketSummery` only | served for the latest two sessions; older ones can't be refilled |
+
+Rights (`.R0000`, `.R0001`) and unit trusts (`.U0000`) have `companyChartDataByStock` history too.
