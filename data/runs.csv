@@ -298,3 +298,8 @@ reqTradeSumm"
 2026-12-12T16:34:02Z,ownership-collect,ok,,"ownership collect: 281 companies, 0 new reports (0 download failures)"
 2026-12-12T16:34:09Z,ownership-annual,ok,,"ownership annual: 281 companies, 2 new annual reports (0 download failures)"
 2026-12-12T16:34:34Z,ownership-analyse,ok,2026-12-11,"ownership: 243/281 companies with a verified shareholder table (93.3% of market cap); 2903 owners; report status {'ok': 256, 'no_text': 14, 'no_table': 10, 'no_report': 1}"
+2026-12-15T08:47:15Z,fetch,failed,,"ValueError: validation failed for tradeSummary: 279 validation errors for TradeSummary
+reqTradeSummery.0.closingPrice
+  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/greater_than
+reqTradeSumm"
