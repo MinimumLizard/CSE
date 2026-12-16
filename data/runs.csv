@@ -303,3 +303,8 @@ reqTradeSummery.0.closingPrice
   Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]
     For further information visit https://errors.pydantic.dev/2.13/v/greater_than
 reqTradeSumm"
+2026-12-16T05:06:14Z,fetch,failed,,"ValueError: validation failed for tradeSummary: 236 validation errors for TradeSummary
+reqTradeSummery.0.closingPrice
+  Input should be greater than 0 [type=greater_than, input_value=0.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/greater_than
+reqTradeSumm"
