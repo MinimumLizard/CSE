@@ -120,10 +120,17 @@ jobs:
         with:
           path: site
 
-      - name: Fail the job if a lab, ownership, flows, fundamentals or screener step failed
-        if: steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure' || steps.screener.outcome == 'failure' || steps.labv2.outcome == 'failure'
+      - name: Fail the job if the lab, ownership, flows or fundamentals step failed
+        if: steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure'
         run: |
-          echo "::error::lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}), fundamentals (${{ steps.fundamentals.outcome }}), screener (${{ steps.screener.outcome }}) or lab v2 (${{ steps.labv2.outcome }}) failed; the terminal was deployed with the last good output"
+          echo "::error::lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}) or fundamentals (${{ steps.fundamentals.outcome }}) failed; the terminal was deployed with the last good output"
+          exit 1
+
+      # A separate check for the screener and the v2 lab, so the step above stays as it was.
+      - name: Fail the job if the screener or lab v2 step failed
+        if: steps.screener.outcome == 'failure' || steps.labv2.outcome == 'failure'
+        run: |
+          echo "::error::screener (${{ steps.screener.outcome }}) or lab v2 (${{ steps.labv2.outcome }}) failed; the terminal was deployed with the last good output"
           exit 1
 
       # Keep a record of the failure (data/runs.csv only; no market data) so the next
