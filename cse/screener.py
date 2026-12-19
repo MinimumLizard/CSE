@@ -402,8 +402,6 @@ def write(result: dict, root: Path = ROOT) -> str:
 
 def render(root: Path, out: Path) -> bool:
     """site/screener.html from data/screener/latest.json; False when there's nothing to show yet."""
-    from jinja2 import Environment, FileSystemLoader, select_autoescape
-
     from .build import METHODS_URL, script_json
     path = root / "data" / "screener" / "latest.json"
     if not path.exists():
@@ -411,8 +409,8 @@ def render(root: Path, out: Path) -> bool:
     s = json.loads(path.read_bytes())
     s["settings"] = load_settings(root)          # the page follows today's setting, not the one at build time
     m = [r["r1m"] for r in s["rows"] if r.get("r1m") is not None]
-    env = Environment(loader=FileSystemLoader(Path(__file__).parent / "templates"),
-                      autoescape=select_autoescape(["html", "j2"]), trim_blocks=True, lstrip_blocks=True)
+    from .site_nav import env as site_env
+    env = site_env()
     page = {k: v for k, v in s.items() if k != "rows"}
     data = {"session": s["session"], "rows": s["rows"] if s["settings"]["show_signals"]
             else [{**r, "flags": []} for r in s["rows"]], "sectors": s["sectors"], "settings": s["settings"]}

@@ -44,6 +44,8 @@ cse/                 python package
   fundamentals.py    earnings and book value from interim reports -> data/fundamentals/, site/fundamentals.html
   screener.py        whole-market screener and sector view -> data/screener/, site/screener.html
   lab_v2.py          portfolio lab method v2 (RESEARCH.md §7), its own record series next to v1
+  stocks.py          one page per company -> site/stock/<CODE>.html
+  site_nav.py        the menu bar and stock search on every page -> site/assets/search.js
   ownership/         who owns the CSE: collect.py (interim reports -> text), parse.py (top-20 tables),
                      names.py (beneficial owners), analyse.py (graph), site.py (site/ownership.html)
 config/
@@ -212,6 +214,11 @@ python -m cse.flows               # page input -> data/flows/latest.json
 ```
 
 ## Fundamentals
+
+Every page has one menu bar with a stock search (type a code or name, or press `/`). `site/stock/<CODE>.html` gives
+each company a page: a one-year chart against the ASPI and its sector with dividends, share events and directors'
+trades marked; profit by quarter against a year earlier and when the next report usually arrives; top holders and
+their changes; dealings, share events, announcements and peers (docs/METHODS.md §15).
 
 `site/screener.html` lists every ordinary share with total returns (1 week to 1 year and year to date), 52-week range,
 volatility, beta, liquidity, estimated spread and round-trip trading cost, and valuation, with filters, three column

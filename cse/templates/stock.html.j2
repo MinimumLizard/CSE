@@ -1,0 +1,182 @@
+{#
+  In plain words: The drawing for one company's page: headline figures, a year's chart with events
+  marked, profits by quarter, owners, directors' trades, share events, news and peers.
+#}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ code }} · {{ name }} · CSE</title>
+<style>
+:root{--bg:#0d0d0c;--surface:#161615;--surface-2:#1e1e1c;--rule:#2c2c29;--text:#ecebe6;--text-2:#b4b3aa;--muted:#7d7c74;
+  --up:#3fb950;--dn:#f85149;--warn:#d29922;--accent:#3987e5;--mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,"Liberation Mono",monospace;color-scheme:dark}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--text);font:13px/1.45 var(--mono)}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.title{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;padding:12px 16px 4px}
+.title h1{margin:0;font-size:20px;letter-spacing:.04em} .title .nm{color:var(--text-2)} .title .px{font-size:20px;font-weight:600}
+main{display:grid;gap:12px;padding:8px 16px 24px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:1100px){.two{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.two{display:grid;gap:12px}
+section.panel{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;min-width:0}
+section.panel>h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.kpis{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+.kpi{background:var(--surface-2);border-radius:4px;padding:7px 9px} .kpi .v{font-size:15px;font-weight:600} .kpi .k{color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:3px 6px;white-space:nowrap;border-bottom:1px solid var(--rule)}
+th{color:var(--muted);font-weight:500;text-align:right;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+td{text-align:right} th.l,td.l{text-align:left} td.wrap{white-space:normal}
+.up{color:var(--up)} .dn{color:var(--dn)} .warn{color:var(--warn)} .mut{color:var(--muted)} .sm{font-size:11px}
+.chip{font-size:10px;padding:0 5px;border-radius:3px;border:1px solid #3987e566;color:#86b6ef;margin-left:4px}
+.chip.x{border-color:#f8514966;color:#f0918b} .chip.f{border-color:#d2992266;color:#e3b341}
+.chart{position:relative;height:320px}
+.note{color:var(--text-2);margin:0 0 8px} tr.me{background:#3987e51a}
+footer{color:var(--muted);padding:0 16px 24px;font-size:11px;max-width:1100px}
+</style>
+</head>
+<body>
+{% include "_nav.html.j2" %}
+{% macro pct(v, dp=1, sign=true) %}{% if v is none %}—{% else %}{{ ("%+." ~ dp ~ "f%%") % (v * 100) if sign else ("%." ~ dp ~ "f%%") % (v * 100) }}{% endif %}{% endmacro %}
+{% macro cls(v) %}{{ "" if v is none else "up" if v > 0 else "dn" if v < 0 else "" }}{% endmacro %}
+{% macro mn(v) %}{% if v is none %}—{% else %}{{ "{:,.0f}".format(v / 1e6) }}{% endif %}{% endmacro %}
+<div class="title">
+  <h1>{{ code }}</h1><span class="nm">{{ name }}</span>
+  <span class="px">{{ "{:,.2f}".format(price) }}</span>
+  {% if day_change is not none %}<span class="{{ cls(day_change) }}">{{ pct(day_change, 2) }} today</span>{% else %}<span class="mut sm">last traded {{ last_trade }}</span>{% endif %}
+  <span class="mut">{{ sector }}{% if company and company.controller_name %} · controlled by {{ company.controller_name }} ({{ "%.0f"|format(company.control_pct|float) }}%){% endif %}</span>
+  {% if watch %}<span class="chip">watchlist</span>{% endif %}{% if excluded %}<span class="chip x">excluded</span>{% endif %}
+  {% if has_x %}<span class="chip">also trades as {{ code }}.X0000</span>{% endif %}
+  <span class="mut sm">session {{ session }}</span>
+</div>
+<main>
+<section class="panel">
+  <div class="kpis">
+    <div class="kpi"><div class="v">{{ "{:,.1f}".format(mcap / 1e9) if mcap else "—" }}</div><div class="k">Mkt cap Rs bn</div></div>
+    {% for k, lab in [("r1m","1 month"),("ytd","Year to date"),("r1y","1 year")] %}
+    <div class="kpi"><div class="v {{ cls(s.get(k)) }}">{{ pct(s.get(k)) }}</div><div class="k">{{ lab }} total return</div></div>
+    {% endfor %}
+    <div class="kpi"><div class="v">{{ pct(s.get("off_high")) }}</div><div class="k">From 52w high</div></div>
+    <div class="kpi"><div class="v">{{ "%.1f"|format(f.pe|float) if f and f.pe else ("loss" if f and f.ttm_eps and f.ttm_eps|float <= 0 else "—") }}</div><div class="k">P/E</div></div>
+    <div class="kpi"><div class="v">{{ "%.2f"|format(f.pb|float) if f and f.pb else "—" }}</div><div class="k">P/B</div></div>
+    <div class="kpi"><div class="v">{{ pct(f.dy|float, 1, false) if f and f.dy else "—" }}</div><div class="k">Div yield</div></div>
+    <div class="kpi"><div class="v">{{ pct(f.roe|float, 1, false) if f and f.roe else "—" }}</div><div class="k">ROE</div></div>
+    <div class="kpi"><div class="v">{{ pct(s.get("vol"), 0, false) }}</div><div class="k">Volatility</div></div>
+    <div class="kpi"><div class="v">{{ "%.2f"|format(s.beta) if s.get("beta") is not none else "—" }}</div><div class="k">Beta (lagged)</div></div>
+    <div class="kpi"><div class="v">{{ pct(s.get("round_trip"), 1, false) }}</div><div class="k">Round-trip cost</div></div>
+    <div class="kpi"><div class="v">{{ "%.1f"|format(s.median_turnover / 1e6) if s.get("median_turnover") is not none else "—" }}</div><div class="k">Med. turnover Rs mn</div></div>
+    <div class="kpi"><div class="v">{% if s.get("days_to_trade") is none %}—{% elif s.days_to_trade > 99 %}&gt;99{% else %}{{ "%.1f"|format(s.days_to_trade) }}{% endif %}</div><div class="k">Days to trade</div></div>
+  </div>
+  {% if show_signals and s.get("flags") %}<p class="note sm" style="margin-top:8px">{% for fl in s.flags %}<span class="chip f">{{ fl.kind.replace("_", " ") }}</span> {{ fl.text }}<br>{% endfor %}</p>{% endif %}
+</section>
+
+<section class="panel">
+  <h2>One year, total return, indexed to 100 <span class="mut sm" style="text-transform:none;letter-spacing:0">● share events · ▲ directors' buys · ▼ sells</span></h2>
+  <div class="chart"><canvas id="chart" aria-label="{{ code }} total return against the ASPI and its sector over one year"></canvas></div>
+  <p class="note sm">The stock's line includes dividends and confirmed share events; the ASPI and the sector index are the CSE's price
+  indices (no dividends). A share event still waiting for review is left out of the stock's return rather than counted as a crash.</p>
+</section>
+
+<div class="two">
+<section class="panel">
+  <h2>Profit by quarter <span class="mut sm" style="text-transform:none;letter-spacing:0">Rs mn, attributable to owners</span></h2>
+  {% if earnings %}
+  <div class="scroll"><table>
+    <thead><tr><th class="l">Quarter</th><th class="l">Ended</th><th>Profit</th><th>Year earlier</th><th>Change</th><th>Trailing 12m</th><th class="l">Report</th></tr></thead>
+    <tbody>{% for q in earnings %}<tr><td class="l">{{ q.label }}</td><td class="l mut">{{ q.period }}</td><td class="{{ 'dn' if q.profit < 0 else '' }}">{{ mn(q.profit) }}</td>
+      <td class="mut">{{ mn(q.prev) }}</td><td class="{{ cls(q.change) }}">{{ pct(q.change, 0) }}</td><td>{{ mn(q.ttm) }}</td>
+      <td class="l sm">{% if q.url %}<a href="{{ q.url }}" rel="noopener">PDF</a>{% endif %}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No quarter whose profit reconciles inside its report yet.</p>{% endif %}
+  {% if expected %}<p class="note sm">Next report (quarter to {{ expected.quarter }}) usually arrives about {{ expected.lag }} days after the quarter ends: around <b>{{ expected.around }}</b>. An estimate from past filing dates.</p>{% endif %}
+</section>
+
+<section class="panel">
+  <h2>Owners {% if holders_meta %}<span class="mut sm" style="text-transform:none;letter-spacing:0">top holders at {{ holders_meta.period }}{% if holders_meta.previous %}, change since the previous report{% endif %}{% if holders_meta.url %} · <a href="{{ holders_meta.url }}" rel="noopener">report</a>{% endif %}</span>{% endif %}</h2>
+  {% if company and company.chain %}<p class="note sm">Control: {{ company.chain }}</p>{% endif %}
+  {% if holders %}
+  <div class="scroll"><table>
+    <thead><tr><th class="l">Holder</th><th>Class</th><th>Stake</th><th>Change (pp)</th></tr></thead>
+    <tbody>{% for h in holders %}<tr><td class="l wrap">{{ h.name[:48] }}{% if h.new %}<span class="chip">new</span>{% endif %}</td><td class="mut">{{ "voting" if h['class'] == "N" else "non-voting" }}</td>
+      <td>{{ "%.2f"|format(h.pct) }}%</td><td class="{{ cls(h.change) }}">{{ "%+.2f"|format(h.change) if h.change is not none and (h.change|abs) >= 0.005 else ("—" if h.change is none else "0") }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No verified shareholder table yet.</p>{% endif %}
+</section>
+</div>
+
+<div class="two">
+<section class="panel">
+  <h2>Directors' dealings <span class="mut sm" style="text-transform:none;letter-spacing:0">latest notices</span></h2>
+  {% if dealings %}
+  <div class="scroll"><table>
+    <thead><tr><th class="l">Traded</th><th class="l">Who</th><th class="l">Account</th><th class="l">Side</th><th>Shares</th><th>Price</th><th>Rs mn</th></tr></thead>
+    <tbody>{% for d in dealings %}<tr><td class="l">{{ d.trade_date }}</td><td class="l wrap sm">{{ d.director[:32] }}</td><td class="l mut sm">{{ d.account_type }}</td>
+      <td class="l {{ 'up' if d.side == 'buy' else 'dn' if d.side == 'sell' else '' }}">{{ d.side }}</td><td>{{ "{:,.0f}".format(d.quantity|float) if d.quantity else "—" }}</td>
+      <td>{{ d.price or "—" }}</td><td>{{ "%.2f"|format(d.value|float / 1e6) if d.value else "—" }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No directors' dealing notices on file.</p>{% endif %}
+</section>
+
+<section class="panel">
+  <h2>Dividends and share events</h2>
+  {% if actions %}
+  <div class="scroll"><table>
+    <thead><tr><th class="l">Ex-date</th><th class="l">Class</th><th class="l">Event</th><th class="l">Status</th></tr></thead>
+    <tbody>{% for a in actions %}<tr><td class="l">{{ a.ex_date or "not yet" }}</td><td class="l mut">{{ a.symbol.split(".")[1][0] }}</td>
+      <td class="l">{% if a.type == "cash_dividend" %}Dividend Rs {{ a.amount_per_share }}{% elif a.type == "subdivision" %}Split ×{{ "%.4g"|format(a.factor|float) if a.factor else "?" }}{% elif a.type == "scrip" %}Scrip issue{% elif a.type == "rights" %}Rights {{ a.ratio_new or "?" }} for {{ a.ratio_held or "?" }}{% if a.subscription_price %} at Rs {{ a.subscription_price }}{% endif %}{% else %}{{ a.type }}{% endif %}</td>
+      <td class="l sm {{ 'warn' if a.status != 'confirmed' else 'mut' }}">{{ a.status }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No dividends or share events on file.</p>{% endif %}
+</section>
+</div>
+
+<div class="two">
+<section class="panel">
+  <h2>Announcements</h2>
+  {% if news %}
+  <div class="scroll"><table><tbody>{% for a in news %}<tr><td class="l mut">{{ a.date }}</td><td class="l wrap">{% if a.url %}<a href="{{ a.url }}" rel="noopener">{{ a.title[:90] }}</a>{% else %}{{ a.title[:90] }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+  {% else %}<p class="note sm mut">No announcements on file since the daily feed began.</p>{% endif %}
+</section>
+
+<section class="panel">
+  <h2>Peers in {{ sector }}</h2>
+  {% if peers %}
+  <div class="scroll"><table>
+    <thead><tr><th class="l">Stock</th><th>Mkt cap Rs bn</th><th>1y</th><th>P/E</th><th>P/B</th><th>Yield</th><th>Cost</th></tr></thead>
+    <tbody>{% for p in peers %}<tr class="{{ 'me' if p.symbol == symbol else '' }}"><td class="l"><a href="{{ p.code }}.html">{{ p.code }}</a></td>
+      <td>{{ "{:,.1f}".format(p.mcap / 1e9) if p.mcap else "—" }}</td><td class="{{ cls(p.r1y) }}">{{ pct(p.r1y, 0) }}</td>
+      <td>{{ "%.1f"|format(p.pe) if p.pe else "—" }}</td><td>{{ "%.2f"|format(p.pb) if p.pb else "—" }}</td><td>{{ pct(p.dy, 1, false) }}</td><td class="mut">{{ pct(p.round_trip, 1, false) }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No screener data yet.</p>{% endif %}
+</section>
+</div>
+</main>
+<footer>Every figure comes from files in this repository: CSE prices and indices, confirmed corporate actions, the company's interim
+reports, directors' dealing notices and announcements. Methods: docs/METHODS.md §12–15. Information only, not investment advice.</footer>
+<script id="cdata" type="application/json">{{ chart_json|safe }}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+(function () {
+  const C = JSON.parse(document.getElementById("cdata").textContent);
+  const el = document.getElementById("chart");
+  if (!window.Chart || !el || !C.stock.length) return;
+  const at = new Map(C.dates.map((d, i) => [d, i]));
+  const onLine = d => { let i = at.get(d); if (i === undefined) i = C.dates.findIndex(x => x >= d); if (i < 0) return null;
+    while (i < C.stock.length && C.stock[i] == null) i++; return i < C.stock.length ? {x: C.dates[i], y: C.stock[i]} : null; };
+  const pts = kind => C.marks.filter(m => m.kind === kind).map(m => ({...onLine(m.date), text: m.text})).filter(p => p.x);
+  const ds = [{label: "{{ code }}", data: C.stock, borderColor: "#3987e5", borderWidth: 2, pointRadius: 0, spanGaps: true},
+              {label: "ASPI", data: C.aspi, borderColor: "#7d7c74", borderWidth: 1.2, pointRadius: 0, spanGaps: true}];
+  if (C.sector.length) ds.push({label: C.sector_label, data: C.sector, borderColor: "#d29922", borderWidth: 1.2, pointRadius: 0, spanGaps: true, borderDash: [4, 3]});
+  const mk = (kind, label, style, color) => ({type: "scatter", label, data: pts(kind), pointStyle: style, pointRadius: 6,
+    pointRotation: kind === "sell" ? 180 : 0, backgroundColor: color, borderColor: color, showLine: false});
+  ds.push(mk("action", "Share events", "circle", "#ecebe6"), mk("buy", "Directors' buys", "triangle", "#3fb950"), mk("sell", "Directors' sells", "triangle", "#f85149"));
+  new Chart(el, {type: "line", data: {labels: C.dates, datasets: ds},
+    options: {maintainAspectRatio: false, animation: false, interaction: {mode: "nearest", intersect: false},
+      scales: {x: {ticks: {color: "#7d7c74", maxTicksLimit: 8}, grid: {color: "#2c2c29"}},
+               y: {ticks: {color: "#7d7c74"}, grid: {color: "#2c2c29"}}},
+      plugins: {legend: {labels: {color: "#b4b3aa", boxWidth: 12}},
+        tooltip: {callbacks: {label: c => c.raw && c.raw.text ? c.raw.text : `${c.dataset.label}: ${c.formattedValue}`}}}}});
+})();
+</script>
+</body>
+</html>

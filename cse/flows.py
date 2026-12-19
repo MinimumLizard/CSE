@@ -360,15 +360,14 @@ def write(result: dict, root: Path = ROOT) -> str:
 
 def render(root: Path, out: Path) -> bool:
     """site/flows.html from data/flows/latest.json; False when there's nothing to show yet."""
-    from jinja2 import Environment, FileSystemLoader, select_autoescape
     from .build import METHODS_URL
     path = root / "data" / "flows" / "latest.json"
     if not path.exists():
         return False
     d = json.loads(path.read_bytes())
     built = dt.datetime.strptime(d["built_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
-    env = Environment(loader=FileSystemLoader(Path(__file__).parent / "templates"),
-                      autoescape=select_autoescape(["html", "j2"]), trim_blocks=True, lstrip_blocks=True)
+    from .site_nav import env as site_env
+    env = site_env()
     html = env.get_template("flows.html.j2").render(
         d=d, d_json=json.dumps(d, separators=(",", ":")).replace("</", "<\\/"),
         built_slt=built.astimezone(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d %H:%M"),
