@@ -6,8 +6,8 @@ from tests.conftest import FakeClient, load, snapshot_files
 
 
 def test_first_run_writes_history(root, client):
-    msg = fetch.run(client, root)
-    assert msg.startswith("session 2026-10-02")
+    out = fetch.run(client, root)
+    assert out.status == "ok" and out.message.startswith("session 2026-10-02")
     p = fetch.Paths(root)
     prices = storage.read_rows(p.prices)
     lolc = next(r for r in prices if r["symbol"] == "LOLC.N0000")
@@ -42,8 +42,8 @@ def test_rerun_same_session_appends_nothing(root, client):
     fetch.run(client, root)
     before = snapshot_files(root)
     calls_before = client.calls
-    msg = fetch.run(client, root)
-    assert msg.startswith("no new session")
+    out = fetch.run(client, root)
+    assert out.status == "no_new_session" and out.message.startswith("no new session")
     assert snapshot_files(root) == before
     assert client.calls - calls_before == 3        # status, security list, market summary; then stops
     assert storage.read_rows(fetch.Paths(root).runs)[-1]["status"] == "no_new_session"
@@ -81,10 +81,66 @@ def test_unknown_symbol_stops_and_names_it(root, client):
     assert snapshot_files(root) == {}
 
 
-def test_inconsistent_session_dates_fail(root):
-    dms = load("dailyMarketSummery.json")[1:]       # API claims the previous session is latest
-    with pytest.raises(Exception, match="tradeSummary is for 2026-10-02"):
-        fetch.run(FakeClient(overrides={"dailyMarketSummery": dms}), root)
+def test_end_of_day_not_yet_published_is_not_ready(root):
+    """2 Dec 2026, 14:38 SLT: market closed, tradeSummary already on the new session but
+    dailyMarketSummery not yet rolled over. Used to fail the job; now a later run retries."""
+    dms = load("dailyMarketSummery.json")[1:]       # still on the previous session
+    out = fetch.run(FakeClient(overrides={"dailyMarketSummery": dms}), root)
+    assert out.status == "not_ready"
+    assert "tradeSummary already shows 2026-10-02 but dailyMarketSummery is still on 2026-10-01" in out.message
+    assert snapshot_files(root) == {}
+    assert storage.read_rows(fetch.Paths(root).runs)[-1]["status"] == "not_ready"
+
+
+def test_session_in_progress_is_not_ready_whatever_the_status_says(root):
+    """11 and 15 Dec 2026: runs started mid-session, every closingPrice was 0 and the old
+    "OPEN in status" guard let them through. The data check alone must catch it."""
+    trade = load("tradeSummary.json")
+    for r in trade["reqTradeSummery"]:
+        r["closingPrice"] = 0.0                     # as in the failed runs' logs
+    dms = load("dailyMarketSummery.json")[1:]       # mid-session it is still on the previous session
+    client = FakeClient(overrides={"tradeSummary": trade, "dailyMarketSummery": dms})
+    out = fetch.run(client, root)
+    assert out.status == "not_ready" and snapshot_files(root) == {}
+    # Same session on both endpoints but no closing prices yet: also not ready, not a validation failure.
+    out = fetch.run(FakeClient(overrides={"tradeSummary": trade}), root)
+    assert out.status == "not_ready" and "closingPrice is 0" in out.message
+    assert snapshot_files(root) == {}
+
+
+@pytest.mark.parametrize("status", ["Regular Trading", "Pre-Open", "Market Open", "", "Closing Auction"])
+def test_any_status_but_market_closed_is_not_ready(root, status):
+    out = fetch.run(FakeClient(overrides={"marketStatus": {"status": status}}), root)
+    assert out.status == "not_ready" and snapshot_files(root) == {}
+
+
+def test_market_closed_wording_is_matched_loosely():
+    assert fetch.market_closed("Market Closed") and fetch.market_closed("  MARKET  closed ")
+    assert not fetch.market_closed("Market Open") and not fetch.market_closed("Pre-Close")
+
+
+def test_some_zero_closing_prices_still_fail_validation(root):
+    trade = load("tradeSummary.json")
+    trade["reqTradeSummery"][0]["closingPrice"] = 0.0   # one bad row after the close is a real error
+    with pytest.raises(ValueError, match="validation failed for tradeSummary"):
+        fetch.run(FakeClient(overrides={"tradeSummary": trade}), root)
+    assert snapshot_files(root) == {}
+
+
+def test_trade_summary_older_than_market_summary_still_fails(root):
+    trade = load("tradeSummary.json")
+    for r in trade["reqTradeSummery"]:
+        r["lastTradedTime"] -= 86_400_000              # a day behind dailyMarketSummery: inconsistent, not "early"
+    with pytest.raises(Exception, match="tradeSummary is for 2026-10-01 but dailyMarketSummery says 2026-10-02"):
+        fetch.run(FakeClient(overrides={"tradeSummary": trade}), root)
+
+
+def test_main_reports_outcome_to_github(root, monkeypatch, tmp_path):
+    out_file = tmp_path / "gh_output"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(out_file))
+    monkeypatch.setattr(fetch, "run", lambda: fetch.Outcome("not_ready", "not ready, nothing written: x"))
+    fetch.main()                                     # exits 0
+    assert out_file.read_text() == "status=not_ready\n"
 
 
 def test_announcement_detail_falls_back_to_general_endpoint(client):
