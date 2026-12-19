@@ -48,6 +48,7 @@ from .config import ROOT
 from .fetch import Paths, log_run
 
 TOL = 0.02
+STALE_DAYS = 200                    # P/E, P/B and ROE need figures for a period ending within this many days
 NUMTOK = re.compile(r"\(\s*-?[\d,]*\.?\d+\s*\)|-?\d[\d,]*\.?\d*")
 EPS = re.compile(r"(?:basic\s+(?:and\s+diluted\s+)?)?(?:earnings?|profit|\(loss\)|loss)\s*(?:/\s*\(?(?:loss|profit)\)?\s*)?"
                  r"per\s+(?:ordinary\s+)?share|basic\s+eps\b", re.I)
@@ -258,6 +259,30 @@ def fyes(root: Path) -> dict[str, str]:
     return out
 
 
+def column_kind(eps: float, prev_ytd_eps: float, eps_line: str, tol_frac: float = 0.03) -> str | None:
+    """What the first column of an EPS line really holds, judged from the other numbers on the same line:
+
+    - 'ytd' when the line also prints the quarter on its own, i.e. (this figure - last quarter's
+      year-to-date EPS). NDB's Sep 2026 line reads '17.84 11.78 6.68 ...' after a June year to date of
+      11.19: 17.84 is nine months and 6.68 the quarter.
+    - 'quarter' when the line also prints the year to date, i.e. (last quarter's year to date + this
+      figure). LITE's Mar 2026 line reads '1.22 0.62 4.85 ...' after 3.63: 1.22 is the quarter.
+    - None when neither or both appear (the header decides, as before).
+
+    Tolerance: `tol_frac` of the figure (share counts move a little between quarters), at least 0.03."""
+    m = EPS.search(eps_line)
+    nums = numbers(eps_line[m.end():] if m else eps_line)[1:]
+    if not nums:
+        return None
+    tol = max(tol_frac * abs(eps), 0.03)
+    diff, total = eps - prev_ytd_eps, eps + prev_ytd_eps
+    is_ytd = abs(diff) > 2 * tol and abs(diff) < abs(eps) and any(abs(x - diff) <= tol for x in nums)
+    is_q = abs(prev_ytd_eps) > 2 * tol and any(abs(x - total) <= tol for x in nums)
+    if is_ytd == is_q:
+        return None
+    return "ytd" if is_ytd else "quarter"
+
+
 def ttm(rows: list[dict], fye: str) -> tuple[float | None, str, str]:
     """(trailing-12-month profit attributable to owners, in Rs; the quarter it ends; how) from one
     company's verified report rows. Built from profit, not EPS, so a share split or bonus issue during
@@ -267,10 +292,33 @@ def ttm(rows: list[dict], fye: str) -> tuple[float | None, str, str]:
         fq = fiscal_quarter(r["period_date"], fye)
         if fq and r["eps_status"] == "verified" and r["profit"] not in (None, ""):
             by_q[fq] = r
+    cls_of = {fq: r["eps_class"] for fq, r in by_q.items()}
+    eps_of = {fq: float(r["eps"]) for fq, r in by_q.items() if r.get("eps") not in (None, "")}
+    ytd_eps: dict[tuple[int, int], float] = {}
+    # Columns labelled 'quarter' that are really year to date (looks_cumulative). The check needs last
+    # quarter's year-to-date EPS; when that isn't known, last quarter's own first column is tried, and a
+    # match then shows that it was year to date too (NDB 2025: 9.93, 17.63, 25.90 are 6, 9 and 12 months).
+    for (fy, q) in sorted(by_q):
+        e, prev = eps_of.get((fy, q)), (fy, q - 1)
+        if e is not None and q > 1 and prev in eps_of:
+            line = by_q[(fy, q)].get("eps_line") or ""
+            if prev in ytd_eps:
+                kind = column_kind(e, ytd_eps[prev], line)
+                if kind:
+                    cls_of[(fy, q)] = kind
+            elif cls_of[(fy, q)] != "ytd" and column_kind(e, eps_of[prev], line, tol_frac=0.02) == "ytd":
+                # last quarter's own first column worked as its year to date: both were year to date
+                cls_of[(fy, q)] = cls_of[prev] = "ytd"
+                ytd_eps[prev] = eps_of[prev]
+        if e is not None:
+            if q == 1 or cls_of[(fy, q)] == "ytd":
+                ytd_eps[(fy, q)] = e
+            elif cls_of[(fy, q)] == "quarter" and prev in ytd_eps:
+                ytd_eps[(fy, q)] = ytd_eps[prev] + e
     quarterly: dict[tuple[int, int], float] = {}
     ytd: dict[tuple[int, int], float] = {}
     for (fy, q), r in sorted(by_q.items()):
-        v, cls = float(r["profit"]), r["eps_class"]
+        v, cls = float(r["profit"]), cls_of[(fy, q)]
         if q == 1:
             quarterly[(fy, q)] = ytd[(fy, q)] = v
         elif cls == "quarter":
@@ -300,10 +348,20 @@ def dividends_ttm(root: Path, asof: str) -> dict[str, float]:
     rows = storage.read_rows(root / "data" / "history" / "corporate_actions.csv")
     acts = corpactions.effective(rows, corpactions.load_reviews(root / "config" / "corporate_actions_review.yaml"))
     start = (dt.date.fromisoformat(asof) - dt.timedelta(days=365)).isoformat()
+    # Per-share dividends on today's share count: a dividend paid before a split or scrip issue is divided
+    # by every share-count factor going ex after it (CDB paid Rs 7.50 before a 10-for-1 split: Rs 0.75 now).
+    splits: dict[str, list[tuple[str, float]]] = defaultdict(list)
+    for a in acts:
+        if a["type"] in ("subdivision", "scrip") and a.get("factor"):
+            splits[a["symbol"]].append((a["ex_date"], float(a["factor"])))
     out: dict[str, float] = defaultdict(float)
     for a in acts:
         if a["type"] == "cash_dividend" and start < a["ex_date"] <= asof and a.get("amount_per_share"):
-            out[a["symbol"]] += float(a["amount_per_share"])
+            f = 1.0
+            for ex, factor in splits.get(a["symbol"], []):
+                if a["ex_date"] < ex <= asof:
+                    f *= factor
+            out[a["symbol"]] += float(a["amount_per_share"]) / f
     return out
 
 
@@ -351,6 +409,12 @@ def build(root: Path = ROOT) -> tuple[list[dict], list[dict]]:
         shares_now = cur or float(max(rows, key=lambda r: r["period_date"])["shares"] or 0)
         eps = profit / shares_now if profit is not None and shares_now else None
         nav = float(navr["equity"]) / shares_now if navr and shares_now else None
+        # A figure more than STALE_DAYS old is a dash, not a ratio: CHOU's last equity figure is from 2019.
+        cutoff = (dt.date.fromisoformat(asof) - dt.timedelta(days=STALE_DAYS)).isoformat()
+        if eps is not None and eps_to and eps_to < cutoff:
+            eps, how = None, f"latest four quarters end {eps_to}: older than {STALE_DAYS} days"
+        if nav is not None and navr["period_date"] < cutoff:
+            nav = None
         d = divs.get(sym, 0.0)
         latest.append({"code": code, "price": price, "price_date": str(last.loc[sym, "date"]) if sym in last.index else "",
                        "shares": shares_now, "fye": {"1": "31 Mar", "2": "31 Dec"}.get(fy.get(code, ""), ""),

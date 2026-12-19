@@ -59,11 +59,31 @@ def band(target: float, cfg: dict) -> float:
     return max(cfg["band_relative"] * target, cfg["band_absolute"])
 
 
-def is_scheduled(session: str, sessions: list[str], months: list[int]) -> bool:
-    """First trading session of a month listed in `rebalance_months`."""
+def is_scheduled(session: str, sessions: list[str], months: list[int], done: set[str] | None = None) -> bool:
+    """The first session of a month in `rebalance_months` on which the record runs.
+
+    `done`: months (YYYY-MM) in which this series already rebalanced or started. Without it, only the
+    month's first trading session qualifies (the original rule). With it, the rebalance happens on the
+    first session the lab actually runs in that month, so a failed, infeasible or missed first session
+    no longer skips the quarter's rebalance until the next quarter.
+    """
     month = session[:7]
-    first = next((s for s in sessions if s[:7] == month), None)
-    return first == session and int(session[5:7]) in months
+    if int(session[5:7]) not in months:
+        return False
+    if done is None:
+        first = next((s for s in sessions if s[:7] == month), None)
+        return first == session
+    return month not in done
+
+
+def rebalanced_months(rp: "RecordPaths", series: str) -> set[str]:
+    """Months in which `series` started or completed a scheduled rebalance (from nav.csv notes)."""
+    out = set()
+    for r in storage.read_rows(rp.nav):
+        note = r.get("note") or ""
+        if r["series"] == series and (note.startswith("inception") or note == "scheduled rebalance"):
+            out.add(r["date"][:7])
+    return out
 
 
 def last_state(rp: RecordPaths, series: str) -> tuple[str | None, dict[str, State], dict[str, float]]:
@@ -85,6 +105,10 @@ def last_state(rp: RecordPaths, series: str) -> tuple[str | None, dict[str, Stat
             st.targets[h["symbol"]] = float(h["target_weight"])
         if h["flag"] == "1":
             st.flags.add(h["symbol"])
+    for r in navs:
+        if r["date"] == last and float(r["holdings_value"] or 0) > 0 and not states[r["portfolio"]].shares:
+            raise RuntimeError(f"record/{series}: {r['portfolio']} has holdings worth {r['holdings_value']} on {last} "
+                               "but no rows in holdings.csv (an interrupted write?); fix the record before continuing")
     return last, states, navmap
 
 
@@ -260,7 +284,7 @@ def update(root: Path, series: str, session: str, sessions: list[str], targets: 
                             "target_weight": 1.0, "flag": "0"})
         up.status = f"inception {session}"
     else:
-        scheduled = is_scheduled(session, sessions, cfg["rebalance_months"])
+        scheduled = is_scheduled(session, sessions, cfg["rebalance_months"], rebalanced_months(rp, series))
         skipped = scheduled and targets is None   # e.g. constraints infeasible today
         scheduled = scheduled and targets is not None
         for p in TRADED:
@@ -303,9 +327,11 @@ def update(root: Path, series: str, session: str, sessions: list[str], targets: 
 
 def commit(root: Path, up: Update) -> dict[str, int]:
     rp = RecordPaths(root)
-    plans = [(rp.nav, NAV_COLS, up.nav, ("date", "series", "portfolio")),
+    # nav.csv last: last_state() reads the latest nav date as "this day is complete", so a crash between
+    # writes must never leave a nav row without its holdings.
+    plans = [(rp.trades, TRADE_COLS, up.trades, None),
              (rp.holdings, HOLD_COLS, up.holdings, ("date", "series", "portfolio", "symbol")),
-             (rp.trades, TRADE_COLS, up.trades, None)]
+             (rp.nav, NAV_COLS, up.nav, ("date", "series", "portfolio"))]
     out = {}
     staged = []
     for path, cols, rows, key in plans:

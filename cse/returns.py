@@ -62,12 +62,17 @@ def check_adjustment(closes: pd.Series, actions: list[dict], history_adjusted: b
 
 
 def total_returns(closes: pd.Series, actions: list[dict], withholding: float = 0.0,
-                  history_adjusted: bool = False) -> pd.DataFrame:
+                  history_adjusted: bool = False, masked: list[str] | None = None) -> pd.DataFrame:
     """Per-traded-day total returns and a total-return index (TRI, first close = 1).
 
     `closes`: unadjusted closes indexed by ISO date (traded days only), sorted.
     `actions`: effective corporate actions for this symbol (cse.corpactions.effective).
+    `masked`: ex-dates of share-count events still waiting for review (rights, scrip, splits). The
+    return over the interval that contains one is unknown, so it is set to 0 instead of letting the
+    unadjusted ex-date drop (DOCK fell 70 % at its rights ex-date) enter as a loss. No confirmed
+    share-count action in the same interval: a confirmed one is applied normally instead.
     """
+    masked = sorted(set(masked or []))
     closes = closes.astype(float).sort_index()
     dates = list(closes.index)
     rets, notes = [np.nan], [""]
@@ -84,6 +89,11 @@ def total_returns(closes: pd.Series, actions: list[dict], withholding: float = 0
             elif a["type"] == "rights" and not history_adjusted:
                 rights = a
                 applied.append(f"rights {a['ratio_new']:g}:{a['ratio_held']:g} @ {a['subscription_price']:g}")
+        hidden = [m for m in masked if t0 < m <= t1]
+        if hidden and not history_adjusted and rights is None and f == 1.0:
+            rets.append(0.0)
+            notes.append("; ".join(applied + [f"masked: unconfirmed share event ex {', '.join(hidden)}"]))
+            continue
         base = p0
         if rights is not None:
             n, m, s = rights["ratio_held"], rights["ratio_new"], rights["subscription_price"]

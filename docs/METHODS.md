@@ -130,6 +130,9 @@ Built from the CSE's structured announcement records (API_NOTES Q2): typed detai
 - The CSV is append-only. When a split's dates arrive after its ratio, a new complete row is appended
   (its id includes the dates record), and the earlier incomplete row is *superseded*: it no longer
   appears for review or in use.
+- **A restated dividend is one dividend.** Cash dividends on one symbol with the same amount and ex-dates
+  within 31 days are one event, and the latest announcement wins. (HARI: Rs 73 ex 23 Sep 2026, restated by a
+  "Further Announcement" as Rs 73 ex 24 Sep, was counted twice before December 2026.)
 
 ### 8.2 Total returns
 
@@ -150,6 +153,13 @@ F = 1 and D = 0. TRI_t = ∏ (1 + R).
 F ≥ 1.5, `check_adjustment` verifies that the raw close actually dropped by about F. If it didn't (an
 adjusted source) the run stops rather than adjust twice; if `history_adjusted: true` and the close
 *did* drop, it also stops. Tests cover both directions using CIC's real closes.
+
+**Share-count events still waiting for review are masked.** A rights issue, scrip or split that is still
+`needs_review` has no confirmed terms, so the unadjusted ex-date drop is not a real loss (DOCK fell 70 % at its
+rights ex-date; KZOO's worst week was −44.8 % unadjusted against −20.5 % after TERP). For each such row with an
+ex-date, the return over the interval containing it is set to **0** (unknown) instead, and the `events` column
+says so. Once the row is confirmed, the real adjustment replaces the mask. Undated rows can't be placed and
+are not masked. The live record is unaffected: it books only confirmed actions, on their ex-date.
 
 ### 8.3 Universe
 
@@ -223,7 +233,10 @@ target returns, from the minimum-variance portfolio's E[R] up to the highest E[R
   - rights: the portfolio subscribes, ⌊shares × m / n⌋ new shares at S, paid from cash. If cash is short
     it takes up what it can afford, and the trade row records the shortfall. *(Brief: "share counts adjust
     for rights"; subscribing is how they adjust.)*
-- **Scheduled rebalance**: on the first session of each month in `rebalance_months`, re-estimate,
+- **Scheduled rebalance**: on the first session of each month in `rebalance_months` **on which the lab runs**
+  (so a failed, infeasible or missed first session moves the rebalance to the next session instead of
+  skipping the quarter; a month counts as done once a `scheduled rebalance` or `inception` row is in
+  nav.csv), re-estimate,
   re-optimise, and trade every name to its new target at that close, with costs. Sells come first,
   then buys limited by cash. Trades under `min_trade_lkr` are skipped.
 - **Drift**: after each session, name i is flagged if |w_i − target_i| > max(`band_relative` × target_i,
@@ -605,6 +618,19 @@ report, so any single figure can be checked by hand.
   - Q1 is both;
   - an `unknown` column is used only when it is Q1, where both readings agree.
   Steps alternate between the two series, so a mix of quarter and year-to-date reports fills in.
+- **The EPS line can overrule its header.** Many reports print the quarter and the year to date on one EPS
+  line, and the nearest header above it is not always the right one. When the previous quarter's
+  year-to-date EPS (Y) is known, the first figure E is:
+  - **year to date** if the same line also prints E − Y (the quarter on its own). NDB's Sep 2026 line reads
+    `17.84 11.78 6.68 …` after a June year to date of 11.19, so 17.84 is nine months;
+  - **the quarter** if the line also prints Y + E (the year to date). LITE's Mar 2026 line reads
+    `1.22 0.62 4.85 …` after 3.63, so 1.22 is the quarter;
+  - left to the header when both or neither appear, or when E − Y is within twice the tolerance of zero.
+  Tolerance: 3 % of E (share counts move a little between quarters), at least 0.03. When Y is unknown, the
+  previous report's own first figure is tried at 2 %; a year-to-date match then marks both reports as year
+  to date. Before December 2026 this check didn't exist: NDB's P/E showed 1.9 instead of 4.2, and 47 P/E,
+  yield or TTM EPS values changed when it was added; the cap-weighted market P/E moved from 10.93 to 10.91
+  against the CSE's 11.0.
 - **TTM profit** = the sum of the last four consecutive quarters. Only when all four are known; otherwise
   the note says which quarter is missing. Nothing is annualised or estimated. Profit is used rather than
   EPS, so a split or bonus issue during the year doesn't mix old and new per-share figures.
@@ -624,7 +650,11 @@ report, so any single figure can be checked by hand.
   - P/B = price ÷ NAV per share, when NAV > 0;
   - ROE = TTM EPS ÷ NAV per share;
   - dividend yield = cash dividends per share with ex-dates in the last 365 days (confirmed corporate
-    actions, §8.1) ÷ price.
+    actions, §8.1) ÷ price. Each dividend is divided by the share-count factors (splits, scrip) going ex
+    after it, so it is on today's share count: CDB paid Rs 7.50 before its 10-for-1 split and Rs 1 after,
+    which is Rs 1.75 a share today (yield 5.5 %, not 26.6 %).
+- **Stale figures are a dash.** P/E and ROE need four quarters ending within 200 days of the latest close,
+  and P/B an equity figure for a period ending within 200 days (CHOU's last equity figure is from 2019).
 
 Coverage on 2026-10-07: 214 of 277 companies have P/B. 153 have a TTM profit: 131 with a P/E, 20
 loss-making, and 2 with near-zero earnings. Of the rest, 83 lack one quarter (most often Q4, whose
