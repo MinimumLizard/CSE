@@ -428,6 +428,33 @@ def pending_review(rows: list[dict], reviews: tuple[dict[str, dict], set[str]]) 
             and r["id"] not in confirm and r["id"] not in reject]
 
 
+RESTATE_DAYS = 31
+
+
+def _drop_restated_dividends(rows: list[dict]) -> list[dict]:
+    """A 'Further Announcement' that moves a dividend's ex-date by a day or two is the same dividend, not a
+    second one (HARI: Rs 73 ex 23 Sep 2026, restated as Rs 73 ex 24 Sep). Cash dividends on one symbol with
+    the same amount and ex-dates within RESTATE_DAYS are one event; the latest announcement wins."""
+    divs = [r for r in rows if r["type"] == "cash_dividend" and r["ex_date"] not in ("", None)]
+    order = sorted(divs, key=lambda r: int(r["id"].split(":")[0].split("+")[0]), reverse=True)
+    drop: set[int] = set()
+    kept: list[dict] = []
+    for r in order:
+        try:
+            ex, amt = dt.date.fromisoformat(str(r["ex_date"])[:10]), _num(r["amount_per_share"])
+        except (TypeError, ValueError):
+            continue
+        for k in kept:
+            kex, kamt = dt.date.fromisoformat(str(k["ex_date"])[:10]), _num(k["amount_per_share"])
+            if k["symbol"] == r["symbol"] and amt and kamt and abs(amt - kamt) < 1e-9 \
+                    and abs((ex - kex).days) <= RESTATE_DAYS:
+                drop.add(id(r))
+                break
+        else:
+            kept.append(r)
+    return [r for r in rows if id(r) not in drop]
+
+
 def effective(rows: list[dict], reviews: tuple[dict[str, dict], set[str]]) -> list[dict]:
     """Rows usable for returns: confirmed rows, plus needs_review rows the user confirmed
     (with any corrections applied). Rejected ids are dropped."""
@@ -449,7 +476,7 @@ def effective(rows: list[dict], reviews: tuple[dict[str, dict], set[str]]) -> li
     latest: dict[tuple, dict] = {}
     for r in sorted(out, key=lambda r: int(r["id"].split(":")[0].split("+")[0])):
         latest[(r["symbol"], r["type"], r["ex_date"])] = r
-    out = list(latest.values())
+    out = _drop_restated_dividends(list(latest.values()))
     for r in out:
         for k in ("amount_per_share", "ratio_new", "ratio_held", "factor", "subscription_price"):
             r[k] = _num(r[k]) if r[k] not in (None, "") else None

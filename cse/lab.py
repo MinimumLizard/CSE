@@ -107,6 +107,12 @@ def compute(out: dict, universe, tris, prices, indices, sectors, cfg, session, w
 PREVIEW_MIN_WEEKS = 26
 
 
+def _announcement_number(row_id: str) -> int:
+    """'35907:HNB.N0000' or '38259+38788:HARI.N0000' -> 35907 (the CSE announcement id)."""
+    head = str(row_id).split(":")[0].split("+")[0]
+    return int(head) if head.isdigit() else 0
+
+
 def run(root: Path = ROOT, dry_run: bool = False, out_dir: Path | None = None,
         min_history_override: int | None = None) -> dict:
     paths = Paths(root)
@@ -126,11 +132,12 @@ def run(root: Path = ROOT, dry_run: bool = False, out_dir: Path | None = None,
     ca_rows = storage.read_rows(paths.history / "corporate_actions.csv")
     reviews = corpactions.load_reviews(root / "config" / "corporate_actions_review.yaml")
     actions = corpactions.effective(ca_rows, reviews)
-    needs_review = [{**r, "affects_holdings": False, "missed": False} for r in corpactions.pending_review(ca_rows, reviews)]
+    pending = corpactions.pending_review(ca_rows, reviews)
+    needs_review = [{**r, "affects_holdings": False, "missed": False} for r in pending]
 
     sectors, labels = sector_map(paths, equities)
     group_map, group_labels = ownership_groups.for_symbols(root, equities)
-    tris = build_tris(prices, actions, equities, cfg["dividend_withholding"], cfg["history_adjusted"])
+    tris = build_tris(prices, actions, equities, cfg["dividend_withholding"], cfg["history_adjusted"], pending)
     weeks_all = all_wednesdays(sessions, session)
     universe = select_universe(securities, prices, sessions, tris, sectors, set(uni_cfg.excluded), cfg,
                                session, weeks_all)
@@ -219,6 +226,10 @@ def run(root: Path = ROOT, dry_run: bool = False, out_dir: Path | None = None,
             lists[p]["today_scaled"] = record.trade_list(tgt, pre, sorted({t["symbol"] for t in today}), px,
                                                          est.median_turnover.to_dict(), cfg, "today")
     out["trade_lists"] = lists
+    cutoff = (dt.date.fromisoformat(session) - dt.timedelta(days=120)).isoformat()
+    ids = [_announcement_number(a["id"]) for a in storage.read_rows(paths.history / "announcements.csv")
+           if a["date"] >= cutoff and str(a["id"]).isdigit()]           # 'F53163' ids are another series
+    recent_floor = min(ids) if ids else 0      # announcement ids rise over time
     held_now = {h["symbol"] for h in up.holdings if h["portfolio"] in record.TRADED and float(h["shares"] or 0) > 0}
     inception = min((r["date"] for r in storage.read_rows(record.RecordPaths(root).nav) if r["series"] == series),
                     default=session)
@@ -226,7 +237,10 @@ def run(root: Path = ROOT, dry_run: bool = False, out_dir: Path | None = None,
         # The record books an action on its ex-date only if it is confirmed by then: ex-date today or later
         # (or unknown) can still be booked; one that went ex unconfirmed since inception was missed (the
         # record never restates). Older ones affect the estimates only.
-        r["affects_holdings"] = r["symbol"] in held_now and (not r["ex_date"] or r["ex_date"] >= session)
+        # An undated row counts only if it was announced in the last 120 days: a 2025 dividend that never got a
+        # dated record is not about to hit today's holdings.
+        recent = _announcement_number(r["id"]) >= recent_floor
+        r["affects_holdings"] = r["symbol"] in held_now and (r["ex_date"] >= session if r["ex_date"] else recent)
         r["missed"] = r["symbol"] in held_now and bool(r["ex_date"]) and inception <= r["ex_date"] < session
     return finish("ok", f"{len(universe.symbols)} stocks, {len(est.weeks)} weekly returns; {up.status}")
 

@@ -1,0 +1,241 @@
+{#
+  In plain words: The drawing for the Screener page: every ordinary share in one sortable, filterable
+  table (returns with dividends, risk, trading cost, valuation), plus a table that adds the market up by
+  industry family. The table is drawn in the browser from the JSON at the bottom of the page.
+#}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE Screener</title>
+<meta name="description" content="Every CSE ordinary share: total returns, risk, trading cost and valuation, filterable; and the market by sector.">
+<style>
+:root{--bg:#0d0d0c;--surface:#161615;--surface-2:#1e1e1c;--rule:#2c2c29;--text:#ecebe6;--text-2:#b4b3aa;--muted:#7d7c74;
+  --up:#3fb950;--dn:#f85149;--warn:#d29922;--accent:#3987e5;--mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,"Liberation Mono",monospace;color-scheme:dark}
+*{box-sizing:border-box} html,body{margin:0;background:var(--bg);color:var(--text);font:13px/1.45 var(--mono)}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+header{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;padding:10px 16px;border-bottom:1px solid var(--rule);background:var(--surface)}
+header h1{font-size:14px;margin:0;letter-spacing:.08em;text-transform:uppercase} header .meta{color:var(--text-2)} header .meta b{color:var(--text)}
+main{display:grid;gap:12px;padding:12px 16px 24px}
+section.panel{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 12px;min-width:0}
+section.panel>h2{margin:0 0 8px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.note{color:var(--text-2);margin:0 0 8px;max-width:1000px} .sm{font-size:11px} .mut{color:var(--muted)} .sym{font-weight:600}
+.kpis{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.kpi{background:var(--surface-2);border-radius:4px;padding:8px 10px} .kpi .v{font-size:17px;font-weight:600} .kpi .k{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-height:75vh}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:3px 6px;white-space:nowrap;border-bottom:1px solid var(--rule)}
+thead th{position:sticky;top:0;background:var(--surface);z-index:1}
+th{color:var(--muted);font-weight:500;text-align:right;font-size:11px;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;user-select:none}
+th[aria-sort=ascending]::after{content:" ▲"} th[aria-sort=descending]::after{content:" ▼"}
+td{text-align:right} th.l,td.l{text-align:left} tbody tr:hover{background:#ffffff08}
+.up{color:var(--up)} .dn{color:var(--dn)} .warn{color:var(--warn)}
+.chip{font-size:10px;padding:0 5px;border-radius:3px;border:1px solid #3987e566;color:#86b6ef;margin-left:4px}
+.chip.x{border-color:#f8514966;color:#f0918b} .chip.f{border-color:#d2992266;color:#e3b341}
+.filters{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:0 0 8px}
+.filters label{color:var(--text-2);font-size:11px;display:inline-flex;gap:5px;align-items:center}
+.filters input,.filters select{font:inherit;font-size:12px;background:var(--surface-2);color:var(--text);border:1px solid var(--rule);border-radius:4px;padding:2px 6px}
+.filters input[type=number]{width:90px} .filters input[type=search]{width:160px}
+.toggle{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.toggle button,button.btn{font:inherit;font-size:11px;background:transparent;color:var(--text-2);border:0;padding:3px 9px;cursor:pointer}
+button.btn{border:1px solid var(--rule);border-radius:4px}
+.toggle button[aria-pressed=true]{background:var(--accent);color:#fff}
+.heat{border-radius:3px;padding:0 4px}
+footer{color:var(--muted);padding:0 16px 24px;font-size:11px;max-width:1100px}
+details summary{cursor:pointer;color:var(--text-2)}
+</style>
+</head>
+<body>
+<header>
+  <h1>CSE Screener</h1>
+  <span class="meta"><a href="index.html">Terminal</a> · <a href="fundamentals.html">Fundamentals</a> · <a href="ownership.html">Ownership</a> · <a href="flows.html">Money flows</a></span>
+  <span class="meta">Session <b>{{ s.session }}</b> · {{ s.rows|length }} ordinary shares</span>
+</header>
+<main>
+<section class="panel">
+  <h2>Market <a class="sm" href="{{ methods_url }}">method</a></h2>
+  <div class="kpis">
+    {% for k, lab in [("r1w","1 week"),("r1m","1 month"),("r3m","3 months"),("r6m","6 months"),("ytd","Year to date"),("r1y","1 year")] %}
+    <div class="kpi"><div class="v {{ 'up' if (s.aspi[k] or 0) > 0 else 'dn' if (s.aspi[k] or 0) < 0 else '' }}">{{ "%+.1f%%"|format(s.aspi[k] * 100) if s.aspi[k] is not none else "—" }}</div><div class="k">ASPI {{ lab }} (price)</div></div>
+    {% endfor %}
+    <div class="kpi"><div class="v">{{ "%.0f%%"|format(breadth * 100) if breadth is not none else "—" }}</div><div class="k">shares up over 1 month (total return)</div></div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Sectors <span class="sm mut">market-value-weighted total returns · median valuations</span></h2>
+  <p class="note sm">The 20 S&amp;P/CSE industry groups (config/sector_overrides.yaml decides the judgement calls). Returns include dividends
+  and confirmed corporate actions, weighted by today's market value. The CSE's own index for each group (price only, so a little lower
+over periods with dividends) is shown beside ours as a check. Breadth is the share of the group's stocks up over one month.</p>
+  <div class="scroll" style="max-height:none"><table id="sec">
+    <thead><tr><th class="l" data-k="sector" data-t="s">Sector</th><th data-k="n">Stocks</th><th data-k="cap_share">Mkt cap</th><th data-k="turnover_share" title="Share of the market's median daily turnover">Turnover</th>
+      <th data-k="r1w">1w</th><th data-k="r1m">1m</th><th data-k="r3m">3m</th><th data-k="r6m">6m</th><th data-k="ytd">YTD</th><th data-k="r1y">1y</th>
+      <th data-k="index_r1m" title="The CSE's own S&amp;P/CSE index for the group, price only (a check on ours)">CSE idx 1m</th><th data-k="index_r1y" title="The CSE's own S&amp;P/CSE index for the group, price only">CSE idx 1y</th>
+      <th data-k="breadth_1m">Breadth 1m</th><th data-k="pe">Median P/E</th><th data-k="pb">Median P/B</th><th data-k="dy">Median yield</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+
+<section class="panel">
+  <h2>All ordinary shares
+    <span><button class="btn" id="csv" type="button">Download CSV</button></span>
+  </h2>
+  <p class="note sm">Total returns include dividends and confirmed splits, scrip and rights; a share event still waiting for review is
+  left out of the return rather than counted as a crash. <b>Trading cost</b> is a round trip: {{ "%.2f"|format(s.cost_per_side * 200) }}% in fees
+  plus the estimated bid-ask spread (Abdi-Ranaldo, last 120 sessions). <b>Days to trade</b> = Rs {{ "{:,.0f}".format(s.portfolio_size_lkr / 1e6) }} mn at
+  {{ "%.0f"|format(s.participation * 100) }}% of median daily turnover. Volatility and beta (one-day-lag, so slow-reacting stocks aren't
+  understated) are shown only for stocks that trade on at least half the sessions.</p>
+  <div class="filters">
+    <label>Search <input type="search" id="q" placeholder="code or name"></label>
+    <label>Sector <select id="fsec"><option value="">All</option></select></label>
+    <label>Min median turnover Rs mn <input type="number" id="fturn" min="0" step="0.5" value="0"></label>
+    <label>Max trading cost % <input type="number" id="fcost" min="0" step="0.5" value=""></label>
+    <label>Max P/E <input type="number" id="fpe" min="0" step="1" value=""></label>
+    <label>Min yield % <input type="number" id="fdy" min="0" step="0.5" value=""></label>
+    <label><input type="checkbox" id="fvoting" checked> Voting shares only</label>
+    <span class="toggle" role="group" aria-label="Show"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="watch">Watchlist</button></span>
+    <span class="toggle" role="group" aria-label="Columns"><button aria-pressed="true" data-c="perf">Returns</button><button aria-pressed="false" data-c="risk">Risk &amp; trading</button><button aria-pressed="false" data-c="val">Valuation</button></span>
+    <span class="sm mut" id="count"></span>
+  </div>
+  <div class="scroll"><table id="t"><thead></thead><tbody></tbody></table></div>
+</section>
+
+{% if s.settings.show_signals %}
+<section class="panel">
+  <h2>Rights entitlements trading today <a class="sm" href="{{ research_url }}#41-rights-entitlements">why</a></h2>
+  <p class="note sm">Each right subscribes one new share at the subscription price, so it is worth at least share price − subscription price.
+  A right trading below that is cheap relative to the share; one above it is priced like a lottery ticket. Terms marked "needs_review" were
+  read from the announcement text and are not yet confirmed: check the circular before relying on them.</p>
+  {% if s.rights %}
+  <div class="scroll" style="max-height:none"><table>
+    <thead><tr><th class="l">Right</th><th>Right price</th><th>Share price</th><th>Subscription</th><th>Value per right</th><th>Gap</th><th>Gap % of share</th><th>After one-side fee</th><th class="l">Terms</th></tr></thead>
+    <tbody>{% for r in s.rights %}<tr><td class="l sym">{{ r.right }}</td><td>{{ "%.2f"|format(r.right_price) }}</td><td>{{ "%.2f"|format(r.share_price) if r.share_price else "—" }}</td>
+      <td>{{ "%.2f"|format(r.subscription) if r.subscription is not none else "—" }}</td><td>{{ "%.2f"|format(r.value) if r.value is not none else "—" }}</td>
+      <td class="{{ 'up' if (r.gap or 0) > 0 else 'dn' if (r.gap or 0) < 0 else '' }}">{{ "%+.2f"|format(r.gap) if r.gap is not none else "—" }}</td>
+      <td>{{ "%+.1f%%"|format(r.gap_pct_share * 100) if r.gap_pct_share is not none else "—" }}</td><td>{{ "%+.1f%%"|format(r.after_cost * 100) if r.after_cost is not none else "—" }}</td>
+      <td class="l sm {{ 'warn' if r.terms_status == 'needs_review' else 'mut' }}">{{ r.terms_status }}{% if r.ex_date %} · ex {{ r.ex_date }}{% endif %}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p class="note sm mut">No rights entitlement traded in this session.</p>{% endif %}
+</section>
+{% endif %}
+</main>
+<footer>Sources: CSE closing prices and trade summaries, confirmed corporate actions, the companies' interim reports (fundamentals),
+directors' dealing notices and announcements; all in this repository under <code>data/</code>. Rebuild with <code>python -m cse.screener</code>.
+{% if s.settings.show_signals %}Signals are research findings from docs/RESEARCH.md, measured on about 14 months of data; they describe what happened
+on average, not what will happen to any one stock.{% endif %} Information only, not investment advice.</footer>
+<script id="data" type="application/json">{{ data_json|safe }}</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const SHOW_SIGNALS = D.settings.show_signals;
+const pct = (v, dp=1, sign=true) => v == null ? "—" : (sign && v > 0 ? "+" : "") + (v * 100).toFixed(dp) + "%";
+const cls = v => v == null ? "" : v > 0 ? "up" : v < 0 ? "dn" : "";
+const num = (v, dp=2) => v == null ? "—" : v.toLocaleString("en-US", {minimumFractionDigits: dp, maximumFractionDigits: dp});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// ---- sectors
+const secBody = document.querySelector("#sec tbody");
+function drawSectors(rows) {
+  secBody.innerHTML = rows.map(s => `<tr><td class="l">${esc(s.sector)}</td><td>${s.n}</td><td>${pct(s.cap_share, 1, false)}</td><td>${pct(s.turnover_share, 1, false)}</td>`
+    + ["r1w","r1m","r3m","r6m","ytd","r1y"].map(k => `<td class="${cls(s[k])}">${pct(s[k])}</td>`).join("")
+    + `<td class="mut">${pct(s.index_r1m)}</td><td class="mut">${pct(s.index_r1y)}</td><td>${pct(s.breadth_1m, 0, false)}</td><td>${num(s.pe, 1)}</td><td>${num(s.pb, 2)}</td><td>${pct(s.dy, 1, false)}</td></tr>`).join("");
+}
+drawSectors(D.sectors);
+sortable(document.querySelector("#sec"), D.sectors, drawSectors);
+
+// ---- screener
+const COLS = {
+  base: [["code","Stock","s"],["sector","Sector","s"],["mcap","Mkt cap Rs bn"],["price","Price"]],
+  perf: [["r1w","1w"],["r1m","1m"],["r3m","3m"],["r6m","6m"],["ytd","YTD"],["r1y","1y"],["off_high","Off 52w high"],["above_low","Above 52w low"]],
+  risk: [["vol","Volatility"],["beta","Beta"],["median_turnover","Med. turnover Rs mn"],["traded_share","Days traded"],["spread","Spread"],["round_trip","Trading cost"],["days_to_trade","Days to trade"],["stale_sessions","Sessions since trade"]],
+  val: [["pe","P/E"],["earnings_yield","Earnings yld"],["pb","P/B"],["roe","ROE"],["dy","Div yld"]],
+};
+const FMT = {
+  mcap: v => v == null ? "—" : num(v / 1e9, 1), price: v => num(v, 2),
+  r1w: v => pct(v), r1m: v => pct(v), r3m: v => pct(v), r6m: v => pct(v), ytd: v => pct(v), r1y: v => pct(v),
+  off_high: v => pct(v), above_low: v => pct(v), vol: v => pct(v, 0, false), beta: v => num(v, 2),
+  median_turnover: v => num(v / 1e6, 2), traded_share: v => pct(v, 0, false), spread: v => pct(v, 1, false),
+  round_trip: v => pct(v, 1, false), days_to_trade: v => v == null ? "—" : v > 99 ? ">99" : num(v, 1), stale_sessions: v => v ? String(v) : "",
+  pe: (v, r) => v != null ? num(v, 1) : r.loss ? '<span class="dn sm">loss</span>' : "—", earnings_yield: v => pct(v, 1),
+  pb: v => num(v, 2), roe: v => pct(v, 1), dy: v => pct(v, 1, false),
+};
+const COLOURED = new Set(["r1w","r1m","r3m","r6m","ytd","r1y"]);
+let view = "perf", only = "all", rows = D.rows.slice();
+const thead = document.querySelector("#t thead"), tbody = document.querySelector("#t tbody");
+const secSel = document.getElementById("fsec");
+[...new Set(D.rows.map(r => r.sector))].sort().forEach(s => secSel.insertAdjacentHTML("beforeend", `<option>${esc(s)}</option>`));
+
+function cols() { return COLS.base.concat(COLS[view]); }
+function head() {
+  thead.innerHTML = "<tr>" + cols().map(([k, lab, t]) => `<th class="${t === "s" ? "l" : ""}" data-k="${k}" data-t="${t || ""}">${lab}</th>`).join("")
+    + (SHOW_SIGNALS ? '<th class="l" data-k="nflags">Signals</th>' : "") + "</tr>";
+  thead.querySelectorAll("th").forEach(th => th.addEventListener("click", () => sortBy(th)));
+}
+function visible() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const sec = secSel.value, turn = parseFloat(document.getElementById("fturn").value) || 0;
+  const cost = parseFloat(document.getElementById("fcost").value), pe = parseFloat(document.getElementById("fpe").value);
+  const dy = parseFloat(document.getElementById("fdy").value), voting = document.getElementById("fvoting").checked;
+  return rows.filter(r => (!q || r.code.toLowerCase().includes(q) || r.name.toLowerCase().includes(q))
+    && (!sec || r.sector === sec) && r.median_turnover >= turn * 1e6
+    && (isNaN(cost) || (r.round_trip != null && r.round_trip * 100 <= cost))
+    && (isNaN(pe) || (r.pe != null && r.pe <= pe)) && (isNaN(dy) || (r.dy != null && r.dy * 100 >= dy))
+    && (!voting || r.cls === "N") && (only === "all" || r.watch));
+}
+function draw() {
+  const vis = visible();
+  tbody.innerHTML = vis.map(r => "<tr>" + cols().map(([k]) => {
+    if (k === "code") return `<td class="l"><span class="sym">${esc(r.symbol)}</span>${r.watch ? '<span class="chip">watch</span>' : ""}${r.excluded ? '<span class="chip x">excluded</span>' : ""}<br><span class="mut sm">${esc(r.name.slice(0, 36))}</span></td>`;
+    if (k === "sector") return `<td class="l sm mut">${esc(r.sector.slice(0, 26))}${r.group ? "<br>" + esc(r.group.slice(0, 26)) : ""}</td>`;
+    const f = FMT[k] || (v => v == null ? "—" : String(v));
+    return `<td class="${COLOURED.has(k) ? cls(r[k]) : ""}">${f(r[k], r)}</td>`;
+  }).join("") + (SHOW_SIGNALS ? `<td class="l sm">${r.flags.map(f => `<span class="chip f" title="${esc(f.text)}">${esc(f.kind.replace(/_/g, " "))}</span>`).join("")}</td>` : "") + "</tr>").join("");
+  document.getElementById("count").textContent = `${vis.length} of ${D.rows.length} shown`;
+}
+function sortBy(th) {
+  const k = th.dataset.k, str = th.dataset.t === "s";
+  const dir = th.getAttribute("aria-sort") === "descending" ? 1 : -1;
+  thead.querySelectorAll("th").forEach(x => x.removeAttribute("aria-sort"));
+  th.setAttribute("aria-sort", dir === 1 ? "ascending" : "descending");
+  const val = r => k === "nflags" ? r.flags.length : r[k];
+  rows.sort((a, b) => {
+    const x = val(a), y = val(b);
+    if (x == null && y != null) return 1; if (y == null && x != null) return -1; if (x == null) return 0;
+    return str ? dir * String(x).localeCompare(String(y)) : dir * (x - y);
+  });
+  draw();
+}
+function sortable(table, data, redraw) {
+  table.querySelectorAll("th[data-k]").forEach(th => th.addEventListener("click", () => {
+    const k = th.dataset.k, str = th.dataset.t === "s";
+    const dir = th.getAttribute("aria-sort") === "descending" ? 1 : -1;
+    table.querySelectorAll("th").forEach(x => x.removeAttribute("aria-sort"));
+    th.setAttribute("aria-sort", dir === 1 ? "ascending" : "descending");
+    data.sort((a, b) => {
+      const x = a[k], y = b[k];
+      if (x == null && y != null) return 1; if (y == null && x != null) return -1; if (x == null) return 0;
+      return str ? dir * String(x).localeCompare(String(y)) : dir * (x - y);
+    });
+    redraw(data);
+  }));
+}
+document.querySelectorAll(".filters input, .filters select").forEach(el => el.addEventListener("input", draw));
+document.querySelectorAll("[data-f]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); only = b.dataset.f; draw();
+}));
+document.querySelectorAll("[data-c]").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("[data-c]").forEach(x => x.setAttribute("aria-pressed", x === b)); view = b.dataset.c; head(); draw();
+}));
+document.getElementById("csv").addEventListener("click", () => {
+  const keys = ["symbol","name","sector","group","mcap","price","r1w","r1m","r3m","r6m","ytd","r1y","off_high","above_low","vol","beta",
+    "median_turnover","traded_share","spread","round_trip","days_to_trade","pe","earnings_yield","pb","roe","dy"];
+  const q = v => v == null ? "" : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  const body = [keys.join(",")].concat(visible().map(r => keys.map(k => q(r[k])).join(","))).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([body], {type: "text/csv"}));
+  a.download = `cse-screener-${D.session}.csv`; a.click();
+});
+head(); draw();
+</script>
+</body>
+</html>

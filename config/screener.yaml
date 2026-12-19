@@ -1,0 +1,7 @@
+# In plain words: Settings for the Screener page (site/screener.html).
+#
+# show_signals: the red flags (earnings miss, related-account director selling, CEO change or director
+#   retirement, limit-up run, share event waiting for review) and the rights-entitlement monitor from
+#   docs/RESEARCH.md. They are always computed into data/screener/latest.json; this switch only decides
+#   whether the PUBLIC page shows them (RESEARCH.md section 9, decision 3). Default: hidden.
+show_signals: false

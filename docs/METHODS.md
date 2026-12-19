@@ -130,6 +130,9 @@ Built from the CSE's structured announcement records (API_NOTES Q2): typed detai
 - The CSV is append-only. When a split's dates arrive after its ratio, a new complete row is appended
   (its id includes the dates record), and the earlier incomplete row is *superseded*: it no longer
   appears for review or in use.
+- **A restated dividend is one dividend.** Cash dividends on one symbol with the same amount and ex-dates
+  within 31 days are one event, and the latest announcement wins. (HARI: Rs 73 ex 23 Sep 2026, restated by a
+  "Further Announcement" as Rs 73 ex 24 Sep, was counted twice before December 2026.)
 
 ### 8.2 Total returns
 
@@ -150,6 +153,13 @@ F = 1 and D = 0. TRI_t = ∏ (1 + R).
 F ≥ 1.5, `check_adjustment` verifies that the raw close actually dropped by about F. If it didn't (an
 adjusted source) the run stops rather than adjust twice; if `history_adjusted: true` and the close
 *did* drop, it also stops. Tests cover both directions using CIC's real closes.
+
+**Share-count events still waiting for review are masked.** A rights issue, scrip or split that is still
+`needs_review` has no confirmed terms, so the unadjusted ex-date drop is not a real loss (DOCK fell 70 % at its
+rights ex-date; KZOO's worst week was −44.8 % unadjusted against −20.5 % after TERP). For each such row with an
+ex-date, the return over the interval containing it is set to **0** (unknown) instead, and the `events` column
+says so. Once the row is confirmed, the real adjustment replaces the mask. Undated rows can't be placed and
+are not masked. The live record is unaffected: it books only confirmed actions, on their ex-date.
 
 ### 8.3 Universe
 
@@ -223,7 +233,10 @@ target returns, from the minimum-variance portfolio's E[R] up to the highest E[R
   - rights: the portfolio subscribes, ⌊shares × m / n⌋ new shares at S, paid from cash. If cash is short
     it takes up what it can afford, and the trade row records the shortfall. *(Brief: "share counts adjust
     for rights"; subscribing is how they adjust.)*
-- **Scheduled rebalance**: on the first session of each month in `rebalance_months`, re-estimate,
+- **Scheduled rebalance**: on the first session of each month in `rebalance_months` **on which the lab runs**
+  (so a failed, infeasible or missed first session moves the rebalance to the next session instead of
+  skipping the quarter; a month counts as done once a `scheduled rebalance` or `inception` row is in
+  nav.csv), re-estimate,
   re-optimise, and trade every name to its new target at that close, with costs. Sells come first,
   then buys limited by cash. Trades under `min_trade_lkr` are skipped.
 - **Drift**: after each session, name i is flagged if |w_i − target_i| > max(`band_relative` × target_i,
@@ -605,6 +618,19 @@ report, so any single figure can be checked by hand.
   - Q1 is both;
   - an `unknown` column is used only when it is Q1, where both readings agree.
   Steps alternate between the two series, so a mix of quarter and year-to-date reports fills in.
+- **The EPS line can overrule its header.** Many reports print the quarter and the year to date on one EPS
+  line, and the nearest header above it is not always the right one. When the previous quarter's
+  year-to-date EPS (Y) is known, the first figure E is:
+  - **year to date** if the same line also prints E − Y (the quarter on its own). NDB's Sep 2026 line reads
+    `17.84 11.78 6.68 …` after a June year to date of 11.19, so 17.84 is nine months;
+  - **the quarter** if the line also prints Y + E (the year to date). LITE's Mar 2026 line reads
+    `1.22 0.62 4.85 …` after 3.63, so 1.22 is the quarter;
+  - left to the header when both or neither appear, or when E − Y is within twice the tolerance of zero.
+  Tolerance: 3 % of E (share counts move a little between quarters), at least 0.03. When Y is unknown, the
+  previous report's own first figure is tried at 2 %; a year-to-date match then marks both reports as year
+  to date. Before December 2026 this check didn't exist: NDB's P/E showed 1.9 instead of 4.2, and 47 P/E,
+  yield or TTM EPS values changed when it was added; the cap-weighted market P/E moved from 10.93 to 10.91
+  against the CSE's 11.0.
 - **TTM profit** = the sum of the last four consecutive quarters. Only when all four are known; otherwise
   the note says which quarter is missing. Nothing is annualised or estimated. Profit is used rather than
   EPS, so a split or bonus issue during the year doesn't mix old and new per-share figures.
@@ -624,7 +650,11 @@ report, so any single figure can be checked by hand.
   - P/B = price ÷ NAV per share, when NAV > 0;
   - ROE = TTM EPS ÷ NAV per share;
   - dividend yield = cash dividends per share with ex-dates in the last 365 days (confirmed corporate
-    actions, §8.1) ÷ price.
+    actions, §8.1) ÷ price. Each dividend is divided by the share-count factors (splits, scrip) going ex
+    after it, so it is on today's share count: CDB paid Rs 7.50 before its 10-for-1 split and Rs 1 after,
+    which is Rs 1.75 a share today (yield 5.5 %, not 26.6 %).
+- **Stale figures are a dash.** P/E and ROE need four quarters ending within 200 days of the latest close,
+  and P/B an equity figure for a period ending within 200 days (CHOU's last equity figure is from 2019).
 
 Coverage on 2026-10-07: 214 of 277 companies have P/B. 153 have a TTM profit: 131 with a P/E, 20
 loss-making, and 2 with near-zero earnings. Of the rest, 83 lack one quarter (most often Q4, whose
@@ -661,3 +691,78 @@ Agreement checks the extraction as a whole. The remaining gaps fit known differe
   fourth interim. Those companies have P/B and dividend yield, but no TTM P/E.
 - Banks and finance companies are compared on the same P/B and P/E as everyone else; no
   sector-specific measures.
+
+## 13. Screener and sectors
+
+`python -m cse.screener` → `data/screener/latest.json` → `site/screener.html` (daily, after fundamentals;
+no network). Every ordinary share (`.N0000`, `.X0000`) with a stored price.
+
+### 13.1 Per share
+
+- **Total returns** over 5, 21, 63, 126 and 252 market sessions, and year to date (from the last session of
+  the previous year). The total-return index of §8.2 (confirmed actions; share events waiting for review
+  masked) is carried forward onto the ASPI session calendar, so a stock that didn't trade on the end date
+  uses its last close. A window that starts before the stock's first price is a dash.
+- **52-week range:** today's close against the highest and lowest close in the last 252 sessions. Shown only
+  when no split, scrip or rights issue went ex in the window (unadjusted closes would mislead).
+- **Liquidity** over the last 60 sessions: median daily turnover (no trade = 0), the share of sessions with a
+  trade, and days to trade `portfolio_size_lkr` at `participation` × median turnover.
+- **Spread:** Abdi-Ranaldo (2017) close-high-low estimator over pairs of consecutive traded sessions in the
+  last 120 sessions (at least 20 pairs), the estimator of RESEARCH.md §2. **Trading cost** (round trip) =
+  2 × `cost_per_side` + spread.
+- **Volatility:** daily total returns over the last 126 sessions × √252. **Beta:** b0 + b1 from
+  r_i,t = a + b0 r_m,t + b1 r_m,t−1 against the ASPI over the last 252 sessions (at least 120). Both only
+  for stocks traded on at least half of the last 60 sessions, because stale closes understate risk.
+- **Valuation:** P/E, earnings yield, P/B, ROE and dividend yield from §12 (per company, on the voting line).
+
+### 13.2 Sectors
+
+Industry group from §6. Returns are weighted by today's market value; breadth = share of the group's
+stocks with a positive one-month return; P/E, P/B and yield are medians of the stocks that have one;
+turnover share = the group's sum of median daily turnover over the market's. The CSE's own S&P/CSE
+industry-group price index (BNK, CG, FBT …) over 1 month and 1 year is shown beside each group as a check:
+it excludes dividends, and weights by free-float market value, so small gaps are expected.
+
+### 13.3 Signals (hidden unless `config/screener.yaml` has `show_signals: true`)
+
+From RESEARCH.md §3, §4 and §7. Information about what happened, never an instruction:
+- **related_sell:** directors' related accounts net sellers in a notice announced in the last 40 sessions;
+- **earnings_miss:** the latest quarter's profit minus the same quarter a year earlier, over market value,
+  in the worst third of all such figures published in the last year, and published in the last 40 sessions;
+- **leadership:** a CEO appointment, CEO retirement or director retirement announced in the last 20 sessions;
+- **limit_up_run:** the last two closes both at least +24.5 % (the second or later day of a run);
+- **pending_action:** a rights issue, scrip or split waiting for review, undated or going ex within 20 sessions.
+
+**Rights monitor:** every rights entitlement (`.R…`) traded in the latest session, valued at share close −
+subscription price (one right = one new share). The gap to the right's close is shown as a share of the
+share price and after one side's fee. Terms come from the corporate-action file and are marked when still
+waiting for review.
+
+## 14. Portfolio lab, method v2 (`python -m cse.lab_v2`)
+
+Runs daily after the v1 lab, on the same universe, caps, schedule and drift bands, and keeps its own
+record series (`v2-si1d-cost`, config/portfolio_v2.yaml), so v1 and v2 can be compared on the same days.
+It implements RESEARCH.md §7 items 3 to 6; merging it is the approval asked for in RESEARCH.md §9,
+decision 1. v1 keeps running unchanged.
+
+- **Risk model:** daily total returns over the last `lookback_sessions` (125) sessions, carried forward on
+  non-trading days. r_i,t = a_i + b0_i m_t + b1_i m_t−1 + e_i,t with m the equal-weighted universe return;
+  beta_i = b0_i + b1_i; Σ = beta beta' × var(m) × 252 × (1 + 2ρ1) + diag(var(e_i) × 252), with ρ1 the market's
+  first-order autocorrelation (floor 0.5 on the bracket). Out of sample this gave minimum variance a realised
+  volatility of 10.5 % against 12.9 % for v1's weekly Ledoit-Wolf (RESEARCH.md §6).
+- **Costs per stock and side:** `cost_per_side` + half the Abdi-Ranaldo spread (§13.1; universe median when a
+  stock has too few traded pairs). Used in the optimiser and charged in the record.
+- **Red flags (§13.3):** `earnings_miss` and `related_sell` are *strong*: the stock's cap is 0 at every
+  rebalance, and a holding that gets one is sold at that session's close ("red-flag exit"; minimum variance
+  re-solves from today's weights, the other portfolios drop the name and scale the rest). Weaker flags
+  (`leadership`, `limit_up_run`) lower expected return by `flag_drift` over the holding period.
+- **Minimum variance (cost-aware):** maximise α'w − λ · w'(Σ × h)w − Σ c_i |w_i − w0_i| under the lab's caps,
+  with λ = `risk_aversion` (8), h = `horizon_sessions` / 252 (one quarter), w0 = today's weights, α = 0 except
+  the weaker-flag haircuts. With w0 = v1's current minimum-variance weights on 17 Dec 2026, λ = 8 gave 11.5 %
+  volatility with 31 % turnover, against 10.5 % with 59 % for plain minimum variance (λ = 1: 12.9 % / 27 %;
+  λ = 64: 10.6 % / 54 %).
+- **Risk parity** on the same Σ over the names not avoided; **equal weight** over the names not avoided.
+  **Maximum Sharpe is dropped** (CAPM expected returns ranked stocks by beta, whose sign was wrong in sample).
+- **Benchmark:** `benchmark_index` (ASTRI, the total-return ASPI), so dividends count on both sides.
+- **Outputs:** data/lab/v2/<session>.json and latest.json; record rows under the v2 series; a v2 table under
+  the live record on the Terminal (value, return, volatility, drawdown, costs paid).

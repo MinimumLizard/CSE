@@ -10,6 +10,7 @@ sector labels from cached companyProfile responses, and config/portfolio.yaml.
 from __future__ import annotations
 
 import datetime as dt
+import re
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -63,17 +64,28 @@ def daily_turnover(hist: pd.DataFrame) -> tuple[pd.Series, pd.Series]:
     return real.fillna(est), real.notna()
 
 
+SHARE_EVENTS = ("rights", "scrip", "subdivision")
+
+
 def build_tris(prices: pd.DataFrame, actions: list[dict], symbols: list[str], withholding: float,
-               history_adjusted: bool) -> dict[str, pd.DataFrame]:
+               history_adjusted: bool, pending: list[dict] | None = None) -> dict[str, pd.DataFrame]:
+    """Total-return series per symbol. `pending`: corporate-action rows still waiting for review; the
+    return across a dated pending share-count event is masked (returns.total_returns) rather than
+    counted as a crash."""
     by_sym: dict[str, list[dict]] = {}
     for a in actions:
         by_sym.setdefault(a["symbol"], []).append(a)
+    hide: dict[str, list[str]] = {}
+    for r in pending or []:
+        ex = str(r.get("ex_date") or "")[:10]
+        if r.get("type") in SHARE_EVENTS and re.fullmatch(r"\d{4}-\d{2}-\d{2}", ex):
+            hide.setdefault(r["symbol"], []).append(ex)
     out = {}
     for sym, hist in prices[prices["symbol"].isin(symbols)].groupby("symbol"):
         closes = hist.set_index("date")["close"].astype(float).sort_index()
         acts = sorted(by_sym.get(sym, []), key=lambda a: a["ex_date"])
         check_adjustment(closes, acts, history_adjusted)
-        out[sym] = total_returns(closes, acts, withholding, history_adjusted)
+        out[sym] = total_returns(closes, acts, withholding, history_adjusted, masked=hide.get(sym))
     return out
 
 

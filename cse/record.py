@@ -27,7 +27,7 @@ TRADE_COLS = ["date", "series", "portfolio", "symbol", "action", "shares", "pric
 TRADED = ("min_variance", "risk_parity", "max_sharpe", "equal_weight")
 MARKET = "market"
 MY_BOOK = "my_book"
-INDEX_UNIT = "ASI"
+INDEX_UNIT = "ASI"          # the benchmark's holdings symbol; `benchmark_index` in cfg overrides it
 
 
 @dataclass
@@ -59,11 +59,31 @@ def band(target: float, cfg: dict) -> float:
     return max(cfg["band_relative"] * target, cfg["band_absolute"])
 
 
-def is_scheduled(session: str, sessions: list[str], months: list[int]) -> bool:
-    """First trading session of a month listed in `rebalance_months`."""
+def is_scheduled(session: str, sessions: list[str], months: list[int], done: set[str] | None = None) -> bool:
+    """The first session of a month in `rebalance_months` on which the record runs.
+
+    `done`: months (YYYY-MM) in which this series already rebalanced or started. Without it, only the
+    month's first trading session qualifies (the original rule). With it, the rebalance happens on the
+    first session the lab actually runs in that month, so a failed, infeasible or missed first session
+    no longer skips the quarter's rebalance until the next quarter.
+    """
     month = session[:7]
-    first = next((s for s in sessions if s[:7] == month), None)
-    return first == session and int(session[5:7]) in months
+    if int(session[5:7]) not in months:
+        return False
+    if done is None:
+        first = next((s for s in sessions if s[:7] == month), None)
+        return first == session
+    return month not in done
+
+
+def rebalanced_months(rp: "RecordPaths", series: str) -> set[str]:
+    """Months in which `series` started or completed a scheduled rebalance (from nav.csv notes)."""
+    out = set()
+    for r in storage.read_rows(rp.nav):
+        note = r.get("note") or ""
+        if r["series"] == series and (note.startswith("inception") or note == "scheduled rebalance"):
+            out.add(r["date"][:7])
+    return out
 
 
 def last_state(rp: RecordPaths, series: str) -> tuple[str | None, dict[str, State], dict[str, float]]:
@@ -85,6 +105,10 @@ def last_state(rp: RecordPaths, series: str) -> tuple[str | None, dict[str, Stat
             st.targets[h["symbol"]] = float(h["target_weight"])
         if h["flag"] == "1":
             st.flags.add(h["symbol"])
+    for r in navs:
+        if r["date"] == last and float(r["holdings_value"] or 0) > 0 and not states[r["portfolio"]].shares:
+            raise RuntimeError(f"record/{series}: {r['portfolio']} has holdings worth {r['holdings_value']} on {last} "
+                               "but no rows in holdings.csv (an interrupted write?); fix the record before continuing")
     return last, states, navmap
 
 
@@ -140,8 +164,10 @@ def _buy_shares(value: float, price: float, cost: float) -> int:
 
 def execute(st: State, targets: dict[str, float], names: list[str], pricer: Pricer, cfg: dict,
             portfolio: str, session: str, series: str, reason: str, min_trade: float) -> list[dict]:
-    """Trade `names` to their target weights at today's price. Sells first, then buys limited by cash."""
-    c = cfg["cost_per_side"]
+    """Trade `names` to their target weights at today's price. Sells first, then buys limited by cash.
+    Cost per side is `cost_per_side`, or the stock's own figure in `cost_by_symbol` when the method has
+    one (the v2 lab: fee + half the estimated spread)."""
+    by_sym = cfg.get("cost_by_symbol") or {}
     total = st.cash + sum(sh * (pricer.price(s) or 0) for s, sh in st.shares.items())
     sells, buys = [], []
     for s in names:
@@ -158,11 +184,13 @@ def execute(st: State, targets: dict[str, float], names: list[str], pricer: Pric
         if n <= 0:
             continue
         value = n * p
+        c = by_sym.get(s, cfg["cost_per_side"])
         st.shares[s] = st.shares.get(s, 0) - n
         st.cash += value - value * c
         trades.append({"date": session, "series": series, "portfolio": portfolio, "symbol": s, "action": "sell",
                        "shares": n, "price": p, "value": value, "cost": value * c, "reason": reason})
     for s, p, diff in buys:
+        c = by_sym.get(s, cfg["cost_per_side"])
         n = _buy_shares(min(diff, st.cash), p, c)
         if n <= 0:
             continue
@@ -232,7 +260,11 @@ def _snapshot(up: Update, st: State, pricer: Pricer, portfolio: str, series: str
 
 def update(root: Path, series: str, session: str, sessions: list[str], targets: dict[str, dict[str, float]] | None,
            pricer: Pricer, actions: list[dict], aspi: dict[str, float], cfg: dict,
-           my_book: dict[str, float] | None = None) -> Update:
+           my_book: dict[str, float] | None = None, event_targets: dict[str, dict[str, float]] | None = None,
+           event_reason: str = "") -> Update:
+    """One session of the record. `aspi`: the benchmark index levels (`benchmark_index` in cfg, default the
+    ASPI). `event_targets`: portfolios to retarget today outside the schedule (the v2 lab's red-flag
+    exits), traded with `event_reason`; ignored on a scheduled rebalance day."""
     rp = RecordPaths(root)
     last, states, _ = last_state(rp, series)
     up = Update(session)
@@ -248,30 +280,36 @@ def update(root: Path, series: str, session: str, sessions: list[str], targets: 
         if targets is None:
             up.status = "no record yet and no valid targets; nothing written"
             return up
-        for p in TRADED:
+        for p in targets:
             st = State({}, dict(targets[p]), set(), float(N))
             up.trades += execute(st, st.targets, list(st.targets), pricer, cfg, p, session, series, "inception", 0.0)
             _snapshot(up, st, pricer, p, series, cfg, "inception")
         units = N / aspi[session]
         up.nav.append({"date": session, "series": series, "portfolio": MARKET, "nav": N, "cash": 0.0,
-                       "holdings_value": N, "note": f"inception; {units:.6f} ASPI units"})
-        up.holdings.append({"date": session, "series": series, "portfolio": MARKET, "symbol": INDEX_UNIT,
+                       "holdings_value": N, "note": f"inception; {units:.6f} {cfg.get('benchmark_index', 'ASPI')} units"})
+        up.holdings.append({"date": session, "series": series, "portfolio": MARKET, "symbol": cfg.get("benchmark_index", INDEX_UNIT),
                             "shares": units, "price": aspi[session], "value": N, "weight": 1.0,
                             "target_weight": 1.0, "flag": "0"})
         up.status = f"inception {session}"
     else:
-        scheduled = is_scheduled(session, sessions, cfg["rebalance_months"])
+        scheduled = is_scheduled(session, sessions, cfg["rebalance_months"], rebalanced_months(rp, series))
         skipped = scheduled and targets is None   # e.g. constraints infeasible today
         scheduled = scheduled and targets is not None
-        for p in TRADED:
+        for p in sorted((k for k in states if k not in (MARKET, MY_BOOK)),
+                        key=lambda k: (TRADED.index(k) if k in TRADED else len(TRADED), k)):
             st = states[p]
             up.trades += apply_actions(st, actions, last, session, cfg, p, series)
-            if scheduled:
+            if scheduled and p in targets:
                 st.targets = dict(targets[p])
                 names = sorted(set(st.targets) | set(st.shares))
                 up.trades += execute(st, st.targets, names, pricer, cfg, p, session, series,
                                      "scheduled rebalance", cfg["min_trade_lkr"])
                 note = "scheduled rebalance"
+            elif event_targets and p in event_targets:
+                st.targets = dict(event_targets[p])
+                names = sorted(set(st.targets) | set(st.shares))
+                up.trades += execute(st, st.targets, names, pricer, cfg, p, session, series, event_reason, cfg["min_trade_lkr"])
+                note = event_reason
             elif st.flags:
                 up.trades += execute(st, st.targets, sorted(st.flags), pricer, cfg, p, session, series,
                                      "drift band", cfg["min_trade_lkr"])
@@ -280,11 +318,12 @@ def update(root: Path, series: str, session: str, sessions: list[str], targets: 
                 note = "scheduled rebalance skipped: no valid targets today" if skipped else ""
             _snapshot(up, st, pricer, p, series, cfg, note)
         mk = states[MARKET]
-        units = mk.shares[INDEX_UNIT]
+        unit = cfg.get("benchmark_index", INDEX_UNIT)
+        units = mk.shares[unit]
         nav = units * aspi[session]
         up.nav.append({"date": session, "series": series, "portfolio": MARKET, "nav": nav, "cash": 0.0,
                        "holdings_value": nav, "note": ""})
-        up.holdings.append({"date": session, "series": series, "portfolio": MARKET, "symbol": INDEX_UNIT,
+        up.holdings.append({"date": session, "series": series, "portfolio": MARKET, "symbol": unit,
                             "shares": units, "price": aspi[session], "value": nav, "weight": 1.0,
                             "target_weight": 1.0, "flag": "0"})
         up.status = (f"updated {last} → {session}" + (" (scheduled rebalance)" if scheduled else "")
@@ -303,9 +342,11 @@ def update(root: Path, series: str, session: str, sessions: list[str], targets: 
 
 def commit(root: Path, up: Update) -> dict[str, int]:
     rp = RecordPaths(root)
-    plans = [(rp.nav, NAV_COLS, up.nav, ("date", "series", "portfolio")),
+    # nav.csv last: last_state() reads the latest nav date as "this day is complete", so a crash between
+    # writes must never leave a nav row without its holdings.
+    plans = [(rp.trades, TRADE_COLS, up.trades, None),
              (rp.holdings, HOLD_COLS, up.holdings, ("date", "series", "portfolio", "symbol")),
-             (rp.trades, TRADE_COLS, up.trades, None)]
+             (rp.nav, NAV_COLS, up.nav, ("date", "series", "portfolio"))]
     out = {}
     staged = []
     for path, cols, rows, key in plans:

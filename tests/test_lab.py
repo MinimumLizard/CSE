@@ -73,10 +73,12 @@ def test_holdings_warning_only_for_actions_the_record_can_still_book(root, clien
             "status": "needs_review", "note": "", "source_url": ""}
     rows = [dict(base, id="1:LOLC.N0000", symbol="LOLC.N0000", type="rights", ex_date="2026-03-02"),   # past
             dict(base, id="2:COMB.N0000", symbol="COMB.N0000", type="rights", ex_date="2026-10-20"),   # future
-            dict(base, id="3:HAYL.N0000", symbol="HAYL.N0000", type="rights", ex_date="")]             # unknown
+            dict(base, id="99999:HAYL.N0000", symbol="HAYL.N0000", type="rights", ex_date=""),        # unknown, recent
+            dict(base, id="3:HAYL.N0000", symbol="HAYL.N0000", type="scrip", ex_date="")]             # unknown, old
     with path.open("w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=corpactions.CA_COLS, lineterminator="\n")
         w.writeheader(); w.writerows(rows)
     out = lab.run(root, dry_run=True, min_history_override=51)
     flags = {r["id"]: r["affects_holdings"] for r in out["needs_review"]}
-    assert flags == {"1:LOLC.N0000": False, "2:COMB.N0000": True, "3:HAYL.N0000": True}
+    # an undated row warns only if announced in the last 120 days (announcement ids rise over time)
+    assert flags == {"1:LOLC.N0000": False, "2:COMB.N0000": True, "99999:HAYL.N0000": True, "3:HAYL.N0000": False}
