@@ -94,6 +94,7 @@ jobs:
       # Portfolio lab, method v2, next to v1 (docs/METHODS.md section 14). Its own record series.
       - name: Portfolio lab v2
         id: labv2
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python -m cse.lab_v2
 
@@ -124,6 +125,7 @@ jobs:
       # Screener and sector view: every ordinary share, from files already in the repo (no network).
       - name: Screener
         id: screener
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python -m cse.screener
 
