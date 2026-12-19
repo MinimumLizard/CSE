@@ -48,6 +48,7 @@ and rebuilds the ownership family tree.
 | **Ownership** | Who really owns each company, and who owns the owners? |
 | **Money flows** | Who has been buying and selling, and where are the bosses putting their own money? |
 | **Fundamentals** | Does each company's price look cheap or expensive compared with what it earns and owns? |
+| **Stock pages** | Everything about one company on one page: its chart, profits, owners, insiders' trades, news and rivals. Find one with the search box at the top of any page. |
 | **Screener** | Which stocks went up or down, how bumpy and how costly to trade each one is, and which industries are moving? |
 
 ## Every file, in one line each
@@ -75,6 +76,8 @@ and rebuilds the ownership family tree.
 | `build.py` | Paints the Terminal page and asks the other painters to paint theirs. |
 | `dealings.py` | Collects "a director bought or sold shares" notices. |
 | `flows.py` | Adds up who is buying and selling, and spots several insiders buying together. |
+| `stocks.py` | Paints one page for every company. |
+| `site_nav.py` | The menu bar and search box at the top of every page. |
 | `screener.py` | Puts every stock in one big table you can sort and filter, and adds them up by industry. |
 | `fundamentals.py` | Reads profit and what each company owns from its reports, then works out P/E, P/B and dividend yield. |
 

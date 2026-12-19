@@ -14,7 +14,6 @@ import math
 from pathlib import Path
 
 import pandas as pd
-from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import metrics, storage
 from .config import ROOT, load_universe
@@ -324,8 +323,8 @@ def lab_v2_context(root: Path) -> dict | None:
 
 
 def render(context: dict, out: Path) -> None:
-    env = Environment(loader=FileSystemLoader(Path(__file__).parent / "templates"),
-                      autoescape=select_autoescape(["html", "j2"]), trim_blocks=True, lstrip_blocks=True)
+    from .site_nav import env as site_env
+    env = site_env()
     env.filters.update(rs=f_rs, num=f_num, signed=f_signed, spct=f_spct, cls=f_cls, vol=f_vol)
     charts = {h["label"]: h["series"] for h in context["headline"] if h["series"]}
     lab = context.get("labx")
@@ -341,7 +340,12 @@ def render(context: dict, out: Path) -> None:
 def main() -> None:
     from .ownership import site as ownership_site
     out = ROOT / "site" / "index.html"
+    from . import site_nav, stocks
+    pages = stocks.build_pages(ROOT, ROOT / "site")
+    site_nav.write_search_index(ROOT, ROOT / "site", pages)
+    print(f"wrote {len(pages)} stock pages in site/stock/")
     ctx = build_context(ROOT)
+    ctx["stock_pages"] = set(pages)
     own = ownership_site.context(ROOT)
     ctx["ownership_page"] = own is not None
     ctx["flows_page"] = (ROOT / "data" / "flows" / "latest.json").exists()
@@ -361,8 +365,8 @@ def main() -> None:
     from . import fundamentals
     fc = fundamentals.page_context(ROOT)
     if fc:
-        env = Environment(loader=FileSystemLoader(Path(__file__).parent / "templates"),
-                          autoescape=select_autoescape(["html", "j2"]), trim_blocks=True, lstrip_blocks=True)
+        from .site_nav import env as site_env
+        env = site_env()
         (ROOT / "site" / "fundamentals.html").write_text(env.get_template("fundamentals.html.j2").render(
             rows=fc["rows"], c=fc["check"], n_pe=fc["n_pe"], n_pb=fc["n_pb"], n=fc["n"],
             methods_url=METHODS_URL + "#12-fundamentals"))

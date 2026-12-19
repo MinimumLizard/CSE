@@ -766,3 +766,31 @@ decision 1. v1 keeps running unchanged.
 - **Benchmark:** `benchmark_index` (ASTRI, the total-return ASPI), so dividends count on both sides.
 - **Outputs:** data/lab/v2/<session>.json and latest.json; record rows under the v2 series; a v2 table under
   the live record on the Terminal (value, return, volatility, drawdown, costs paid).
+
+## 15. Stock pages, search and the menu bar
+
+`cse.build` writes `site/stock/<CODE>.html` for every company whose voting share has a stored price
+(`cse/stocks.py`), and `site/assets/search.js` (code and name of each company with a page). Every page
+carries the same menu bar (`templates/_nav.html.j2`) with a search box: type a code or part of a name and
+press Enter, or press `/` anywhere to jump to the box.
+
+Each stock page shows:
+- **Headline figures** from §12 and §13: market value, total returns, distance from the 52-week high,
+  P/E, P/B, yield, ROE, volatility, beta, round-trip cost, median turnover and days to trade.
+- **One-year chart**, indexed to 100: the stock's total-return index (§8.2), the ASPI and the CSE's own
+  industry-group index (both price only). Markers: dividends, splits, scrip and rights at their ex-date
+  (confirmed or waiting for review), and directors' buys (▲) and sells (▼) at their trade date.
+- **Profit by quarter:** the quarterly profit series of §12.2 for the last 8 quarters, the same quarter a
+  year earlier, the change, and the trailing 12 months when all four quarters are known, each with its
+  report. **Next report:** the next quarter end plus the median of the company's past filing lags (days
+  from quarter end to upload), shown only with at least two past filings. It is an estimate.
+- **Owners:** the top 10 holders per share class in the latest *verified* shareholder table (§10.2), with
+  the change in percentage points since the previous verified table ("new" when absent before), and the
+  control chain from the ownership graph (§10.4).
+- **Directors' dealings** (latest 15 notices, §11.1), **dividends and share events** (latest 12, with their
+  review status), **announcements** (latest 15 since the daily feed began), and **peers**: the largest 12
+  voting shares in the same industry group, from the screener.
+- Red flags appear only when `config/screener.yaml` has `show_signals: true`.
+
+On the Terminal, every symbol in Panels B and C links to its stock page, and each panel folds when its title
+is clicked (remembered in the browser; the portfolio lab starts folded).

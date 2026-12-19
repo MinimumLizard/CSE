@@ -94,15 +94,12 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
 </style>
 </head>
 <body>
+{% set active = "index.html" %}{% include "_nav.html.j2" %}
 <header>
   <h1>CSE Terminal</h1>
   <span class="meta">Session <b>{{ session }}</b></span>
   <span class="meta">Built <b>{{ built_slt }}</b> Sri Lanka time (UTC+05:30)</span>
   <span class="meta">History: {{ calendar_len }} sessions since {{ calendar_start or "—" }}</span>
-  {% if ownership_page %}<span class="meta"><a href="ownership.html">Ownership →</a></span>{% endif %}
-  {% if flows_page %}<span class="meta"><a href="flows.html">Money flows →</a></span>{% endif %}
-  {% if fundamentals_page %}<span class="meta"><a href="fundamentals.html">Fundamentals →</a></span>{% endif %}
-  {% if screener_page %}<span class="meta"><a href="screener.html">Screener →</a></span>{% endif %}
 </header>
 {% if run.failed %}
 <div class="banner" role="alert">⚠ The last data run failed ({{ run.last.run_at_utc }} UTC): {{ run.last.message }}. Figures below are from the last good session, {{ session }}.</div>
@@ -171,7 +168,7 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
       <div class="scroll"><table>
         <thead><tr><th class="l">Symbol</th><th>Price</th><th>Chg%</th><th>Turnover</th></tr></thead>
         <tbody>{% for r in top_turnover %}<tr>
-          <td class="l"><span class="sym">{{ r.symbol.split(".")[0] }}</span>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.mine %}<span class="star" title="on your watchlist">★</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded (conflict of interest)">⛔</span>{% endif %}</td>
+          <td class="l"><a class="sym" href="stock/{{ r.symbol.split(".")[0] }}.html">{{ r.symbol.split(".")[0] }}</a>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.mine %}<span class="star" title="on your watchlist">★</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded (conflict of interest)">⛔</span>{% endif %}</td>
           <td>{{ r.price | num }}</td><td class="{{ r.pct | cls }}">{{ r.pct | spct }}</td><td>{{ r.turnover | rs }}</td></tr>{% endfor %}</tbody>
       </table></div>
     </div>
@@ -181,7 +178,7 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
       <div class="scroll"><table>
         <thead><tr><th class="l">Symbol</th><th>Price</th><th>Chg%</th><th>Turnover</th></tr></thead>
         <tbody>{% for r in rows %}<tr>
-          <td class="l"><span class="sym">{{ r.symbol.split(".")[0] }}</span>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.mine %}<span class="star" title="on your watchlist">★</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded (conflict of interest)">⛔</span>{% endif %}</td>
+          <td class="l"><a class="sym" href="stock/{{ r.symbol.split(".")[0] }}.html">{{ r.symbol.split(".")[0] }}</a>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.mine %}<span class="star" title="on your watchlist">★</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded (conflict of interest)">⛔</span>{% endif %}</td>
           <td>{{ r.price | num }}</td><td class="{{ r.pct | cls }}">{{ r.pct | spct }}</td><td>{{ r.turnover | rs }}</td></tr>
         {% else %}<tr><td class="l mut" colspan="4">none above the floor</td></tr>{% endfor %}</tbody>
       </table></div>
@@ -213,7 +210,7 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
       <tr class="grp"><td colspan="{{ 10 + windows | length }}">{{ g.group }}</td></tr>
       {% for r in g.rows %}
       <tr>
-        <td class="l"><span class="sym">{{ r.symbol.split(".")[0] }}</span>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded: flagged, never held by model portfolios">⛔</span>{% endif %}<br><span class="name sm">{{ r.name }}</span></td>
+        <td class="l"><a class="sym" href="stock/{{ r.symbol.split(".")[0] }}.html">{{ r.symbol.split(".")[0] }}</a>{% if r.symbol.endswith(".X0000") %}<span class="mut sm">.X</span>{% endif %}{% if r.excluded %}<span class="excl" title="excluded: flagged, never held by model portfolios">⛔</span>{% endif %}<br><span class="name sm">{{ r.name }}</span></td>
         <td>{{ r.price | num }}</td>
         <td>{% if r.traded %}<span class="{{ r.change | cls }}">{{ r.change | signed }}</span><br><span class="sm {{ r.pct | cls }}">{{ r.pct | spct }}</span>{% else %}<span class="mut sm">no trade</span>{% endif %}</td>
         <td>{% if r.pos is not none %}<span class="rng"><span class="mut sm">{{ r.lo | num }}</span><span class="bar"><i style="left:calc({{ (r.pos * 100) | round(1) }}% - 1px)"></i></span><span class="mut sm">{{ r.hi | num }}</span></span>
@@ -249,7 +246,7 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
   {% for a in announcements %}
     <li data-mine="{{ 1 if a.mine else 0 }}">
       <div class="top"><span class="date">{{ a.date }}</span><span class="tag {{ a.tag }}">{{ a.tag }}</span>
-        <span class="sym">{{ a.symbol or "—" }}</span>{% if a.excluded %}<span class="excl" title="excluded company">⛔</span>{% endif %}
+        {% if a.symbol and a.symbol in (stock_pages | default([])) %}<a class="sym" href="stock/{{ a.symbol }}.html">{{ a.symbol }}</a>{% else %}<span class="sym">{{ a.symbol or "—" }}</span>{% endif %}{% if a.excluded %}<span class="excl" title="excluded company">⛔</span>{% endif %}
         <span class="co sm">{{ a.company }}</span></div>
       <span class="title">{% if a.url %}<a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.title }}</a>{% else %}{{ a.title }} <span class="mut sm">(no PDF)</span>{% endif %}</span>
       <span class="cat">{{ a.category }}</span>
@@ -567,6 +564,25 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
                   y: { title: { display: true, text: 'Indexed to 100 at inception', color: ink2 }, ticks: { color: ink2 }, grid: { color: rule } } } } });
   }
 })();
+</script>
+<style>
+section.panel>h2{cursor:pointer}
+section.panel>h2::before{content:"▾ ";color:var(--muted)}
+section.panel.folded>h2::before{content:"▸ "}
+section.panel.folded>:not(h2){display:none}
+</style>
+<script>
+// Click a panel's title to fold it; the choice is remembered in this browser. The lab starts folded.
+document.querySelectorAll("section.panel[id]").forEach(sec => {
+  const key = "cse-fold-" + sec.id, stored = localStorage.getItem(key);
+  if (stored === "1" || (stored === null && sec.id === "panel-d")) sec.classList.add("folded");
+  sec.querySelector("h2").addEventListener("click", e => {
+    if (e.target.closest("button, a, input, select")) return;
+    const folded = sec.classList.toggle("folded");
+    localStorage.setItem(key, folded ? "1" : "0");
+    if (!folded) window.dispatchEvent(new Event("resize"));      // let charts size themselves once shown
+  });
+});
 </script>
 </body>
 </html>

@@ -57,9 +57,9 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px;max-width:1100px}
 </style>
 </head>
 <body>
+{% set active = "flows.html" %}{% include "_nav.html.j2" %}
 <header>
   <h1>CSE Money Flows</h1>
-  <span class="meta"><a href="index.html">Terminal</a> · <a href="ownership.html">Ownership</a> · <a href="screener.html">Screener</a></span>
   <span class="meta">Dealings to <b>{{ d.asof }}</b></span>
   <span class="meta">Prices: session <b>{{ d.price_session }}</b></span>
   <span class="meta">Built <b>{{ built_slt }}</b> SLT</span>

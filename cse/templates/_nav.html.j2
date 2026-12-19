@@ -1,0 +1,38 @@
+{#
+  In plain words: The menu bar at the top of every page, with the stock search box. `base` is "" for
+  pages in site/ and "../" for the stock pages in site/stock/; `active` is the current page's file.
+#}
+{% set base = base | default("") %}
+<nav class="topnav" aria-label="Site">
+  <a class="brand" href="{{ base }}index.html">CSE</a>
+  {% for href, label in nav_pages %}<a href="{{ base }}{{ href }}"{% if active == href %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+  <form class="stocksearch" role="search" onsubmit="return cseGo(this)">
+    <input name="q" list="cse-stocks" placeholder="Stock code or name" autocomplete="off" aria-label="Find a stock">
+    <datalist id="cse-stocks"></datalist>
+  </form>
+</nav>
+<style>
+.topnav{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding:7px 16px;background:#111110;border-bottom:1px solid #2c2c29;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.topnav a{color:#b4b3aa;text-decoration:none} .topnav a:hover{color:#ecebe6}
+.topnav a[aria-current=page]{color:#ecebe6;border-bottom:2px solid #3987e5}
+.topnav .brand{color:#ecebe6;font-weight:700;letter-spacing:.12em;margin-right:6px}
+.topnav .stocksearch{margin-left:auto}
+.topnav input{font:inherit;width:220px;background:#1e1e1c;color:#ecebe6;border:1px solid #2c2c29;border-radius:4px;padding:3px 8px}
+</style>
+<script src="{{ base }}assets/search.js"></script>
+<script>
+(function () {
+  const list = window.CSE_STOCKS || [], dl = document.getElementById("cse-stocks");
+  if (dl) dl.innerHTML = list.map(s => `<option value="${s.c}">${s.n.replace(/[&<>"]/g, "")}</option>`).join("");
+  window.cseGo = function (form) {
+    const raw = form.querySelector("input").value.trim().toUpperCase();
+    const q = raw.split(/[ .]/)[0];
+    const hit = raw && (list.find(s => s.c === q) || list.find(s => s.n.toUpperCase().includes(raw)));
+    if (hit) location.href = "{{ base }}stock/" + encodeURIComponent(hit.c) + ".html";
+    return false;
+  };
+  const inp = document.querySelector(".stocksearch input");
+  if (inp) inp.addEventListener("change", () => { if (list.some(s => s.c === inp.value.trim().toUpperCase())) cseGo(inp.form); });
+  document.addEventListener("keydown", e => { if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); inp && inp.focus(); } });
+})();
+</script>

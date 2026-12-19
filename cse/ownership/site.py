@@ -9,8 +9,6 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from jinja2 import Environment, FileSystemLoader, select_autoescape
-
 from ..build import METHODS_URL, script_json
 from ..config import ROOT
 
@@ -117,8 +115,8 @@ def context(root: Path = ROOT) -> dict | None:
 
 
 def render(ctx: dict, out: Path) -> None:
-    env = Environment(loader=FileSystemLoader(Path(__file__).resolve().parents[1] / "templates"),
-                      autoescape=select_autoescape(["html", "j2"]), trim_blocks=True, lstrip_blocks=True)
+    from ..site_nav import env as site_env
+    env = site_env()
     env.filters.update(bn=f_bn, pct=f_pct)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(env.get_template("ownership.html.j2").render(**ctx))

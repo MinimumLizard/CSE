@@ -47,9 +47,9 @@ details summary{cursor:pointer;color:var(--text-2)}
 </style>
 </head>
 <body>
+{% set active = "screener.html" %}{% include "_nav.html.j2" %}
 <header>
   <h1>CSE Screener</h1>
-  <span class="meta"><a href="index.html">Terminal</a> · <a href="fundamentals.html">Fundamentals</a> · <a href="ownership.html">Ownership</a> · <a href="flows.html">Money flows</a></span>
   <span class="meta">Session <b>{{ s.session }}</b> · {{ s.rows|length }} ordinary shares</span>
 </header>
 <main>
@@ -185,7 +185,7 @@ function visible() {
 function draw() {
   const vis = visible();
   tbody.innerHTML = vis.map(r => "<tr>" + cols().map(([k]) => {
-    if (k === "code") return `<td class="l"><span class="sym">${esc(r.symbol)}</span>${r.watch ? '<span class="chip">watch</span>' : ""}${r.excluded ? '<span class="chip x">excluded</span>' : ""}<br><span class="mut sm">${esc(r.name.slice(0, 36))}</span></td>`;
+    if (k === "code") return `<td class="l"><a class="sym" href="stock/${encodeURIComponent(r.code)}.html">${esc(r.symbol)}</a>${r.watch ? '<span class="chip">watch</span>' : ""}${r.excluded ? '<span class="chip x">excluded</span>' : ""}<br><span class="mut sm">${esc(r.name.slice(0, 36))}</span></td>`;
     if (k === "sector") return `<td class="l sm mut">${esc(r.sector.slice(0, 26))}${r.group ? "<br>" + esc(r.group.slice(0, 26)) : ""}</td>`;
     const f = FMT[k] || (v => v == null ? "—" : String(v));
     return `<td class="${COLOURED.has(k) ? cls(r[k]) : ""}">${f(r[k], r)}</td>`;
