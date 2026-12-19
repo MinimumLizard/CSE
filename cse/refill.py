@@ -23,7 +23,8 @@ stock-days and 1,012 index-days where both exist; docs/API_NOTES.md section 8):
   as in the original backfill).
 - market.csv and the ASTRI / S&P SL20 TRI rows: dailyMarketSummery only, which serves the latest
   two sessions. Older sessions can't be refilled; the run reports them.
-- Untouched responses under data/raw/<through>/refill/.
+- Untouched responses under data/raw/<through>/refill/, including the dailyMarketSummery behind the official
+  closes, TRI rows and market totals, so every refilled value can be replayed from its raw source.
 - Not needed: announcements (the daily fetch picks up every unseen id from the rolling list) and the
   live record (it is never restated; its next update steps over the gap as it always has).
 
@@ -71,6 +72,7 @@ class Plan:
     indices: list[str] = field(default_factory=list)    # sessions with no ASI row
     market: list[str] = field(default_factory=list)     # no market row; dailyMarketSummery still serves it
     lost_market: list[str] = field(default_factory=list)  # no market row; no longer served anywhere
+    dms_raw: bytes = field(default=b"", repr=False)       # the dailyMarketSummery response, kept with the refill
 
     @property
     def sessions(self) -> list[str]:
@@ -83,7 +85,8 @@ def _dates(path: Path, column: str | None = None, value: str | None = None) -> s
 
 def make_plan(client, paths: Paths, since: str | None = None) -> tuple[Plan, DailyMarketSummary]:
     status = validate(MarketStatus, client.call("marketStatus").data, "marketStatus")
-    dms = validate(DailyMarketSummary, client.call("dailyMarketSummery").data, "dailyMarketSummery")
+    r_dms = client.call("dailyMarketSummery")
+    dms = validate(DailyMarketSummary, r_dms.data, "dailyMarketSummery")
     latest = dms.latest.session.isoformat()
     cal_chart = validate(IndexChart, client.call("chartData", chartId=ASI_CHART, period=5).data, "chartData ASPI")
     calendar = sorted({ms_to_date(p.d).isoformat() for p in cal_chart.root})
@@ -103,7 +106,7 @@ def make_plan(client, paths: Paths, since: str | None = None) -> tuple[Plan, Dai
     if since is None:
         daily = sorted(_dates(paths.prices, "source", "daily"))
         since = daily[0] if daily else None
-    plan = Plan(latest=latest, through=through, note=note, calendar=calendar, since=since)
+    plan = Plan(latest=latest, through=through, note=note, calendar=calendar, since=since, dms_raw=r_dms.raw)
     if through is None or since is None:
         return plan, dms
     window = [d for d in calendar if since <= d <= through]
@@ -153,7 +156,9 @@ def run(client: CseClient | None = None, root: Path = ROOT, since: str | None = 
             return plan, ("nothing to refill" if not plan.sessions else "dry run: nothing fetched or written")
         through, cal = plan.through, plan.calendar
         raw_dir = paths.raw(through) / "refill"
-        raw: dict[str, bytes] = {}
+        # The market summary is the source of the official ASPI and S&P SL20 closes, the TRI rows and the market
+        # totals refilled below, so it is kept beside the history responses: every refilled value has its raw source.
+        raw: dict[str, bytes] = {"dailyMarketSummery.json": plan.dms_raw} if plan.dms_raw else {}
         period = _period(cal, plan.sessions[0])
 
         prices: list[dict] = []

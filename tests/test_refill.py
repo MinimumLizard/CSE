@@ -74,6 +74,8 @@ def test_refills_every_missing_session_from_history(fetched):
     assert [r["date"] for r in storage.read_rows(paths.market)] == ["2026-10-02", "2026-10-01"]
     assert (root / "data/raw/2026-10-02/refill/companyChartDataByStock/LOLC.N0000.json").exists()
     assert (root / "data/raw/2026-10-02/refill/chartData/1.json").exists()
+    # the market summary behind the official ASPI closes, TRI rows and market totals is kept too
+    assert (root / "data/raw/2026-10-02/refill/dailyMarketSummery.json").exists()
     assert storage.read_rows(paths.runs)[-1]["command"] == "refill"
     assert storage.read_rows(paths.runs)[-1]["status"] == "ok"
 
