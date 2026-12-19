@@ -66,10 +66,12 @@ details summary{cursor:pointer;color:var(--text-2)}
 <section class="panel">
   <h2>Sectors <span class="sm mut">market-value-weighted total returns · median valuations</span></h2>
   <p class="note sm">The 20 S&amp;P/CSE industry groups (config/sector_overrides.yaml decides the judgement calls). Returns include dividends
-  and confirmed corporate actions, weighted by today's market value. Breadth is the share of the group's stocks up over one month.</p>
+  and confirmed corporate actions, weighted by today's market value. The CSE's own index for each group (price only, so a little lower
+over periods with dividends) is shown beside ours as a check. Breadth is the share of the group's stocks up over one month.</p>
   <div class="scroll" style="max-height:none"><table id="sec">
     <thead><tr><th class="l" data-k="sector" data-t="s">Sector</th><th data-k="n">Stocks</th><th data-k="cap_share">Mkt cap</th><th data-k="turnover_share" title="Share of the market's median daily turnover">Turnover</th>
       <th data-k="r1w">1w</th><th data-k="r1m">1m</th><th data-k="r3m">3m</th><th data-k="r6m">6m</th><th data-k="ytd">YTD</th><th data-k="r1y">1y</th>
+      <th data-k="index_r1m" title="The CSE's own S&amp;P/CSE index for the group, price only (a check on ours)">CSE idx 1m</th><th data-k="index_r1y" title="The CSE's own S&amp;P/CSE index for the group, price only">CSE idx 1y</th>
       <th data-k="breadth_1m">Breadth 1m</th><th data-k="pe">Median P/E</th><th data-k="pb">Median P/B</th><th data-k="dy">Median yield</th></tr></thead>
     <tbody></tbody>
   </table></div>
@@ -136,7 +138,7 @@ const secBody = document.querySelector("#sec tbody");
 function drawSectors(rows) {
   secBody.innerHTML = rows.map(s => `<tr><td class="l">${esc(s.sector)}</td><td>${s.n}</td><td>${pct(s.cap_share, 1, false)}</td><td>${pct(s.turnover_share, 1, false)}</td>`
     + ["r1w","r1m","r3m","r6m","ytd","r1y"].map(k => `<td class="${cls(s[k])}">${pct(s[k])}</td>`).join("")
-    + `<td>${pct(s.breadth_1m, 0, false)}</td><td>${num(s.pe, 1)}</td><td>${num(s.pb, 2)}</td><td>${pct(s.dy, 1, false)}</td></tr>`).join("");
+    + `<td class="mut">${pct(s.index_r1m)}</td><td class="mut">${pct(s.index_r1y)}</td><td>${pct(s.breadth_1m, 0, false)}</td><td>${num(s.pe, 1)}</td><td>${num(s.pb, 2)}</td><td>${pct(s.dy, 1, false)}</td></tr>`).join("");
 }
 drawSectors(D.sectors);
 sortable(document.querySelector("#sec"), D.sectors, drawSectors);

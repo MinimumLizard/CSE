@@ -36,6 +36,14 @@ LIQ_SESSIONS = 60
 SPREAD_SESSIONS = 120
 LIMIT_UP = 0.245                     # the CSE's daily cap is +25 %; tick sizes make it land a little under
 FLAG_WINDOWS = {"related_sell": 40, "earnings_miss": 40, "leadership": 20}   # sessions (RESEARCH.md §3, §7)
+# The CSE's own S&P/CSE industry-group price indices (data/history/indices.csv), by group name
+SECTOR_INDEX = {"Energy": "EGY", "Materials": "MAT", "Capital Goods": "CG", "Commercial & Professional Services": "CPS",
+                "Transportation": "TRP", "Automobiles & Components": "A&C", "Consumer Durables & Apparel": "CDA",
+                "Consumer Services": "CS", "Retailing": "RET", "Food & Staples Retailing": "FSR",
+                "Food, Beverage & Tobacco": "FBT", "Household & Personal Products": "HPP",
+                "Health Care Equipment & Services": "HES", "Banks": "BNK", "Diversified Financials": "DF",
+                "Insurance": "INS", "Software & Services": "S&S", "Telecommunication Services": "TEL",
+                "Utilities": "UTI", "Real Estate Management & Development": "RE"}
 LEADERSHIP = ("APPOINTMENT OF CHIEF EXECUTIVE OFFICER", "RETIREMENT OF A DIRECTOR", "RETIREMENT OF THE CHIEF EXECUTIVE OFFICER")
 
 
@@ -328,6 +336,12 @@ def build(root: Path = ROOT) -> dict:
         r["flags"] = list(seen.values())
 
     sectors_out = sector_table(rows)
+    for sec_row in sectors_out:                 # the CSE's own sector index next to ours (price only, as a check)
+        code = SECTOR_INDEX.get(sec_row["sector"])
+        lvl = indices[indices["index"] == code].set_index("date")["value"].astype(float).reindex(sessions) if code else None
+        sec_row["index"] = code
+        sec_row["index_r1m"] = window_return(lvl, WINDOWS["r1m"]) if lvl is not None else None
+        sec_row["index_r1y"] = window_return(lvl, WINDOWS["r1y"]) if lvl is not None else None
     return {"session": session, "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "aspi": {k: window_return(aspi, n) for k, n in WINDOWS.items()} | {"ytd": since_return(aspi, prev_year_end)},
             "rows": rows, "sectors": sectors_out,

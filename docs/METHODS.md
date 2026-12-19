@@ -719,7 +719,9 @@ no network). Every ordinary share (`.N0000`, `.X0000`) with a stored price.
 
 Industry group from §6. Returns are weighted by today's market value; breadth = share of the group's
 stocks with a positive one-month return; P/E, P/B and yield are medians of the stocks that have one;
-turnover share = the group's sum of median daily turnover over the market's.
+turnover share = the group's sum of median daily turnover over the market's. The CSE's own S&P/CSE
+industry-group price index (BNK, CG, FBT …) over 1 month and 1 year is shown beside each group as a check:
+it excludes dividends, and weights by free-float market value, so small gaps are expected.
 
 ### 13.3 Signals (hidden unless `config/screener.yaml` has `show_signals: true`)
 
