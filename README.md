@@ -42,6 +42,7 @@ cse/                 python package
   dealings.py        directors' dealings      -> data/dealings/dealings.csv
   flows.py           money flows              -> site/flows.html
   fundamentals.py    earnings and book value from interim reports -> data/fundamentals/, site/fundamentals.html
+  screener.py        whole-market screener and sector view -> data/screener/, site/screener.html
   ownership/         who owns the CSE: collect.py (interim reports -> text), parse.py (top-20 tables),
                      names.py (beneficial owners), analyse.py (graph), site.py (site/ownership.html)
 config/
@@ -206,6 +207,11 @@ python -m cse.flows               # page input -> data/flows/latest.json
 ```
 
 ## Fundamentals
+
+`site/screener.html` lists every ordinary share with total returns (1 week to 1 year and year to date), 52-week range,
+volatility, beta, liquidity, estimated spread and round-trip trading cost, and valuation, with filters, three column
+views and a CSV download; a second table adds the market up by industry group (docs/METHODS.md §13). Red flags and
+the rights-entitlement monitor are computed but stay off the public page until `config/screener.yaml` turns them on.
 
 `site/fundamentals.html` shows P/E, earnings yield, P/B, ROE and dividend yield for every listed company.
 Panel B shows the P/E, P/B and Div yld columns for your watchlist. The CSE publishes no per-company earnings or

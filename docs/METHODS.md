@@ -691,3 +691,47 @@ Agreement checks the extraction as a whole. The remaining gaps fit known differe
   fourth interim. Those companies have P/B and dividend yield, but no TTM P/E.
 - Banks and finance companies are compared on the same P/B and P/E as everyone else; no
   sector-specific measures.
+
+## 13. Screener and sectors
+
+`python -m cse.screener` → `data/screener/latest.json` → `site/screener.html` (daily, after fundamentals;
+no network). Every ordinary share (`.N0000`, `.X0000`) with a stored price.
+
+### 13.1 Per share
+
+- **Total returns** over 5, 21, 63, 126 and 252 market sessions, and year to date (from the last session of
+  the previous year). The total-return index of §8.2 (confirmed actions; share events waiting for review
+  masked) is carried forward onto the ASPI session calendar, so a stock that didn't trade on the end date
+  uses its last close. A window that starts before the stock's first price is a dash.
+- **52-week range:** today's close against the highest and lowest close in the last 252 sessions. Shown only
+  when no split, scrip or rights issue went ex in the window (unadjusted closes would mislead).
+- **Liquidity** over the last 60 sessions: median daily turnover (no trade = 0), the share of sessions with a
+  trade, and days to trade `portfolio_size_lkr` at `participation` × median turnover.
+- **Spread:** Abdi-Ranaldo (2017) close-high-low estimator over pairs of consecutive traded sessions in the
+  last 120 sessions (at least 20 pairs), the estimator of RESEARCH.md §2. **Trading cost** (round trip) =
+  2 × `cost_per_side` + spread.
+- **Volatility:** daily total returns over the last 126 sessions × √252. **Beta:** b0 + b1 from
+  r_i,t = a + b0 r_m,t + b1 r_m,t−1 against the ASPI over the last 252 sessions (at least 120). Both only
+  for stocks traded on at least half of the last 60 sessions, because stale closes understate risk.
+- **Valuation:** P/E, earnings yield, P/B, ROE and dividend yield from §12 (per company, on the voting line).
+
+### 13.2 Sectors
+
+Industry group from §6. Returns are weighted by today's market value; breadth = share of the group's
+stocks with a positive one-month return; P/E, P/B and yield are medians of the stocks that have one;
+turnover share = the group's sum of median daily turnover over the market's.
+
+### 13.3 Signals (hidden unless `config/screener.yaml` has `show_signals: true`)
+
+From RESEARCH.md §3, §4 and §7. Information about what happened, never an instruction:
+- **related_sell:** directors' related accounts net sellers in a notice announced in the last 40 sessions;
+- **earnings_miss:** the latest quarter's profit minus the same quarter a year earlier, over market value,
+  in the worst third of all such figures published in the last year, and published in the last 40 sessions;
+- **leadership:** a CEO appointment, CEO retirement or director retirement announced in the last 20 sessions;
+- **limit_up_run:** the last two closes both at least +24.5 % (the second or later day of a run);
+- **pending_action:** a rights issue, scrip or split waiting for review, undated or going ex within 20 sessions.
+
+**Rights monitor:** every rights entitlement (`.R…`) traded in the latest session, valued at share close −
+subscription price (one right = one new share). The gap to the right's close is shown as a share of the
+share price and after one side's fee. Terms come from the corporate-action file and are marked when still
+waiting for review.

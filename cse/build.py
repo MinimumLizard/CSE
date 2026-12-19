@@ -318,6 +318,7 @@ def main() -> None:
     ctx["ownership_page"] = own is not None
     ctx["flows_page"] = (ROOT / "data" / "flows" / "latest.json").exists()
     ctx["fundamentals_page"] = (ROOT / "data" / "fundamentals" / "latest.csv").exists()
+    ctx["screener_page"] = (ROOT / "data" / "screener" / "latest.json").exists()
     render(ctx, out)
     print(f"wrote {out.relative_to(ROOT)}")
     if own is not None:
@@ -326,6 +327,9 @@ def main() -> None:
     from . import flows
     if flows.render(ROOT, ROOT / "site" / "flows.html"):
         print("wrote site/flows.html")
+    from . import screener
+    if screener.render(ROOT, ROOT / "site" / "screener.html"):
+        print("wrote site/screener.html")
     from . import fundamentals
     fc = fundamentals.page_context(ROOT)
     if fc:

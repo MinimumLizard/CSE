@@ -10,7 +10,7 @@ Imagine a little robot that lives on GitHub.
 - Every weekday evening, after the Colombo Stock Exchange has closed, an alarm clock wakes it up.
 - It goes to the exchange's website and politely asks what happened today: the prices, the news,
   and who bought or sold.
-- It writes everything down in notebooks, does its sums, and paints four web pages for you to read.
+- It writes everything down in notebooks, does its sums, and paints five web pages for you to read.
 - It never buys or sells anything. It only looks.
 
 The robot has three rules it never breaks:
@@ -40,7 +40,7 @@ The robot has three rules it never breaks:
 On Saturdays a second alarm clock (`.github/workflows/ownership.yml`) collects new company reports
 and rebuilds the ownership family tree.
 
-## The four web pages
+## The five web pages
 
 | Page | The question it answers |
 |---|---|
@@ -48,6 +48,7 @@ and rebuilds the ownership family tree.
 | **Ownership** | Who really owns each company, and who owns the owners? |
 | **Money flows** | Who has been buying and selling, and where are the bosses putting their own money? |
 | **Fundamentals** | Does each company's price look cheap or expensive compared with what it earns and owns? |
+| **Screener** | Which stocks went up or down, how bumpy and how costly to trade each one is, and which industries are moving? |
 
 ## Every file, in one line each
 
@@ -73,6 +74,7 @@ and rebuilds the ownership family tree.
 | `build.py` | Paints the Terminal page and asks the other painters to paint theirs. |
 | `dealings.py` | Collects "a director bought or sold shares" notices. |
 | `flows.py` | Adds up who is buying and selling, and spots several insiders buying together. |
+| `screener.py` | Puts every stock in one big table you can sort and filter, and adds them up by industry. |
 | `fundamentals.py` | Reads profit and what each company owns from its reports, then works out P/E, P/B and dividend yield. |
 
 ### The family-tree detective (`cse/ownership/`)

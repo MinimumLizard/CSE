@@ -283,10 +283,9 @@ def column_kind(eps: float, prev_ytd_eps: float, eps_line: str, tol_frac: float 
     return "ytd" if is_ytd else "quarter"
 
 
-def ttm(rows: list[dict], fye: str) -> tuple[float | None, str, str]:
-    """(trailing-12-month profit attributable to owners, in Rs; the quarter it ends; how) from one
-    company's verified report rows. Built from profit, not EPS, so a share split or bonus issue during
-    the year doesn't mix old and new per-share figures."""
+def quarters(rows: list[dict], fye: str) -> tuple[dict[tuple[int, int], float], dict[tuple[int, int], dict]]:
+    """(quarterly profit attributable to owners by (fiscal year, quarter), the report row behind each
+    quarter) from one company's verified report rows."""
     by_q: dict[tuple[int, int], dict] = {}
     for r in rows:
         fq = fiscal_quarter(r["period_date"], fye)
@@ -332,6 +331,14 @@ def ttm(rows: list[dict], fye: str) -> tuple[float | None, str, str]:
         for (fy, q), v in list(quarterly.items()):
             if q > 1 and (fy, q - 1) in ytd and (fy, q) not in ytd:
                 ytd[(fy, q)] = ytd[(fy, q - 1)] + v
+    return quarterly, by_q
+
+
+def ttm(rows: list[dict], fye: str) -> tuple[float | None, str, str]:
+    """(trailing-12-month profit attributable to owners, in Rs; the quarter it ends; how) from one
+    company's verified report rows. Built from profit, not EPS, so a share split or bonus issue during
+    the year doesn't mix old and new per-share figures."""
+    quarterly, by_q = quarters(rows, fye)
     if not quarterly:
         return None, "", ""
     last = max(quarterly)
