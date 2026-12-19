@@ -153,6 +153,62 @@ def rights_monitor(prices: pd.DataFrame, session: str, ca_rows: list[dict], cost
     return out
 
 
+def compute_flags(root: Path, sessions: list[str], prices: pd.DataFrame, pending: list[dict],
+                  caps: dict[str, float]) -> dict[str, list[dict]]:
+    """code -> red flags as of the latest session (METHODS.md §13.3; RESEARCH.md §7). Each flag carries
+    `kind`, `text` and, where it has one, `date` (when it became known)."""
+    paths = Paths(root)
+
+    def sessions_back(n: int) -> str:
+        return sessions[-n] if len(sessions) >= n else sessions[0]
+
+    flags: dict[str, list[dict]] = defaultdict(list)
+    dealings_path = root / "data" / "dealings" / "dealings.csv"
+    if dealings_path.exists():
+        since = sessions_back(FLAG_WINDOWS["related_sell"])
+        sells: dict[str, float] = defaultdict(float)
+        first: dict[str, str] = {}
+        for d in storage.read_rows(dealings_path):
+            if d["account_type"] == "related" and d["side"] == "sell" and d["announced"] >= since:
+                sells[d["symbol"]] += float(d["value"] or 0)
+                first[d["symbol"]] = min(first.get(d["symbol"], d["announced"]), d["announced"])
+        for code, value in sells.items():
+            flags[code].append({"kind": "related_sell", "date": first[code],
+                                "text": f"related-account director selling, Rs {value / 1e6:,.1f} mn "
+                                        f"in {FLAG_WINDOWS['related_sell']} sessions"})
+    since = sessions_back(FLAG_WINDOWS["leadership"])
+    for a in storage.read_rows(paths.history / "announcements.csv"):
+        if a["date"] >= since and a["category"].strip().upper() in LEADERSHIP:
+            flags[a["symbol"]].append({"kind": "leadership", "date": a["date"],
+                                       "text": f"{a['category'].strip().lower()} on {a['date']}"})
+    from .fundamentals import fyes
+    session = sessions[-1]
+    surprises = earnings_surprises(root, caps, fyes(root))
+    year_ago = (dt.date.fromisoformat(session) - dt.timedelta(days=365)).isoformat()
+    pool = [s["surprise"] for s in surprises.values() if s["published"] >= year_ago]
+    if len(pool) >= 30:
+        cut = float(np.quantile(pool, 1 / 3))
+        since = sessions_back(FLAG_WINDOWS["earnings_miss"])
+        for code, s in surprises.items():
+            if s["published"] >= since and s["surprise"] <= cut:
+                flags[code].append({"kind": "earnings_miss", "date": s["published"],
+                                    "text": f"profit for the quarter to {s['quarter']} fell vs a year earlier by "
+                                            f"{-s['surprise'] * 100:.1f}% of market value (worst third), published {s['published']}"})
+    closes = prices.pivot_table(index="date", columns="symbol", values="close").reindex(sessions[-3:])
+    if len(closes) == 3:
+        up1 = closes.iloc[2] / closes.iloc[1] - 1
+        up0 = closes.iloc[1] / closes.iloc[0] - 1
+        for sym in closes.columns:
+            if sym.endswith(EQUITY_SUFFIXES) and up1.get(sym, 0) >= LIMIT_UP and up0.get(sym, 0) >= LIMIT_UP:
+                flags[sym.split(".")[0]].append({"kind": "limit_up_run", "date": session,
+                                                 "text": "second or later day of a limit-up run"})
+    for p in pending:
+        if p["type"] in ("rights", "scrip", "subdivision") and (not p["ex_date"] or p["ex_date"] >= sessions_back(20)):
+            flags[p["symbol"].split(".")[0]].append({"kind": "pending_action", "date": p["ex_date"] or "",
+                                                     "text": f"{p['type']} waiting for review" + (f", ex {p['ex_date']}" if p["ex_date"] else "")})
+    return flags
+
+
 # --- build ------------------------------------------------------------------------------------------
 
 def build(root: Path = ROOT) -> dict:
@@ -256,52 +312,11 @@ def build(root: Path = ROOT) -> dict:
         r["loss"] = bool(f and num(f.get("ttm_eps")) is not None and num(f.get("ttm_eps")) <= 0)
         rows.append(r)
 
-    # --- signals -----------------------------------------------------------------------------------
-    def sessions_back(n: int) -> str:
-        return sessions[-n] if len(sessions) >= n else sessions[0]
-
-    flags: dict[str, list[dict]] = defaultdict(list)
-    dealings_path = root / "data" / "dealings" / "dealings.csv"
-    if dealings_path.exists():
-        since = sessions_back(FLAG_WINDOWS["related_sell"])
-        sells: dict[str, float] = defaultdict(float)
-        for d in storage.read_rows(dealings_path):
-            if d["account_type"] == "related" and d["side"] == "sell" and d["announced"] >= since:
-                sells[d["symbol"]] += float(d["value"] or 0)
-        for code, value in sells.items():
-            flags[code].append({"kind": "related_sell", "text": f"related-account director selling, Rs {value / 1e6:,.1f} mn "
-                                                                f"in {FLAG_WINDOWS['related_sell']} sessions"})
-    since = sessions_back(FLAG_WINDOWS["leadership"])
-    for a in storage.read_rows(paths.history / "announcements.csv"):
-        if a["date"] >= since and a["category"].strip().upper() in LEADERSHIP:
-            flags[a["symbol"]].append({"kind": "leadership", "text": f"{a['category'].strip().lower()} on {a['date']}"})
-    caps = {}
+    caps: dict[str, float] = {}
     for r in rows:
         if r["mcap"]:
             caps[r["code"]] = caps.get(r["code"], 0.0) + r["mcap"]
-    from .fundamentals import fyes
-    surprises = earnings_surprises(root, caps, fyes(root))
-    year_ago = (dt.date.fromisoformat(session) - dt.timedelta(days=365)).isoformat()
-    pool = [s["surprise"] for s in surprises.values() if s["published"] >= year_ago]
-    if len(pool) >= 30:
-        cut = float(np.quantile(pool, 1 / 3))
-        since = sessions_back(FLAG_WINDOWS["earnings_miss"])
-        for code, s in surprises.items():
-            if s["published"] >= since and s["surprise"] <= cut:
-                flags[code].append({"kind": "earnings_miss",
-                                    "text": f"profit for the quarter to {s['quarter']} fell vs a year earlier by "
-                                            f"{-s['surprise'] * 100:.1f}% of market value (worst third), published {s['published']}"})
-    closes = prices.pivot_table(index="date", columns="symbol", values="close").reindex(sessions[-3:])
-    if len(closes) == 3:
-        up1 = closes.iloc[2] / closes.iloc[1] - 1
-        up0 = closes.iloc[1] / closes.iloc[0] - 1
-        for sym in closes.columns:
-            if sym.endswith(EQUITY_SUFFIXES) and up1.get(sym, 0) >= LIMIT_UP and up0.get(sym, 0) >= LIMIT_UP:
-                flags[sym.split(".")[0]].append({"kind": "limit_up_run", "text": "second or later day of a limit-up run"})
-    for p in pending:
-        if p["type"] in ("rights", "scrip", "subdivision") and (not p["ex_date"] or p["ex_date"] >= sessions_back(20)):
-            flags[p["symbol"].split(".")[0]].append({"kind": "pending_action",
-                                                     "text": f"{p['type']} waiting for review" + (f", ex {p['ex_date']}" if p["ex_date"] else "")})
+    flags = compute_flags(root, sessions, prices, pending, caps)
     for r in rows:
         seen: dict[str, dict] = {}
         for f in flags.get(r["code"], []):                 # one line per kind (both share classes, repeat notices)

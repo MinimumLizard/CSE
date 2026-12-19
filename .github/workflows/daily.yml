@@ -69,6 +69,12 @@ jobs:
         continue-on-error: true
         run: python -m cse.lab
 
+      # Portfolio lab, method v2, next to v1 (docs/METHODS.md section 14). Its own record series.
+      - name: Portfolio lab v2
+        id: labv2
+        continue-on-error: true
+        run: python -m cse.lab_v2
+
       # Ownership graph re-valued at today's prices (no network; reports come from the weekly workflow).
       - name: Ownership
         id: ownership
@@ -114,10 +120,10 @@ jobs:
         with:
           path: site
 
-      - name: Fail the job if the lab, ownership, flows, fundamentals or screener step failed
-        if: steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure' || steps.screener.outcome == 'failure'
+      - name: Fail the job if a lab, ownership, flows, fundamentals or screener step failed
+        if: steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure' || steps.screener.outcome == 'failure' || steps.labv2.outcome == 'failure'
         run: |
-          echo "::error::lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}), fundamentals (${{ steps.fundamentals.outcome }}) or screener (${{ steps.screener.outcome }}) failed; the terminal was deployed with the last good output"
+          echo "::error::lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}), fundamentals (${{ steps.fundamentals.outcome }}), screener (${{ steps.screener.outcome }}) or lab v2 (${{ steps.labv2.outcome }}) failed; the terminal was deployed with the last good output"
           exit 1
 
       # Keep a record of the failure (data/runs.csv only; no market data) so the next

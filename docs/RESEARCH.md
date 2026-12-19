@@ -319,6 +319,10 @@ The intraday edges in §4 can't be tested from end-of-day data:
 
 ## 9. Decisions for you
 
+*December 2026:* decision 1 is built as a separate series (`cse/lab_v2.py`, METHODS.md §14) that starts only
+when you merge it; v1 keeps running. Decision 3's red flags and rights monitor are on the Screener page,
+hidden until you set `show_signals: true` in `config/screener.yaml`.
+
 1. **Lab method changes** (new record series `v2`):
    - cost model with spreads (lab and record);
    - single-index risk model;

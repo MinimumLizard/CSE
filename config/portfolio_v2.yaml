@@ -1,0 +1,19 @@
+# In plain words: The rules for the second, improved set of pretend-money baskets (method v2), which
+# runs next to the first set so the two can be compared. Everything not listed here is taken from
+# config/portfolio.yaml (sizes, caps, universe filters, schedule, drift bands).
+#
+# Method: docs/METHODS.md section 14; evidence: docs/RESEARCH.md sections 2, 3, 6 and 7.
+series: v2-si1d-cost            # record series label; change it (never edit history) if the method changes
+
+lookback_sessions: 125          # daily returns for the single-index risk model (the window tested in RESEARCH.md §6)
+risk_aversion: 8.0              # λ in max α'w − λ·w'Σw − Σ c|Δw|; higher = closer to plain minimum variance, more trading
+horizon_sessions: 63            # holding period the risk is scaled to (one quarter)
+default_spread: 0.025           # spread used for a stock with too few traded pairs to estimate one (median otherwise)
+
+# Expected-return haircut (over the holding period) for the weaker red flags; the strong ones
+# (earnings_miss, related_sell) are avoided and exited outright. Sizes: RESEARCH.md §3.4 and §4.3.
+flag_drift:
+  leadership: -0.045            # CEO appointment −5.1 %, director retirement −4.2 % over 20 sessions
+  limit_up_run: -0.048          # median −4.8 % over 5 sessions on the later days of a run
+
+benchmark_index: ASTRI          # total-return ASPI (dividends included); v1 compares with the price index

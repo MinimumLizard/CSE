@@ -43,11 +43,14 @@ cse/                 python package
   flows.py           money flows              -> site/flows.html
   fundamentals.py    earnings and book value from interim reports -> data/fundamentals/, site/fundamentals.html
   screener.py        whole-market screener and sector view -> data/screener/, site/screener.html
+  lab_v2.py          portfolio lab method v2 (RESEARCH.md §7), its own record series next to v1
   ownership/         who owns the CSE: collect.py (interim reports -> text), parse.py (top-20 tables),
                      names.py (beneficial owners), analyse.py (graph), site.py (site/ownership.html)
 config/
   universe.yaml      your watchlist and excluded names
   portfolio.yaml     portfolio lab settings
+  portfolio_v2.yaml  method v2 overrides (series v2-si1d-cost)
+  screener.yaml      whether the public screener shows red flags and the rights monitor
   sector_overrides.yaml
   corporate_actions_review.yaml   your confirmations of needs_review corporate actions
   ownership_aliases.yaml          spellings of one shareholder to merge (individuals are never merged automatically)
@@ -80,6 +83,8 @@ python -m cse.backfill       # one-off: ~1 year of history for every equity (abo
                              #   it reuses any raw responses already saved under data/raw/)
 python -m cse.corpactions    # one-off: ~1 year of corporate actions (about 1 h cold; cached)
 python -m cse.lab            # portfolio lab (seconds); --dry-run computes without writing
+python -m cse.lab_v2         # method v2 next to v1 (seconds); --dry-run computes without writing
+python -m cse.screener       # screener and sector view (seconds)
 python -m cse.build          # writes site/index.html (and site/ownership.html); open it in a browser
 
 # ownership tracker (needs pdftotext: apt install poppler-utils / brew install poppler)

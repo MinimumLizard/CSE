@@ -71,6 +71,7 @@ and rebuilds the ownership family tree.
 | `optimize.py` | Mixes stocks into model baskets with maths, inside safety rules. |
 | `record.py` | The pretend-money diary that never changes old pages. |
 | `lab.py` | Runs the lab's steps in order. |
+| `lab_v2.py` | A second, improved set of pretend baskets that runs next to the first, so you can see which method does better. |
 | `build.py` | Paints the Terminal page and asks the other painters to paint theirs. |
 | `dealings.py` | Collects "a director bought or sold shares" notices. |
 | `flows.py` | Adds up who is buying and selling, and spots several insiders buying together. |

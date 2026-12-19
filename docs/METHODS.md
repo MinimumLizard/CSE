@@ -735,3 +735,32 @@ From RESEARCH.md §3, §4 and §7. Information about what happened, never an ins
 subscription price (one right = one new share). The gap to the right's close is shown as a share of the
 share price and after one side's fee. Terms come from the corporate-action file and are marked when still
 waiting for review.
+
+## 14. Portfolio lab, method v2 (`python -m cse.lab_v2`)
+
+Runs daily after the v1 lab, on the same universe, caps, schedule and drift bands, and keeps its own
+record series (`v2-si1d-cost`, config/portfolio_v2.yaml), so v1 and v2 can be compared on the same days.
+It implements RESEARCH.md §7 items 3 to 6; merging it is the approval asked for in RESEARCH.md §9,
+decision 1. v1 keeps running unchanged.
+
+- **Risk model:** daily total returns over the last `lookback_sessions` (125) sessions, carried forward on
+  non-trading days. r_i,t = a_i + b0_i m_t + b1_i m_t−1 + e_i,t with m the equal-weighted universe return;
+  beta_i = b0_i + b1_i; Σ = beta beta' × var(m) × 252 × (1 + 2ρ1) + diag(var(e_i) × 252), with ρ1 the market's
+  first-order autocorrelation (floor 0.5 on the bracket). Out of sample this gave minimum variance a realised
+  volatility of 10.5 % against 12.9 % for v1's weekly Ledoit-Wolf (RESEARCH.md §6).
+- **Costs per stock and side:** `cost_per_side` + half the Abdi-Ranaldo spread (§13.1; universe median when a
+  stock has too few traded pairs). Used in the optimiser and charged in the record.
+- **Red flags (§13.3):** `earnings_miss` and `related_sell` are *strong*: the stock's cap is 0 at every
+  rebalance, and a holding that gets one is sold at that session's close ("red-flag exit"; minimum variance
+  re-solves from today's weights, the other portfolios drop the name and scale the rest). Weaker flags
+  (`leadership`, `limit_up_run`) lower expected return by `flag_drift` over the holding period.
+- **Minimum variance (cost-aware):** maximise α'w − λ · w'(Σ × h)w − Σ c_i |w_i − w0_i| under the lab's caps,
+  with λ = `risk_aversion` (8), h = `horizon_sessions` / 252 (one quarter), w0 = today's weights, α = 0 except
+  the weaker-flag haircuts. With w0 = v1's current minimum-variance weights on 17 Dec 2026, λ = 8 gave 11.5 %
+  volatility with 31 % turnover, against 10.5 % with 59 % for plain minimum variance (λ = 1: 12.9 % / 27 %;
+  λ = 64: 10.6 % / 54 %).
+- **Risk parity** on the same Σ over the names not avoided; **equal weight** over the names not avoided.
+  **Maximum Sharpe is dropped** (CAPM expected returns ranked stocks by beta, whose sign was wrong in sample).
+- **Benchmark:** `benchmark_index` (ASTRI, the total-return ASPI), so dividends count on both sides.
+- **Outputs:** data/lab/v2/<session>.json and latest.json; record rows under the v2 series; a v2 table under
+  the live record on the Terminal (value, return, volatility, drawdown, costs paid).

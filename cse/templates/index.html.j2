@@ -355,6 +355,24 @@ footer{color:var(--muted);padding:0 16px 24px;font-size:11px}
   </div>
   {% else %}<p class="mut">No record yet. Inception is the first run where the universe passes the filters.</p>{% endif %}
 
+  {% if labv2 %}{% set V = labv2.lab %}
+  <h3>Method v2, running alongside{% if labv2.inception %} since {{ labv2.inception }}{% endif %} <span class="mut">· series {{ V.series }} · benchmark {{ V.benchmark or "—" }}</span></h3>
+  <p class="mut sm">Daily single-index risk model with a one-day lag, each stock's own trading cost (fee + half the estimated spread) in the
+  optimiser and the record, trades only when they're worth their cost, and red flags avoided and exited (docs/METHODS.md §14,
+  docs/RESEARCH.md §7). {% if V.avoided %}{{ V.avoided | length }} stocks avoided today for red flags.{% endif %}
+  {% if V.event %}Today: {{ V.event }}.{% endif %} Status: {{ V.status }}{% if V.message %} ({{ V.message }}){% endif %}.</p>
+  {% if labv2.record %}
+  <div class="card"><div class="scroll"><table>
+    <thead><tr><th class="l">Portfolio</th><th>Value (Rs)</th><th>Return</th><th>Volatility</th><th>Max drawdown</th><th>Costs paid</th></tr></thead>
+    <tbody>{% for r in labv2.record %}<tr><td class="l">{{ r.label }}</td><td>{{ r.nav | rs }}</td>
+      {% if r.stats.weeks >= labv2.stats_min_weeks %}
+        <td class="{{ r.stats['return'] | cls }}">{{ r.stats['return'] | spct }}</td><td>{{ r.stats.vol | spct }}</td><td class="dn">{{ r.stats.max_drawdown | spct }}</td>
+      {% else %}<td colspan="3" class="need">shown after {{ labv2.stats_min_weeks }} weeks ({{ labv2.stats_min_weeks - r.stats.weeks }} to go)</td>{% endif %}
+      <td>{{ r.costs | spct if r.costs is not none else "—" }}</td></tr>{% endfor %}</tbody>
+  </table></div></div>
+  {% endif %}
+  {% endif %}
+
   {% if labx.flags %}
   <h3>Rebalance flags and trade list <span class="mut">· scaled to {{ L.config.portfolio_size_lkr | rs }}</span></h3>
   <div class="grid-d">

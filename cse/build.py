@@ -239,6 +239,7 @@ def build_context(root: Path = ROOT) -> dict:
         "calendar_len": len(calendar), "calendar_start": calendar[0] if calendar else None,
         "tags": ["board", "dealings", "dividend", "capital", "results", "other"],
         "labx": lab_context(root),
+        "labv2": lab_v2_context(root),
     }
 
 
@@ -293,6 +294,33 @@ def lab_context(root: Path) -> dict | None:
     return {"lab": lab, "record": record, "record_chart": chart, "rr": rr, "flags": flags,
             "inception": inception, "failed": failed, "stats_min_weeks": STATS_MIN_WEEKS, "methods_url": METHODS_URL,
             "series_order": [k for k in SERIES_ORDER if k in chart]}
+
+
+def lab_v2_context(root: Path) -> dict | None:
+    """The v2 lab's own record (METHODS.md §14), side by side with v1: value, return, volatility, drawdown
+    and trading costs paid, per portfolio, since its inception."""
+    path = root / "data" / "lab" / "v2" / "latest.json"
+    if not path.exists():
+        return None
+    lab = json.loads(path.read_text())
+    series_v2 = lab["series"]
+    navs = [r for r in storage.read_rows(root / "record" / "nav.csv") if r["series"] == series_v2]
+    trades = [t for t in storage.read_rows(root / "record" / "trades.csv") if t["series"] == series_v2]
+    by: dict[str, dict[str, float]] = {}
+    for r in navs:
+        by.setdefault(r["portfolio"], {})[r["date"]] = float(r["nav"])
+    costs: dict[str, float] = {}
+    for t in trades:
+        costs[t["portfolio"]] = costs.get(t["portfolio"], 0.0) + float(t["cost"] or 0)
+    rows = []
+    for k in SERIES_ORDER:
+        if k in by:
+            s = pd.Series(by[k])
+            first = float(s.sort_index().iloc[0])
+            rows.append({"key": k, "label": lab["labels"].get(k, k), "stats": record_stats(s),
+                         "nav": float(s.sort_index().iloc[-1]), "costs": costs.get(k, 0.0) / first if first else None})
+    return {"lab": lab, "record": rows, "inception": min((r["date"] for r in navs), default=None),
+            "stats_min_weeks": STATS_MIN_WEEKS}
 
 
 def render(context: dict, out: Path) -> None:
