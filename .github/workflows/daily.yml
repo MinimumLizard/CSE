@@ -6,11 +6,18 @@ name: daily
 
 # 11:23 UTC = 16:53 Sri Lanka time, weekdays. The CSE trades 09:30-14:30 SLT and its data
 # endpoints finish updating at about 14:57 SLT (docs/API_NOTES.md section 1). Off the hour because
-# GitHub queues the top of each hour; even so runs have started 6-8 h late, which is harmless (the
-# API serves the session until the next one opens, and the fetch refuses an open market).
+# GitHub queues the top of each hour. Even so GitHub has started runs 7-22 h late, and a run that
+# lands between the next session's open and its end-of-day update (09:30-14:57 SLT) can't collect
+# anything: that lost 1, 2, 10 and 14 Dec 2026. Hence four slots (16:53, 20:53, 00:53 and 04:53 SLT),
+# all before the next open: the first to run after the close collects the session and the others
+# find "no new session" and stop after the fetch. A run that lands mid-session ends "not ready"
+# (not a failure), and any session no run caught is filled from the history endpoints (cse.refill).
 on:
   schedule:
     - cron: "23 11 * * 1-5"
+    - cron: "23 15 * * 1-5"
+    - cron: "23 19 * * 1-5"
+    - cron: "23 23 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -51,13 +58,27 @@ jobs:
 
       # Fails the job on any API or validation error. Nothing is written in that case,
       # and the deploy job below never runs, so the previous site stays up.
+      # Outcome in steps.fetch.outputs.status: ok (new session), no_new_session, or not_ready
+      # (the API is mid-session or before its end-of-day update: nothing written, not an error).
       - name: Fetch
+        id: fetch
         run: python -m cse.fetch
 
+      # Sessions no run collected in time, from the per-stock and per-index history endpoints.
+      # Costs 3-4 API calls when nothing is missing. A failure here never blocks the day's data.
+      - name: Refill missed sessions
+        id: refill
+        continue-on-error: true
+        run: python -m cse.refill
+
       # Commit the fetched data first, so a lab problem can never lose a day of data.
+      # A run that found nothing new commits nothing (only its runs.csv line would change).
       - name: Commit data
         run: |
           git add data
+          if [ "${{ steps.fetch.outputs.status }}" = "no_new_session" ] && git diff --cached --quiet -- . ':(exclude)data/runs.csv'; then
+            git reset -q && git checkout -- data/runs.csv && echo "nothing new" && exit 0
+          fi
           git diff --cached --quiet || git commit -m "data: daily update $(date -u +%F)"
           git pull --rebase --autostash origin "$GITHUB_REF_NAME"   # data/ commits rebase cleanly over code pushes
           git push origin "HEAD:$GITHUB_REF_NAME"
@@ -66,24 +87,28 @@ jobs:
       # Allowed to fail without blocking the terminal; the job is marked failed at the end.
       - name: Portfolio lab
         id: lab
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python -m cse.lab
 
       # Portfolio lab, method v2, next to v1 (docs/METHODS.md section 14). Its own record series.
       - name: Portfolio lab v2
         id: labv2
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python -m cse.lab_v2
 
       # Ownership graph re-valued at today's prices (no network; reports come from the weekly workflow).
       - name: Ownership
         id: ownership
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: if [ -f data/raw/ownership/reports.csv ]; then python -m cse.ownership.analyse; fi
 
       # Money flows: today's dealing notices were saved by the fetch; rebuild the table and the page input.
       - name: Flows
         id: flows
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: |
           python -m cse.dealings --offline
@@ -93,19 +118,24 @@ jobs:
       # already in the repo (no network; new reports arrive with the weekly ownership workflow).
       - name: Fundamentals
         id: fundamentals
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: if [ -f data/raw/ownership/reports.csv ]; then python -m cse.fundamentals; fi
 
       # Screener and sector view: every ordinary share, from files already in the repo (no network).
       - name: Screener
         id: screener
+        if: steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python -m cse.screener
 
       - name: Build
+        id: build
+        if: ${{ steps.fetch.outputs.status == 'ok' || github.event_name == 'workflow_dispatch' }}
         run: python -m cse.build
 
       - name: Commit record
+        if: steps.build.outcome == 'success'
         run: |
           git checkout -- data/ownership 2>/dev/null || true   # re-valued daily for the page; committed weekly only
           git add data
@@ -115,15 +145,17 @@ jobs:
           git push origin "HEAD:$GITHUB_REF_NAME"
 
       - uses: actions/configure-pages@v5
+        if: steps.build.outcome == 'success'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outcome == 'success'
         id: upload
         with:
           path: site
 
-      - name: Fail the job if the lab, ownership, flows or fundamentals step failed
-        if: steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure'
+      - name: Fail the job if the refill, lab, ownership, flows or fundamentals step failed
+        if: steps.refill.outcome == 'failure' || steps.lab.outcome == 'failure' || steps.ownership.outcome == 'failure' || steps.flows.outcome == 'failure' || steps.fundamentals.outcome == 'failure'
         run: |
-          echo "::error::lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}) or fundamentals (${{ steps.fundamentals.outcome }}) failed; the terminal was deployed with the last good output"
+          echo "::error::refill (${{ steps.refill.outcome }}), lab (${{ steps.lab.outcome }}), ownership (${{ steps.ownership.outcome }}), flows (${{ steps.flows.outcome }}) or fundamentals (${{ steps.fundamentals.outcome }}) failed; the day's data was committed and the terminal shows the last good output"
           exit 1
 
       # A separate check for the screener and the v2 lab, so the step above stays as it was.
