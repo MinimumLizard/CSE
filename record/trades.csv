@@ -1014,3 +1014,7 @@ date,series,portfolio,symbol,action,shares,price,value,cost,reason
 2026-12-18,v2-si1d-cost,equal_weight,WATA.N0000,buy,2102,44.7,93959.4,1257.13153961,inception
 2026-12-18,v2-si1d-cost,equal_weight,WIND.N0000,buy,2585,36.2,93577.0,1639.59306703,inception
 2026-12-18,v2-si1d-cost,equal_weight,YORK.N0000,buy,10702,8.8,94177.6,1054.78912,inception
+2026-12-21,v2-si1d-cost,risk_parity,DIAL.N0000,sell,1395,45.9,64030.5,1064.82812973,"red-flag exit: DIAL.N0000, LCBF.N0000"
+2026-12-21,v2-si1d-cost,risk_parity,LCBF.N0000,sell,8615,5,43075,901.00594468,"red-flag exit: DIAL.N0000, LCBF.N0000"
+2026-12-21,v2-si1d-cost,equal_weight,DIAL.N0000,sell,2036,45.9,93452.4,1554.11474705,"red-flag exit: DIAL.N0000, LCBF.N0000"
+2026-12-21,v2-si1d-cost,equal_weight,LCBF.N0000,sell,18293,5,91465,1913.18650562,"red-flag exit: DIAL.N0000, LCBF.N0000"
