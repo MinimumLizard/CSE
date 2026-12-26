@@ -6,7 +6,7 @@ Each section is an unlisted company that is the largest voting block in one or m
 
 ## MILFORD EXPORTS (CEYLON) (PVT) LIMITED
 
-Look-through value Rs 323.2 bn. Largest voting block in: LMF (33.57%, influence), MELS (42.97%, influence)
+Look-through value Rs 322.1 bn. Largest voting block in: LMF (33.57%, influence), MELS (42.97%, influence)
 
 **LMF** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/486_1786097741071.pdf) (2 passages naming an ultimate or indirect owner)
 
@@ -28,7 +28,7 @@ Recognised: *ultimate parent*: Milford Exports Ceylon; *immediate and ultimate p
 
 ## Axiata Investments (Labuan) Limited
 
-Look-through value Rs 305.2 bn. Largest voting block in: CALF (99.05%, controlled), DIAL (73.75%, controlled)
+Look-through value Rs 319.5 bn. Largest voting block in: CALF (99.05%, controlled), DIAL (73.75%, controlled)
 
 **CALF** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/1101_1778671533531.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -56,7 +56,7 @@ Recognised: *ultimate parent*: Axiata Group Berhad
 
 ## British American Tobacco International Holdings B.V.
 
-Look-through value Rs 289.8 bn. Largest voting block in: CTC (84.13%, controlled)
+Look-through value Rs 289.7 bn. Largest voting block in: CTC (84.13%, controlled)
 
 **CTC** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/460_1776699315164.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -82,7 +82,7 @@ Look-through value Rs 114.3 bn. Largest voting block in: LOFC (96.29%, controlle
 
 ## Paints & General Industries Limited
 
-Look-through value Rs 54.5 bn. Largest voting block in: CHMX (50.55%, controlled), CIC (53.31%, controlled)
+Look-through value Rs 53.7 bn. Largest voting block in: CHMX (50.55%, controlled), CIC (53.31%, controlled)
 
 **CHMX** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/492_1780654665589.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -104,7 +104,7 @@ Recognised: *parent*: CIC Holdings PLC; *ultimate parent*: Paints and General In
 
 ## Indian Oil Corporation Limited, India
 
-Look-through value Rs 50.2 bn. Largest voting block in: LIOC (75.12%, controlled)
+Look-through value Rs 49.8 bn. Largest voting block in: LIOC (75.12%, controlled)
 
 **LIOC** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/729_1782205466931.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -114,7 +114,7 @@ Recognised: *ultimate controlling party*: the Recommended Practices
 
 ## RUBBER INVESTMENT TRUST LTD
 
-Look-through value Rs 45.0 bn. Largest voting block in: BUKI (20.04%, influence)
+Look-through value Rs 44.4 bn. Largest voting block in: BUKI (20.04%, influence)
 
 **BUKI** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/456_1784644891818.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -126,7 +126,7 @@ Look-through value Rs 45.0 bn. Largest voting block in: BUKI (20.04%, influence)
 
 ## DB INTERNATIONAL TRUST (StNGAPORE) LtMtTEDlpGp GLASS PRIVATE LtM|TED
 
-Look-through value Rs 43.9 bn. Largest voting block in: GLAS (78.65%, controlled)
+Look-through value Rs 44.1 bn. Largest voting block in: GLAS (78.65%, controlled)
 
 **GLAS** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/666_1782983755189.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -136,7 +136,7 @@ Recognised: *ultimate parent*: Blackstone Inc; *parent*: PGP Glass Private Limit
 
 ## AMBEON CONSOLIDATED (PRIVATE) LIMITED
 
-Look-through value Rs 40.9 bn. Largest voting block in: GREG (81.43%, controlled), MDL (51.03%, controlled), PHAR (77.63%, controlled), TAP (50.16%, controlled)
+Look-through value Rs 40.6 bn. Largest voting block in: GREG (81.43%, controlled), MDL (51.03%, controlled), PHAR (77.63%, controlled), TAP (50.16%, controlled)
 
 **GREG** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/782_1788225476521.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -172,7 +172,7 @@ Recognised: *ultimate parent*: Ambeon The line items; *parent*: Ambeon Capital P
 
 ## Browns Hotels And Resorts Limited
 
-Look-through value Rs 40.3 bn. Largest voting block in: EDEN (95.22%, controlled), HSIG (64.29%, controlled), PALM (98.92%, controlled), SHOT (60.50%, controlled), STAF (69.33%, controlled)
+Look-through value Rs 40.1 bn. Largest voting block in: EDEN (95.22%, controlled), HSIG (64.29%, controlled), PALM (98.92%, controlled), SHOT (60.50%, controlled), STAF (69.33%, controlled)
 
 **EDEN** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/533_1787622959118.pdf) (12 passages naming an ultimate or indirect owner)
 
@@ -248,23 +248,9 @@ Recognised: *ultimate parent*: C T Holdings PLC; *ultimate parent*: C T Holdings
 
 > line 386: Condensed Interim Financial Statements 30th September 2026 ⏎ 3.   The Company continues to evaluate options to complete the actions taken to date as per the disclosed intention to de-list and merge the operations of the Company with Cargills Dairies (Pvt) ⏎ Ltd, a wholly owned subsidiary in the Cargills Group of Companies to create a unified entity focusing on carrying out the dairy operations of the Group. However, consequent to the Company ⏎ being non-compliant with Rule 7.13.1 (a) as of 01 July 2018, the Securities of the Company has been transferred to Watch List on 01 July 2018, Subsequently, with the introduction of the ⏎ Second Board under Section 7.13.2(I)(c) , the Company's securiti
 
-## Akbar Brothers Pvt Ltd
-
-Look-through value Rs 37.5 bn. Largest voting block in: WIND (36.35%, influence)
-
-**WIND** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2173_1787564122433.pdf) (4 passages naming an ultimate or indirect owner)
-
-> line 2146: Overview: We are expanding our renewable energy portfolio through the development ⏎ of a 6.5 MWdc / 5 MWac floating solar power plant on the Dambuluoya Reservoir, ⏎ undertaken by our wholly owned subsidiary, Diya Janani (Pvt) Ltd. With an estimated ⏎ investment of Rs. 1,176 million, the project represents one of the first private-sector ⏎ Financial Reports
-
-> line 9786: include the 100 MW Rividhanavi solar ⏎ project in Siyambalanduwa and Diya ⏎ Janani, a 6.5 MWdc / 5 MWac floating solar ⏎ The project was developed in collaboration with Vidullanka PLC and executed under   power project being developed on the ⏎ WindForce’s full Engineering, Procurement, and Construction (EPC) scope. Constructed   Dambuluoya Reservoir. WindForce PLC, ⏎ on 27 acres of high-salinity land previously unsuitable for agriculture, the plant now   through its wholly owned subsidiary Diya ⏎ contributes approximately 19.5 GWh of clean energy annually to the national grid,   Janani (Pvt) Ltd, entered into a standard ⏎ transforming otherwise unproductive land into a valuable renewable ene
-
-> line 22647: Leadership ⏎ 1.2 Ultimate Controlling Party ⏎ The Directors are of the opinion that the Company has no parent entity or ultimate controlling party as at the reporting date. ⏎ The Strategic Report
-
-> line 22933: Annual Report 2025/26   281 ⏎ LKAS 12, nor does it specifically include   to the parent (Controlling Interest) and   the year are included in the consolidated ⏎ Overview ⏎ requirements relating to interest and   attributable to minority shareholders with   financial statements from the date the ⏎ penalties associated with uncertain tax   non-controlling interest.   Group gains control until the date the ⏎ treatments. The Company determines   Group ceases to control the subsidiary. ⏎ whether to consider each uncertain tax   Subsidiaries ⏎ Leadership ⏎ treatment separately or together with one   Subsidiaries are those entities controlled   Profit or loss and each component of other ⏎ or more o
-
 ## Schaffters (Private) Limited
 
-Look-through value Rs 37.4 bn. Largest voting block in: BFN (92.84%, controlled), CFVF (83.01%, controlled), JINS (74.24%, controlled), JXG (62.17%, controlled)
+Look-through value Rs 37.7 bn. Largest voting block in: BFN (92.84%, controlled), CFVF (83.01%, controlled), JINS (74.24%, controlled), JXG (62.17%, controlled)
 
 **BFN** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1072_1788922002073.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -300,6 +286,20 @@ Look-through value Rs 37.4 bn. Largest voting block in: BFN (92.84%, controlled)
 
 > line 7506: Janashakthi PLC | Finan cial Statem ents 2025/26   129 ⏎ (b) Elimination of fair value gains on indirect holdings ⏎ First Capital Holdings PLC (“FCH”), a subsidiary of the Company, holds equity interests of 5.78% in Janashakthi Insurance ⏎ PLC, with an investment cost of LKR 324 million, and 1.01% in Janashakthi Finance PLC, with an investment cost of LKR ⏎ 32 million, representing a combined investment cost of approximately LKR 357 million. In FCH’s standalone financial ⏎ statements, both investments are measured at fair value through profit or loss (FVTPL).
 
+## Akbar Brothers Pvt Ltd
+
+Look-through value Rs 37.2 bn. Largest voting block in: WIND (36.35%, influence)
+
+**WIND** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2173_1787564122433.pdf) (4 passages naming an ultimate or indirect owner)
+
+> line 2146: Overview: We are expanding our renewable energy portfolio through the development ⏎ of a 6.5 MWdc / 5 MWac floating solar power plant on the Dambuluoya Reservoir, ⏎ undertaken by our wholly owned subsidiary, Diya Janani (Pvt) Ltd. With an estimated ⏎ investment of Rs. 1,176 million, the project represents one of the first private-sector ⏎ Financial Reports
+
+> line 9786: include the 100 MW Rividhanavi solar ⏎ project in Siyambalanduwa and Diya ⏎ Janani, a 6.5 MWdc / 5 MWac floating solar ⏎ The project was developed in collaboration with Vidullanka PLC and executed under   power project being developed on the ⏎ WindForce’s full Engineering, Procurement, and Construction (EPC) scope. Constructed   Dambuluoya Reservoir. WindForce PLC, ⏎ on 27 acres of high-salinity land previously unsuitable for agriculture, the plant now   through its wholly owned subsidiary Diya ⏎ contributes approximately 19.5 GWh of clean energy annually to the national grid,   Janani (Pvt) Ltd, entered into a standard ⏎ transforming otherwise unproductive land into a valuable renewable ene
+
+> line 22647: Leadership ⏎ 1.2 Ultimate Controlling Party ⏎ The Directors are of the opinion that the Company has no parent entity or ultimate controlling party as at the reporting date. ⏎ The Strategic Report
+
+> line 22933: Annual Report 2025/26   281 ⏎ LKAS 12, nor does it specifically include   to the parent (Controlling Interest) and   the year are included in the consolidated ⏎ Overview ⏎ requirements relating to interest and   attributable to minority shareholders with   financial statements from the date the ⏎ penalties associated with uncertain tax   non-controlling interest.   Group gains control until the date the ⏎ treatments. The Company determines   Group ceases to control the subsidiary. ⏎ whether to consider each uncertain tax   Subsidiaries ⏎ Leadership ⏎ treatment separately or together with one   Subsidiaries are those entities controlled   Profit or loss and each component of other ⏎ or more o
+
 ## SUNSHINE WILMAR (PRIVATE) LIMITED
 
 Look-through value Rs 35.2 bn. Largest voting block in: WATA (77.02%, controlled)
@@ -318,7 +318,7 @@ Recognised: *ultimate parent*: May 2026
 
 ## PEOPLES' BANK
 
-Look-through value Rs 34.3 bn. Largest voting block in: PINS (75.00%, controlled), PLC (75.00%, controlled)
+Look-through value Rs 34.0 bn. Largest voting block in: PINS (75.00%, controlled), PLC (75.00%, controlled)
 
 **PINS** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/1465_1773076682109.pdf) (8 passages naming an ultimate or indirect owner)
 
@@ -376,7 +376,7 @@ Recognised: *ultimate parent*: Lamurep Investments accounted for as an equity tr
 
 ## Vallibel Investments (Pvt) Limited
 
-Look-through value Rs 29.4 bn. Largest voting block in: VFIN (51.44%, controlled)
+Look-through value Rs 29.3 bn. Largest voting block in: VFIN (51.44%, controlled)
 
 **VFIN** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/949_1780570235029.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -388,7 +388,7 @@ Look-through value Rs 29.4 bn. Largest voting block in: VFIN (51.44%, controlled
 
 ## Prime Lands (Pvt) Ltd
 
-Look-through value Rs 25.7 bn. Largest voting block in: PLR (75.15%, controlled)
+Look-through value Rs 24.7 bn. Largest voting block in: PLR (75.15%, controlled)
 
 **PLR** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2279_1780582782665.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -404,7 +404,7 @@ Recognised: *ultimate parent*: Prime Lands; *immediate and ultimate parent*: Pri
 
 ## Senthilverl Holdings (Pvt) Ltd
 
-Look-through value Rs 24.2 bn. Largest voting block in: CFLB (20.14%, influence), SWAD (35.08%, influence)
+Look-through value Rs 23.9 bn. Largest voting block in: CFLB (20.14%, influence), SWAD (35.08%, influence)
 
 **CFLB** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/504_1788204596987.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -420,7 +420,7 @@ Look-through value Rs 24.2 bn. Largest voting block in: CFLB (20.14%, influence)
 
 ## SHING KWAN INVESTMENT COMPANY LIMITED 1
 
-Look-through value Rs 24.0 bn. Largest voting block in: OSEA (38.43%, influence)
+Look-through value Rs 23.9 bn. Largest voting block in: OSEA (38.43%, influence)
 
 **OSEA** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/628_1772705611455.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -428,7 +428,7 @@ Look-through value Rs 24.0 bn. Largest voting block in: OSEA (38.43%, influence)
 
 ## MAZAGON DOCK SHIPBUILDERS LIMITED
 
-Look-through value Rs 20.7 bn. Largest voting block in: DOCK (51.00%, controlled)
+Look-through value Rs 20.8 bn. Largest voting block in: DOCK (51.00%, controlled)
 
 **DOCK** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/442_1780629551320.pdf) (2 passages naming an ultimate or indirect owner)
 
@@ -448,7 +448,7 @@ Look-through value Rs 19.7 bn. Largest voting block in: CTEA (66.61%, controlled
 
 ## Prima Limited, Singapore
 
-Look-through value Rs 18.1 bn. Largest voting block in: GRAN (45.45%, influence)
+Look-through value Rs 18.4 bn. Largest voting block in: GRAN (45.45%, influence)
 
 **GRAN** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/671_1777977423734.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -460,23 +460,9 @@ Look-through value Rs 18.1 bn. Largest voting block in: GRAN (45.45%, influence)
 
 > line 27782: Ceylon Warehouse Complex (Private) Limited   20,248   89,420   367,448   477,116 ⏎ 105,009   475,396   1,886,078   2,466,483 ⏎ *Above leases will expire on year 2042. ⏎ (c) The Company is the Parent Company of Ceylon Aquatech (Private) Limited, and ultimate Parent Company of Ceylon ⏎ Pioneer Breeder Limited and confirms their commitment, in present circumstances to continue financial support in the ⏎ business operations and to meet financial obligations. As the Parent and ultimate Parent Company of the above companies, ⏎ CGE has no intention or inclination of withdrawing their support or reducing the scale of operations of the above company ⏎ in the forthcoming 12 months. ⏎ Management Discus
 
-## First Capital Limited
-
-Look-through value Rs 17.2 bn. Largest voting block in: FCT (89.36%, controlled)
-
-**FCT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1426_1780919037689.pdf) (7 passages naming an ultimate or indirect owner)
-
-> line 9337: In strict alignment   The Sustainability   This Committee   The Committee   The Annual Report   This working   Beyond reporting, ⏎ with SLFRS S1 and   Management   ensures that   facilitates the   and Sustainability   group ensures   the group supports ⏎ S2, the ultimate   Committee (SMC)   sustainability   integration of   Reporting   the accuracy and   the execution ⏎ responsibility for   of the Intermediate   strategies are   sustainability   Working Group   completeness of all   of sustainability ⏎ the Company’s   Parent Company   aligned with   into corporate   (ASWG) of the   disclosures, manages   initiatives and ⏎ sustainability   provides high-level   core business   strategy and ri
-
-> line 15253: anti-corruption programme/ policy to review its suitability, adequacy   required. ⏎ and effectiveness, and implement improvements as appropriate? ⏎ 15   Does the Company have a policy on political contributions that   Yes. There is a defined process to be followed and the policy ⏎ either prohibits such contributions or if it does not, requires such   requires such contributions to be disclosed in the Annual report. ⏎ contributions to be publicly disclosed?   No political contributions were made during the period. ⏎ 16   Does the Company disclose its ultimate beneficial owner/s?   Yes. Please refer page 281. ⏎ 17   Which of the following information does the Company disclose for all   Not App
-
-> line 16862: The Board is accountable for ensuring a robust   { The minutes of the BAC and BIRMC   { The Company appointed a Group level ⏎ internal control system to protect shareholders'   meetings are tabled at regular Board   Chief Information Security Officer (CISO) ⏎ investments and company assets. It has   meetings. The report of the BAC and   with the necessary expertise ⏎ assigned the task of overseeing the adequacy   BIRMC are provided in the annual   { Appointment of Authorised Officer for the ⏎ of these controls to the Board Audit Committee,   report.   reporting of ultimate beneficial owners to ⏎ along with other responsibilities. Additionally,   { The BAC reviews and approves the   the Regis
-
-> line 17782: and the debentures issued by the Company   misstatements, whether due to fraud or error; selecting and applying appropriate accounting ⏎ are listed on the Colombo Stock Exchange.   policies; and making accounting estimates that are reasonable in the circumstances. ⏎ The staff strength of the Company as at 31 ⏎ March 2026 is 16 (31 March 2025 – 18).   The Board of Directors acknowledges their responsibility as set out in the “Annual Report of ⏎ the Board of Directors” and “Statement of Director’s Responsibility” and the certification on the ⏎ 1.2 Parent Entity and Ultimate Parent   statement of financial position on pages 262 to 264 , 265 , 278 respectively. ⏎ Entity ⏎ The Financial Statement
-
 ## Lanka Olex Cables (Private) Ltd
 
-Look-through value Rs 16.8 bn. Largest voting block in: KCAB (75.00%, controlled)
+Look-through value Rs 16.7 bn. Largest voting block in: KCAB (75.00%, controlled)
 
 **KCAB** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/672_1788172126496.pdf) (6 passages naming an ultimate or indirect owner)
 
@@ -492,13 +478,27 @@ Recognised: *ultimate parent*: ACL Cables 2.2.1 Statement of Presentation PLC; *
 
 ## E.W. Balasuriya & Co.(Pvt) Ltd.
 
-Look-through value Rs 16.3 bn. Largest voting block in: SFCL (51.90%, controlled)
+Look-through value Rs 16.5 bn. Largest voting block in: SFCL (51.90%, controlled)
 
 **SFCL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/441_1782384644167.pdf) (2 passages naming an ultimate or indirect owner)
 
 > line 12989: Limited   Securities and Exchange Commission   Business ⏎ E W Balasuriya and Company (Private) Limited, ⏎ of Sri Lanka, engaged in providing   Model ⏎ which is incorporated and domiciled in Sri Lanka ⏎ brokerage services for trading of ⏎ is the immediate and ultimate parent enterprise of   equity and debt securities in the   Our Story in ⏎ Senkadagala Finance PLC.   Colombo Stock Exchange.   2025/26 ⏎ Governance ⏎ There were no significant changes in the nature of
 
 > line 19660: Personnel, are those having authority and responsibility for planning, directing, and controlling the activities of the ⏎ entity. ⏎ The Company carries out transactions in ordinary course of business on an arm’s length basis at commercial rates ⏎ with the parties who defined as related party. ⏎ 46.1 Parent and ultimate controlling party ⏎ E W Balasuriya and Company (Private) Limited is identified as the immediate and ultimate parent enterprise of the ⏎ Company. ⏎ 46.2 Transactions with Key Management Personnel (KMP) ⏎ Accordingly, the Board of Directors of the Company (inclusive of Executive and Non-Executive Directors) and of ⏎ the parent company have been identified as “Key Management Pers
+
+## First Capital Limited
+
+Look-through value Rs 16.5 bn. Largest voting block in: FCT (89.36%, controlled)
+
+**FCT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1426_1780919037689.pdf) (7 passages naming an ultimate or indirect owner)
+
+> line 9337: In strict alignment   The Sustainability   This Committee   The Committee   The Annual Report   This working   Beyond reporting, ⏎ with SLFRS S1 and   Management   ensures that   facilitates the   and Sustainability   group ensures   the group supports ⏎ S2, the ultimate   Committee (SMC)   sustainability   integration of   Reporting   the accuracy and   the execution ⏎ responsibility for   of the Intermediate   strategies are   sustainability   Working Group   completeness of all   of sustainability ⏎ the Company’s   Parent Company   aligned with   into corporate   (ASWG) of the   disclosures, manages   initiatives and ⏎ sustainability   provides high-level   core business   strategy and ri
+
+> line 15253: anti-corruption programme/ policy to review its suitability, adequacy   required. ⏎ and effectiveness, and implement improvements as appropriate? ⏎ 15   Does the Company have a policy on political contributions that   Yes. There is a defined process to be followed and the policy ⏎ either prohibits such contributions or if it does not, requires such   requires such contributions to be disclosed in the Annual report. ⏎ contributions to be publicly disclosed?   No political contributions were made during the period. ⏎ 16   Does the Company disclose its ultimate beneficial owner/s?   Yes. Please refer page 281. ⏎ 17   Which of the following information does the Company disclose for all   Not App
+
+> line 16862: The Board is accountable for ensuring a robust   { The minutes of the BAC and BIRMC   { The Company appointed a Group level ⏎ internal control system to protect shareholders'   meetings are tabled at regular Board   Chief Information Security Officer (CISO) ⏎ investments and company assets. It has   meetings. The report of the BAC and   with the necessary expertise ⏎ assigned the task of overseeing the adequacy   BIRMC are provided in the annual   { Appointment of Authorised Officer for the ⏎ of these controls to the Board Audit Committee,   report.   reporting of ultimate beneficial owners to ⏎ along with other responsibilities. Additionally,   { The BAC reviews and approves the   the Regis
+
+> line 17782: and the debentures issued by the Company   misstatements, whether due to fraud or error; selecting and applying appropriate accounting ⏎ are listed on the Colombo Stock Exchange.   policies; and making accounting estimates that are reasonable in the circumstances. ⏎ The staff strength of the Company as at 31 ⏎ March 2026 is 16 (31 March 2025 – 18).   The Board of Directors acknowledges their responsibility as set out in the “Annual Report of ⏎ the Board of Directors” and “Statement of Director’s Responsibility” and the certification on the ⏎ 1.2 Parent Entity and Ultimate Parent   statement of financial position on pages 262 to 264 , 265 , 278 respectively. ⏎ Entity ⏎ The Financial Statement
 
 ## B G INVESTMENTS (PVT) LIMITED
 
@@ -518,7 +518,7 @@ Recognised: *parent*: BG Capital
 
 ## Skyworld Overseas Holdings Limited
 
-Look-through value Rs 14.8 bn. Largest voting block in: RICH (25.37%, influence)
+Look-through value Rs 14.9 bn. Largest voting block in: RICH (25.37%, influence)
 
 **RICH** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/509_1788174558791.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -530,7 +530,7 @@ Look-through value Rs 14.8 bn. Largest voting block in: RICH (25.37%, influence)
 
 ## RPC Plantation Management Services (Pvt) Ltd
 
-Look-through value Rs 14.6 bn. Largest voting block in: AINS (40.29%, influence), KGAL (79.68%, controlled), NAMU (67.98%, controlled)
+Look-through value Rs 14.4 bn. Largest voting block in: AINS (40.29%, influence), KGAL (79.68%, controlled), NAMU (67.98%, controlled)
 
 **AINS** — [Errata to the Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/1405_1782268687110.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -580,7 +580,7 @@ Recognised: *parent*: RPC Where appropriate
 
 ## Culture Financial Holdings Ltd
 
-Look-through value Rs 13.4 bn. Largest voting block in: UBC (70.84%, controlled), UBF (85.97%, controlled)
+Look-through value Rs 12.5 bn. Largest voting block in: UBC (70.84%, controlled), UBF (85.97%, controlled)
 
 **UBC** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/1047_1772185238175.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -604,7 +604,7 @@ Recognised: *ultimate controlling party*: CG Corp Panama
 
 ## Global Rubber Industries (Private) Limited
 
-Look-through value Rs 12.0 bn. Largest voting block in: CINS (22.25%, influence)
+Look-through value Rs 12.3 bn. Largest voting block in: CINS (22.25%, influence)
 
 **CINS** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/367_1777000128567.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -618,7 +618,7 @@ Look-through value Rs 12.0 bn. Largest voting block in: CINS (22.25%, influence)
 
 ## Finco Holdings (Pvt) Ltd
 
-Look-through value Rs 11.4 bn. Largest voting block in: WLTH (27.19%, influence)
+Look-through value Rs 11.3 bn. Largest voting block in: WLTH (27.19%, influence)
 
 **WLTH** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/3479_1784115525552.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -627,16 +627,6 @@ Look-through value Rs 11.4 bn. Largest voting block in: WLTH (27.19%, influence)
 > line 7324: Notes to the Financial Statements ⏎ 1. REPORTING ENTITY   There were no significant changes in the nature of the principal ⏎ activities of the Company during the financial year. ⏎ 1.1 Name of the Company ⏎ WealthTrust Securities PLC   1.5 Parent Entity and Ultimate Parent Entity ⏎ (Formerly WealthTrust Securities ⏎ The Company does not have an identifiable parent of its own. ⏎ Limited). ⏎ 2.1 BASIS OF PREPARATION ⏎ 1.2 Domicile and Legal Form
 
 > line 9022: 30.1 Terms and Conditions ⏎ The pricing applicable to such transactions is based on the assessment of risk and pricing model of the ⏎ company and is comparable with what is applied to transactions between the company and its unrelated ⏎ customers. ⏎ 30.2 Parent and Ultimate Controlling Party ⏎ The Company does not have an identifiable parent of its own.
-
-## FINANCIAL TRUST LIMITED
-
-Look-through value Rs 10.6 bn. Largest voting block in: CIT (38.22%, influence)
-
-**CIT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/610_1781869814742.pdf) (2 passages naming an ultimate or indirect owner)
-
-> line 876: 1) Shareholder approval is required by Special Resolution for the acquisition from or disposal of ⏎ substantial assets to Related Companies. [Subject to exemptions as per Rule 9.14.9 (3)] ⏎ 2) Substantial value of the asset or the value of the consideration relating to such asset exceeds 1/3 ⏎ of the Total Assets. ⏎ (3) Rule 9.14.9(1) does not apply to: ⏎ a) Transactions between the Listed entity and a wholly owned subsidiary. ⏎ b) Transaction between wholly owned subsidiaries of the Listed Entity. ⏎ c) Takeover offer made by the Listed Entity in accordance with Takeovers and Mergers Code 1995 ⏎ (as amended). ⏎ d) Any transaction entered into by the Listed Entity with a bank as principal, on
-
-> line 3111: 15   Capital Commitments ⏎ There were no material capital commitments as at 31st March, 2026. ⏎ 16   Contingent Liabilities ⏎ There were no material contingent liabilities as at 31st March, 2026. ⏎ 17   Related Party Disclosures ⏎ (a) Parent and Ultimate Controlling Party ⏎ The Company does not have an identifiable parent on its own. ⏎ (b) Transactions with Key Management Personnel ⏎ (i) Definition of Key Management Personnel ⏎ According to Sir Lanka Accounting Standard - LAKAS 24 ‘Related Party Disclosures’, Key Management personnel are those ⏎ having authority and responsibility for planning, directing and controlling activities of the entity. Accordingly, Board of
 
 ## Ashthi Holdings (Private) Limited
 
@@ -658,21 +648,19 @@ Look-through value Rs 10.6 bn. Largest voting block in: CALH (26.88%, influence)
 
 > line 14045: Rs.   Rs.   Rs.   Rs. ⏎ Logicare (Private) Limited   100% Owned Subsidiary   -   -   (31,570,039)   (24,553,707) ⏎ Less - Provision for Impairment ⏎ of Amount Due From Related ⏎ Party (Note 27.1)   -   -   1,334,946   1,254,540 ⏎ Ashthi Holdings (Pvt) Ltd   Ultimate Holding Company   18,643,472   -   -   - ⏎ 18,643,472   -   (30,235,093)   (23,299,167) ⏎ 27.1   Movement for Impairment on Amount Due From Related Party ⏎ Balance as at 01st April   1,254,540   -
 
-## LAUGFS HOLDINGS LTD
+## FINANCIAL TRUST LIMITED
 
-Look-through value Rs 10.4 bn. Largest voting block in: LGL (74.02%, controlled)
+Look-through value Rs 10.4 bn. Largest voting block in: CIT (38.22%, influence)
 
-**LGL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1020_1796010134401.pdf) (2 passages naming an ultimate or indirect owner)
+**CIT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/610_1781869814742.pdf) (2 passages naming an ultimate or indirect owner)
 
-Recognised: *parent*: LAUGFS 2.1 Statement of Compliance benefit obligation
+> line 876: 1) Shareholder approval is required by Special Resolution for the acquisition from or disposal of ⏎ substantial assets to Related Companies. [Subject to exemptions as per Rule 9.14.9 (3)] ⏎ 2) Substantial value of the asset or the value of the consideration relating to such asset exceeds 1/3 ⏎ of the Total Assets. ⏎ (3) Rule 9.14.9(1) does not apply to: ⏎ a) Transactions between the Listed entity and a wholly owned subsidiary. ⏎ b) Transaction between wholly owned subsidiaries of the Listed Entity. ⏎ c) Takeover offer made by the Listed Entity in accordance with Takeovers and Mergers Code 1995 ⏎ (as amended). ⏎ d) Any transaction entered into by the Listed Entity with a bank as principal, on
 
-> line 10454: LAUGFS Terminals Ltd   Operation of LPG storage terminal ⏎ LYNQ Energy FZCO   Trading and export of liquefied petroleum gas and other related products ⏎ 1.4   Parent Entity and Ultimate   2.   SIGNIFICANT ACCOUNTING   through profit or loss that have been ⏎ Parent Entity   POLICIES   measured at fair value and defined ⏎ The Company’s parent entity is LAUGFS   2.1   Statement of Compliance   benefit obligation which is measured at ⏎ Holdings Limited. In the opinion of the   The financial statement of LAUGFS Gas   present value of the obligation. ⏎ directors, the Company’s controlling   PLC and its Subsidiaries (the Group) have ⏎ party is LAUGFS Holdings Limited   The financial statements are 
-
-> line 13203: 13.   INVESTMENTS IN SUBSIDIARIES (CONTD..) ⏎ 13.4   The Impact Arising from the designation of SLOGAL Energy DMCC pursuant to Execrative Order 13902 by the ⏎ U.S department of the Treasury’s Office of Foreign Assets Control (“OFAC”) on 09 October 2025 on the financial ⏎ statement of the Group and Company. ⏎ On 9 October 2025, Slogal Energy DMCC (“SLOGAL”), a wholly owned subsidiary of LAUGFS Gas PLC, was designated by the United ⏎ States Department of the Treasury’s Office of Foreign Assets Control (“OFAC”) under Executive Order 13902 and included on the ⏎ Specially Designated Nationals and Blocked Persons (“SDN”) List. Neither LAUGFS Gas PLC nor any other entity within the Group has ⏎ been
+> line 3111: 15   Capital Commitments ⏎ There were no material capital commitments as at 31st March, 2026. ⏎ 16   Contingent Liabilities ⏎ There were no material contingent liabilities as at 31st March, 2026. ⏎ 17   Related Party Disclosures ⏎ (a) Parent and Ultimate Controlling Party ⏎ The Company does not have an identifiable parent on its own. ⏎ (b) Transactions with Key Management Personnel ⏎ (i) Definition of Key Management Personnel ⏎ According to Sir Lanka Accounting Standard - LAKAS 24 ‘Related Party Disclosures’, Key Management personnel are those ⏎ having authority and responsibility for planning, directing and controlling activities of the entity. Accordingly, Board of
 
 ## SERENITY LAKE LEISURE (PVT) LTD
 
-Look-through value Rs 10.2 bn. Largest voting block in: HUNA (89.91%, controlled)
+Look-through value Rs 10.1 bn. Largest voting block in: HUNA (89.91%, controlled)
 
 **HUNA** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/546_1788535123530.pdf) (11 passages naming an ultimate or indirect owner)
 
@@ -684,9 +672,21 @@ Look-through value Rs 10.2 bn. Largest voting block in: HUNA (89.91%, controlled
 
 > line 9040: 20.   Related party transactions ⏎ Group   Company ⏎ Relationship   2026   2025   2026   2025 ⏎ Rs.   Rs.   Rs.   Rs. ⏎ 20.1   Amounts due from related parties - Current ⏎ TAD Lanka Holdings (Pvt) Ltd   Ultimate parent   189,095,619   -   528,202,295   673,303,797 ⏎ Hunas Falls Hotels (Pvt) Ltd   Subsidiary   -   -   4,497,844   - ⏎ Rainforest Hotels (Pvt) Ltd   Subsidiary   -   -   418,408   - ⏎ Boulder Gardens (Pvt) Ltd   Subsidiary   -   -   617,200   - ⏎ Hunas Properties (Pvt) Ltd   Subsidiary   -   -   47,500   - ⏎ Suriyakanda Plantations (Pvt) Ltd   Subsidiary   -   -   89,628,274   -
 
+## LAUGFS HOLDINGS LTD
+
+Look-through value Rs 10.0 bn. Largest voting block in: LGL (74.02%, controlled)
+
+**LGL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1020_1796010134401.pdf) (2 passages naming an ultimate or indirect owner)
+
+Recognised: *parent*: LAUGFS 2.1 Statement of Compliance benefit obligation
+
+> line 10454: LAUGFS Terminals Ltd   Operation of LPG storage terminal ⏎ LYNQ Energy FZCO   Trading and export of liquefied petroleum gas and other related products ⏎ 1.4   Parent Entity and Ultimate   2.   SIGNIFICANT ACCOUNTING   through profit or loss that have been ⏎ Parent Entity   POLICIES   measured at fair value and defined ⏎ The Company’s parent entity is LAUGFS   2.1   Statement of Compliance   benefit obligation which is measured at ⏎ Holdings Limited. In the opinion of the   The financial statement of LAUGFS Gas   present value of the obligation. ⏎ directors, the Company’s controlling   PLC and its Subsidiaries (the Group) have ⏎ party is LAUGFS Holdings Limited   The financial statements are 
+
+> line 13203: 13.   INVESTMENTS IN SUBSIDIARIES (CONTD..) ⏎ 13.4   The Impact Arising from the designation of SLOGAL Energy DMCC pursuant to Execrative Order 13902 by the ⏎ U.S department of the Treasury’s Office of Foreign Assets Control (“OFAC”) on 09 October 2025 on the financial ⏎ statement of the Group and Company. ⏎ On 9 October 2025, Slogal Energy DMCC (“SLOGAL”), a wholly owned subsidiary of LAUGFS Gas PLC, was designated by the United ⏎ States Department of the Treasury’s Office of Foreign Assets Control (“OFAC”) under Executive Order 13902 and included on the ⏎ Specially Designated Nationals and Blocked Persons (“SDN”) List. Neither LAUGFS Gas PLC nor any other entity within the Group has ⏎ been
+
 ## Bank of Ceylon-No. 1
 
-Look-through value Rs 9.9 bn. Largest voting block in: MBSL (76.56%, controlled)
+Look-through value Rs 9.7 bn. Largest voting block in: MBSL (76.56%, controlled)
 
 **MBSL** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/380_1778582067797.05.12.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -708,7 +708,7 @@ Recognised: *ultimate parent*: Bank of Ceylon
 
 ## GRAPHIT KROPFMUHL GMBH
 
-Look-through value Rs 9.7 bn. Largest voting block in: BOGA (86.46%, controlled)
+Look-through value Rs 9.6 bn. Largest voting block in: BOGA (86.46%, controlled)
 
 **BOGA** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/664_1773052650885.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -732,7 +732,7 @@ Look-through value Rs 7.6 bn. Largest voting block in: ELPL (61.64%, controlled)
 
 ## MUTHOOT FINANCE LIMITED
 
-Look-through value Rs 7.4 bn. Largest voting block in: AAF (78.41%, controlled)
+Look-through value Rs 7.5 bn. Largest voting block in: AAF (78.41%, controlled)
 
 **AAF** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1108_1788183772927.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -756,25 +756,9 @@ Recognised: *ultimate parent*: Wayamba POLICIES Plantations
 
 > line 3478: During the year, the principal activities of the Malwatte   Each material class of similar items is presented separately ⏎ Valley Plantations PLC were the cultivation, manufacture,   in the Financial Statements. Items of a dissimilar nature ⏎ sale and export Black Tea and Rubber and the sale of   or function are presented separately unless they are ⏎ solar generators and other crops.   immaterial. ⏎ 1.3   Ultimate Parent enterprise   3.   SUMMARY OF SIGNIFICANT ACCOUNTING ⏎ The Company’s ultimate parent undertaking is Wayamba   POLICIES ⏎ Plantations (Pvt) Ltd.   3.1   Comparative information ⏎ 1.4   Date of authorization for issues   The presentation and classification of the financial ⏎ st
 
-## SOFTLOGIC RETAIL HOLDINGS (PRIVATE) LIMITED
-
-Look-through value Rs 6.8 bn. Largest voting block in: ODEL (98.79%, controlled)
-
-**ODEL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/960_1788178035241.pdf) (3 passages naming an ultimate or indirect owner)
-
-> line 3524: 1.   CORPORATE INFORMATION   Softlogic Brands (Pvt) Ltd   1.2   Principal Activities and ⏎ 1.1   General   Softlogic Brands (Pvt) Ltd is a limited   Nature of Operations ⏎ Odel PLC is a public limited liability   liability Company incorporated and   During the year, the principal activities of ⏎ Company incorporated and domiciled   domiciled in Sri Lanka. The registered   the Group were as follows. ⏎ in Sri Lanka whose shares are publicly   office of the Company is located at No. ⏎ traded in the Colombo Stock Exchange.   14, De Fonseka Place, Colombo 05.   Parent Company ⏎ The registered office of Odel PLC is   During the year, the principal activities of ⏎ located at No 475/32, Kotte Road, 
-
-> line 5767: Amount due from Other companies ⏎ Softlogic Retail (Pvt) Ltd   Other Related   -   -   105,142,622   77,065,959 ⏎ Softlogic Mobile Distribution (Pvt) ⏎ Ltd   Other Related   -   -   2,000,000   2,000,000 ⏎ Softlogic BPO Services (Pvt) Ltd   Other Related   -   -   1,694,380   1,220,800 ⏎ Softlogic Holdings PLC   Ultimate Parent   -   -   1,510,394   400,954 ⏎ Softlogic Restaurants (Pvt) Ltd   Other Related   24,121,943   11,825,844   40,480,635   74,095,480 ⏎ Softlogic City Hotels (Pvt) Ltd   Other Related   -   77,471   -   77,471 ⏎ Softlogic Life Insurance PLC   Other Related   282,894   -   296,241   13,347 ⏎ Ceysand Resorts (Pvt) Ltd   Other Related   -   -   100,000   100,000 ⏎ Future A
-
-> line 6332: Amount due to other companies ⏎ Softlogic Retail (Pvt) Ltd   Other related   34,974,501   37,185,080   45,294,149   105,580,943 ⏎ Softlogic BPO Services (Pvt) Ltd   Other related   323,857,912   291,798,081   422,820,109   380,921,634 ⏎ Softlogic Corporate Services (Pvt) Ltd   Other related   17,276,152   15,842,505   31,478,043   29,713,813 ⏎ Softlogic Destination Management Ltd   Other related   -   213,000   688,700   901,600 ⏎ Softlogic Holdings PLC   Ultimate parent   225,241,183   374,887,340   761,586,411   979,734,988 ⏎ Softlogic Information Technologies ⏎ (Pvt) Ltd   Other related   3,191,919   5,068,456   3,973,337   5,519,885 ⏎ Softlogic Communications (Pvt) Ltd   Other related   
-
-**ODEL** — [Interim Financial Statements for the Quarter ended 30th September 2026](https://cdn.cse.lk/cmt/upload_report_file/960_1794366817936.pdf) (1 passages naming an ultimate or indirect owner)
-
-> line 715: 11   Related party transactions   Group   Company ⏎ 2026/27   2025/26   2026/27   2025/26 ⏎ LKR   LKR   LKR   LKR ⏎ Ultimate Parent ⏎ Slae of goods   -   -   -   - ⏎ Purchase of goods   -   -   -   - ⏎ Rendering of services   -   5,040,000   -   5,040,000 ⏎ Receiving of services   9,245,977   52,967,580   -   - ⏎ Guarantee fees paid   -   -   -   -
-
 ## ARCASIA INVESTMENTS & TRADING (PVT) LTD
 
-Look-through value Rs 6.7 bn. Largest voting block in: AFS (26.82%, influence)
+Look-through value Rs 6.6 bn. Largest voting block in: AFS (26.82%, influence)
 
 _No passage naming an ultimate or indirect owner. The registry (Companies (Amendment) Act No. 12 of 2025, beneficial-ownership register) is the remaining source._
 
@@ -788,6 +772,22 @@ Recognised: *ultimate parent*: LOLC Holdings PLC
 
 > line 10768: as the “Group” individually as Group entities) and the Group’s   been prepared on the historical cost basis, except for the following ⏎ interest in equity accounted investees.   material items in the statement of financial position. ⏎ The immediate parent of Sierra Cables PLC is Browns Investments   ~ Fair value through other comprehensive income financial assets ⏎ PLC, and the ultimate parent is LOLC Holdings PLC.   are measured at fair value; ⏎ ~ Defined benefit obligations is carried at the present value of the ⏎ 1.2. PRINCIPAL ACTIVITIES AND NATURE OF   defined benefit. ⏎ OPERATIONS ⏎ ~ Land, buildings and motor vehicles are measured at cost at
 
+## SOFTLOGIC RETAIL HOLDINGS (PRIVATE) LIMITED
+
+Look-through value Rs 6.4 bn. Largest voting block in: ODEL (98.79%, controlled)
+
+**ODEL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/960_1788178035241.pdf) (3 passages naming an ultimate or indirect owner)
+
+> line 3524: 1.   CORPORATE INFORMATION   Softlogic Brands (Pvt) Ltd   1.2   Principal Activities and ⏎ 1.1   General   Softlogic Brands (Pvt) Ltd is a limited   Nature of Operations ⏎ Odel PLC is a public limited liability   liability Company incorporated and   During the year, the principal activities of ⏎ Company incorporated and domiciled   domiciled in Sri Lanka. The registered   the Group were as follows. ⏎ in Sri Lanka whose shares are publicly   office of the Company is located at No. ⏎ traded in the Colombo Stock Exchange.   14, De Fonseka Place, Colombo 05.   Parent Company ⏎ The registered office of Odel PLC is   During the year, the principal activities of ⏎ located at No 475/32, Kotte Road, 
+
+> line 5767: Amount due from Other companies ⏎ Softlogic Retail (Pvt) Ltd   Other Related   -   -   105,142,622   77,065,959 ⏎ Softlogic Mobile Distribution (Pvt) ⏎ Ltd   Other Related   -   -   2,000,000   2,000,000 ⏎ Softlogic BPO Services (Pvt) Ltd   Other Related   -   -   1,694,380   1,220,800 ⏎ Softlogic Holdings PLC   Ultimate Parent   -   -   1,510,394   400,954 ⏎ Softlogic Restaurants (Pvt) Ltd   Other Related   24,121,943   11,825,844   40,480,635   74,095,480 ⏎ Softlogic City Hotels (Pvt) Ltd   Other Related   -   77,471   -   77,471 ⏎ Softlogic Life Insurance PLC   Other Related   282,894   -   296,241   13,347 ⏎ Ceysand Resorts (Pvt) Ltd   Other Related   -   -   100,000   100,000 ⏎ Future A
+
+> line 6332: Amount due to other companies ⏎ Softlogic Retail (Pvt) Ltd   Other related   34,974,501   37,185,080   45,294,149   105,580,943 ⏎ Softlogic BPO Services (Pvt) Ltd   Other related   323,857,912   291,798,081   422,820,109   380,921,634 ⏎ Softlogic Corporate Services (Pvt) Ltd   Other related   17,276,152   15,842,505   31,478,043   29,713,813 ⏎ Softlogic Destination Management Ltd   Other related   -   213,000   688,700   901,600 ⏎ Softlogic Holdings PLC   Ultimate parent   225,241,183   374,887,340   761,586,411   979,734,988 ⏎ Softlogic Information Technologies ⏎ (Pvt) Ltd   Other related   3,191,919   5,068,456   3,973,337   5,519,885 ⏎ Softlogic Communications (Pvt) Ltd   Other related   
+
+**ODEL** — [Interim Financial Statements for the Quarter ended 30th September 2026](https://cdn.cse.lk/cmt/upload_report_file/960_1794366817936.pdf) (1 passages naming an ultimate or indirect owner)
+
+> line 715: 11   Related party transactions   Group   Company ⏎ 2026/27   2025/26   2026/27   2025/26 ⏎ LKR   LKR   LKR   LKR ⏎ Ultimate Parent ⏎ Slae of goods   -   -   -   - ⏎ Purchase of goods   -   -   -   - ⏎ Rendering of services   -   5,040,000   -   5,040,000 ⏎ Receiving of services   9,245,977   52,967,580   -   - ⏎ Guarantee fees paid   -   -   -   -
+
 ## Nilaveli Beach Hotels (Pvt) Ltd
 
 Look-through value Rs 6.1 bn. Largest voting block in: TANG (30.74%, influence)
@@ -798,7 +798,7 @@ Look-through value Rs 6.1 bn. Largest voting block in: TANG (30.74%, influence)
 
 ## Renuka Enterprises (Private) Limited
 
-Look-through value Rs 5.8 bn. Largest voting block in: COCO (56.57%, controlled), RAL (53.03%, controlled)
+Look-through value Rs 5.9 bn. Largest voting block in: COCO (56.57%, controlled), RAL (53.03%, controlled)
 
 **COCO** — [Interim Financial Statements for the Quarter ended 30th September 2026](https://cdn.cse.lk/cmt/upload_report_file/461_1794573172381.11.2026.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -815,26 +815,6 @@ Look-through value Rs 5.6 bn. Largest voting block in: GHLL (63.57%, controlled)
 **GHLL** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/541_1780571306065.06.2026%29%20-%20FINAL.pdf) (1 passages naming an ultimate or indirect owner)
 
 > line 2026: ability to continue as a going concern. ⏎ Operations   function are presented separately unless ⏎ The principle activity of the Company is   Therefore, these Financial Statements   they are immaterial. ⏎ hoteliering.   continue to be prepared on the going   3. MATERIAL ACCOUNTING POLICIES ⏎ concern basis.   The Accounting policies set out below ⏎ 1.3 Principal and Ultimate Parent ⏎ 2.5. Changes in accounting policies   have been consistently applied to all ⏎ The parent company is Galadari ⏎ The accounting policies adopted by the   periods presented in these Financial ⏎ Brothers Co. (LLC) and the ultimate ⏎ Company are consistent with those of   Statements. The changes to accounting ⏎ parent 
-
-## Durdans Management Services Ltd Sri Lanka
-
-Look-through value Rs 5.4 bn. Largest voting block in: CHL (67.93%, controlled)
-
-**CHL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/514_1781614612327.pdf) (7 passages naming an ultimate or indirect owner)
-
-Recognised: *ultimate parent*: Durdans Management Services Ltd
-
-> line 9454: Liability Company, incorporated and domiciled in Sri Lanka   other events are recognised when they occur and are recorded ⏎ under the provisions of companies Act No. 07 of 2007 and   in the accounting records and reported in the financial ⏎ listed on the Colombo Stock Exchange. The registered office   statements in the periods to which they relate, except for ⏎ and the principal place of business are located at No. 03,   information on cash flows. ⏎ Alfred Place, Colombo 03.   3.3   Basis of Measurement ⏎ The Company’s ultimate parent undertaking is Durdans   The financial statements have been prepared on the historical ⏎ Management Services Ltd, which is a Company incorporated   cost conven
-
-> line 10228: expected changes in these factors. ⏎ 12.1.3 Credit Risk exposure relating to Other Financial Assets ⏎ The Group’s other financial assets comprise equity investments, investments in unit trusts and deposits with financial institutions. All ⏎ these investments are made after obtaining approval of the Board of Directors. ⏎ 12.1.4 Credit Risk exposure relating to Amounts due from Related Parties ⏎ The Group’s amounts due from related parties comprise balances receivable from the ultimate parent company, while the Company’s ⏎ amounts due from related parties comprise balances receivable from the ultimate parent company and subsidiary companies. ⏎ 12.1.5 Credit Risk exposure relating to Cash and C
-
-> line 11735: prices. The governance structure is disclosed in the “Report of the Related Party Transactions Review Committee.” The nature of the ⏎ relationships and the list of Directors of each subsidiary and affiliate company are disclosed in Note 33.5 to the financial statements. ⏎ Outstanding current account balances at year end are unsecured, interest free and settlement occurs in cash. ⏎ The sales to and purchases from related parties and interest on interest bearing borrowings are made at terms equivalent to those that ⏎ prevail in arm’s length transactions. ⏎ 33.2   Substantial Shareholding and Ultimate Parent Company ⏎ The Company’s ultimate parent company is Durdans Management Services Ltd, whi
-
-> line 11764: Commission Directive issued under Section 13(c) of the Securities and Exchange Commission Act. ⏎ 33.5   Nature of the Relationships and the List of Directors of each Subsidiary and Entities under Common Directorship ⏎ 33.5.1 Nature of the Relationships ⏎ Name of the Company   Relationship ⏎ Ceylon Hospital PLC   Company ⏎ Durdans Management Services Ltd   Ultimate parent ⏎ Durdans Medical and Surgical Hospital (Pvt) Ltd   Subsidiary ⏎ Ceygen Biotech (Pvt) Ltd   Subsidiary ⏎ Amrak Institute of Medical Sciences (Pvt) Ltd   Subsidiary ⏎ Amrak Ebek (Pvt) Ltd   Entities under common directorship ⏎ Tudawe Brothers (Pvt) Ltd   Entities under common directorship
-
-**CHL** — [Interim Financial Statements for the Quarter ended 30th September 2026](https://cdn.cse.lk/cmt/upload_report_file/514_1794479394508.pdf) (1 passages naming an ultimate or indirect owner)
-
-> line 666: For the Six Months Ended 30 September   Nature   Group   Company ⏎ 2026   2025   2026   2025 ⏎ (Rs.'000)   (Rs.'000)   (Rs.'000)   (Rs.'000) ⏎ Ultimate parent ⏎ Management fee paid   Recurrent   73,236   67,312   53,183   47,959 ⏎ Dividend paid   Non Recurrent   112,813   102,579   110,718   100,652 ⏎ Debenture interest received   Recurrent   1,519   1,122   -   - ⏎ Subsidiaries
 
 ## Hayleys Plantation Services (Private) Limited
 
@@ -864,9 +844,29 @@ Recognised: *ultimate parent*: Hayleys PLC
 
 > line 21012: Hayleys Produce Marketing Limited   Manufacturing Organic No. 400, Deans Road, Colombo 10   The Financial Statements are presented in ⏎ Teas   Sri Lankan Rupees (Rs.), which is the Group’s ⏎ functional and presentation currency. All ⏎ 1.2   Holding Company   financial information presented in Sri Lankan ⏎ The Company is a subsidiary of Hayleys Plantation Services (Pvt) Ltd which is a subsidiary of   Rupees has been given to the nearest rupee, ⏎ Dipped Products PLC whose ultimate parent enterprise is Hayleys PLC.   unless stated otherwise. ⏎ 1.3   Date of Authorization for issue   2.5   Materiality and Aggregation ⏎ The financial statements of Talawakelle Tea Estates PLC for the year ended 31
 
+## Durdans Management Services Ltd Sri Lanka
+
+Look-through value Rs 5.4 bn. Largest voting block in: CHL (67.93%, controlled)
+
+**CHL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/514_1781614612327.pdf) (7 passages naming an ultimate or indirect owner)
+
+Recognised: *ultimate parent*: Durdans Management Services Ltd
+
+> line 9454: Liability Company, incorporated and domiciled in Sri Lanka   other events are recognised when they occur and are recorded ⏎ under the provisions of companies Act No. 07 of 2007 and   in the accounting records and reported in the financial ⏎ listed on the Colombo Stock Exchange. The registered office   statements in the periods to which they relate, except for ⏎ and the principal place of business are located at No. 03,   information on cash flows. ⏎ Alfred Place, Colombo 03.   3.3   Basis of Measurement ⏎ The Company’s ultimate parent undertaking is Durdans   The financial statements have been prepared on the historical ⏎ Management Services Ltd, which is a Company incorporated   cost conven
+
+> line 10228: expected changes in these factors. ⏎ 12.1.3 Credit Risk exposure relating to Other Financial Assets ⏎ The Group’s other financial assets comprise equity investments, investments in unit trusts and deposits with financial institutions. All ⏎ these investments are made after obtaining approval of the Board of Directors. ⏎ 12.1.4 Credit Risk exposure relating to Amounts due from Related Parties ⏎ The Group’s amounts due from related parties comprise balances receivable from the ultimate parent company, while the Company’s ⏎ amounts due from related parties comprise balances receivable from the ultimate parent company and subsidiary companies. ⏎ 12.1.5 Credit Risk exposure relating to Cash and C
+
+> line 11735: prices. The governance structure is disclosed in the “Report of the Related Party Transactions Review Committee.” The nature of the ⏎ relationships and the list of Directors of each subsidiary and affiliate company are disclosed in Note 33.5 to the financial statements. ⏎ Outstanding current account balances at year end are unsecured, interest free and settlement occurs in cash. ⏎ The sales to and purchases from related parties and interest on interest bearing borrowings are made at terms equivalent to those that ⏎ prevail in arm’s length transactions. ⏎ 33.2   Substantial Shareholding and Ultimate Parent Company ⏎ The Company’s ultimate parent company is Durdans Management Services Ltd, whi
+
+> line 11764: Commission Directive issued under Section 13(c) of the Securities and Exchange Commission Act. ⏎ 33.5   Nature of the Relationships and the List of Directors of each Subsidiary and Entities under Common Directorship ⏎ 33.5.1 Nature of the Relationships ⏎ Name of the Company   Relationship ⏎ Ceylon Hospital PLC   Company ⏎ Durdans Management Services Ltd   Ultimate parent ⏎ Durdans Medical and Surgical Hospital (Pvt) Ltd   Subsidiary ⏎ Ceygen Biotech (Pvt) Ltd   Subsidiary ⏎ Amrak Institute of Medical Sciences (Pvt) Ltd   Subsidiary ⏎ Amrak Ebek (Pvt) Ltd   Entities under common directorship ⏎ Tudawe Brothers (Pvt) Ltd   Entities under common directorship
+
+**CHL** — [Interim Financial Statements for the Quarter ended 30th September 2026](https://cdn.cse.lk/cmt/upload_report_file/514_1794479394508.pdf) (1 passages naming an ultimate or indirect owner)
+
+> line 666: For the Six Months Ended 30 September   Nature   Group   Company ⏎ 2026   2025   2026   2025 ⏎ (Rs.'000)   (Rs.'000)   (Rs.'000)   (Rs.'000) ⏎ Ultimate parent ⏎ Management fee paid   Recurrent   73,236   67,312   53,183   47,959 ⏎ Dividend paid   Non Recurrent   112,813   102,579   110,718   100,652 ⏎ Debenture interest received   Recurrent   1,519   1,122   -   - ⏎ Subsidiaries
+
 ## Browns Power Holdings (Private) Limited
 
-Look-through value Rs 5.3 bn. Largest voting block in: HAPU (89.99%, controlled), TSML (75.27%, controlled), UDPL (90.17%, controlled)
+Look-through value Rs 5.0 bn. Largest voting block in: HAPU (89.99%, controlled), TSML (75.27%, controlled), UDPL (90.17%, controlled)
 
 **HAPU** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/708_1788167054224.08.31.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -896,7 +896,7 @@ Recognised: *parent*: Browns Power Holdings Public Companies Act No
 
 ## LOLC Asset Holdings Limited
 
-Look-through value Rs 4.9 bn. Largest voting block in: LGIL (63.75%, controlled)
+Look-through value Rs 4.8 bn. Largest voting block in: LGIL (63.75%, controlled)
 
 **LGIL** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/2693_1780060486153.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -908,9 +908,31 @@ Look-through value Rs 4.9 bn. Largest voting block in: LGIL (63.75%, controlled)
 
 > line 6015: both regular and ad-hoc reviews of risk management controls and procedures, the results of which are reported to ⏎ the Board. ⏎ The Enterprise Risk Management Committee which consists of senior management was formed to strengthen the ⏎ risk management process. Furthermore, the Company’s risks are assessed and monitored at the group level by the ⏎ Integrated Risk Management Committee of its ultimate parent company, LOLC Holdings PLC. ⏎ (i)   Credit risk ⏎ Credit risk is the risk of financial loss to the Company if a customer or counterparty to a financial instrument fails ⏎ to meet its contractual obligations in accordance with agreed terms and arises principally from the Company’s
 
+## DAMRO MANUFACTURING (PRIVATE) LIMITED
+
+Look-through value Rs 4.7 bn. Largest voting block in: AGAL (59.20%, controlled)
+
+**AGAL** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/704_1779878791433.pdf) (3 passages naming an ultimate or indirect owner)
+
+Recognised: *ultimate parent*: Damro Manufacturing statements; *ultimate parent*: Damro Manufacturing; *immediate and ultimate parent*: Damro Manufacturing
+
+> line 2724: AEN Palm Oil Processing   Joint Venture   Processing and selling of ⏎ required by the Listing Rules of ⏎ (Private) Limited   palm oil. ⏎ the Colombo Stock Exchange. ⏎ 1.3.   Immediate and ultimate parent enterprises   2.3.   Components of financial ⏎ The Company’s immediate and the ultimate parent is Damro Manufacturing   statements ⏎ (Private) Limited which are incorporated in Sri Lanka.   These Financial Statements ⏎ include the following ⏎ 1.4.   Responsibilities for financial statements and approval of   components: ⏎ financial statements ⏎ The Board of directors are responsible for preparation and presentation of the   •   a Statement of Profit or Loss
+
+> line 5206: D R Industries (Pvt) Ltd   1,244   - ⏎ 1,244   - ⏎ 32   RELATED PARTY DISCLOSURES ⏎ 32.1 Parent and ultimate controlling party ⏎ The immediate and ultimate parent company is Damro Manufacturing (Pvt) Ltd which holds 59.20% of shares at Agalawatte ⏎ Planatations PLC. ⏎ 32.2 Transactions with Key Management Personnel (KMP) ⏎ According to Sri Lanka Accounting Standard (LKAS) 24 – Related Party Disclosures, key management personnel are ⏎ those having authority and responsibility for planning, directing and controlling the activities of the entity. Accordingly, ⏎ key management personnel include members of the Board of Directors of the Company, the Ultimate Parent Damro ⏎ Manufacturing (Pvt) Ltd.
+
+> line 6226: Forward Currency Contract   Shareholders’ funds divided by the ⏎ A forward contract in the forex market   weighted average number of ordinary   Return on Capital Employed ⏎ that locks in the price at which an entity   shares in issue. A basis of share   Profit before tax plus net interest cost ⏎ can buy or sell a currency on a future   valuation.   divided by capital employed. ⏎ date. Also known as ‘outright forward ⏎ currency transaction’, ‘forward outright’   Non-controlling interest   Return on Assets ⏎ or ‘FX forward’.   Is the equity in a subsidiary not   Profit before tax plus net interest cost ⏎ attributable, directly or indirectly, to a   divided by total assets. ⏎ FSC   Parent. ⏎ Fo
+
+## Vallibel Power Limited
+
+Look-through value Rs 4.4 bn. Largest voting block in: VPEL (40.08%, influence)
+
+**VPEL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/454_1780669797112.pdf) (1 passages naming an ultimate or indirect owner)
+
+> line 13072: The Institute of Chartered Accountants of   NET ASSETS PER SHARE   United Nations members with 17 goals. ⏎ Sri Lanka.   Shareholders’ funds divided by the weighted ⏎ average number of ordinary shares in issue. A   SEGMENTS ⏎ INTEGRATED REPORTING   basis of share valuation.   Constituent business units grouped in terms ⏎ A methodology of reporting an organization’s   of similarity of operations and location. ⏎ strategy, governance, financial performance   NON-CONTROLLING INTEREST ⏎ and prospects in relation to the creation of   The part of equity in a subsidiary not   SOLAR PV ⏎ value over the short, medium and long term   attributable, directly or indirectly, to a parent.   Solar photovoltai
+
 ## CONSOLIDATED TEA PLANTATIONS LIMITED
 
-Look-through value Rs 4.7 bn. Largest voting block in: KOTA (51.43%, controlled), LDEV (49.20%, influence)
+Look-through value Rs 4.4 bn. Largest voting block in: KOTA (51.43%, controlled), LDEV (49.20%, influence)
 
 **KOTA** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/713_1787937503870.pdf) (7 passages naming an ultimate or indirect owner)
 
@@ -938,23 +960,9 @@ Recognised: *parent*: Consolidated Tea Plantations Ltd
 
 > line 5816: Mr. S. S. Poholiyadde ⏎ Mr. Kowdu Mohideen ⏎ Colombo Fort Land & Buildings PLC   Mr. S. D. R. Arudpragasam   Interest Expense   (191)   (7,545) ⏎ - Ultimate Parent   Mr. Anushman Rajaratnam   141,007 ⏎ Mr. K. G. Punchihewa ⏎ Mr. S.B. Perera ⏎ Mr. S.S. Poholiyadde ⏎ (Appointed w.e.f. ⏎ 01.01.2026)
 
-## DAMRO MANUFACTURING (PRIVATE) LIMITED
-
-Look-through value Rs 4.6 bn. Largest voting block in: AGAL (59.20%, controlled)
-
-**AGAL** — [Annual Report as at 31st December 2025](https://cdn.cse.lk/cmt/upload_report_file/704_1779878791433.pdf) (3 passages naming an ultimate or indirect owner)
-
-Recognised: *ultimate parent*: Damro Manufacturing statements; *ultimate parent*: Damro Manufacturing; *immediate and ultimate parent*: Damro Manufacturing
-
-> line 2724: AEN Palm Oil Processing   Joint Venture   Processing and selling of ⏎ required by the Listing Rules of ⏎ (Private) Limited   palm oil. ⏎ the Colombo Stock Exchange. ⏎ 1.3.   Immediate and ultimate parent enterprises   2.3.   Components of financial ⏎ The Company’s immediate and the ultimate parent is Damro Manufacturing   statements ⏎ (Private) Limited which are incorporated in Sri Lanka.   These Financial Statements ⏎ include the following ⏎ 1.4.   Responsibilities for financial statements and approval of   components: ⏎ financial statements ⏎ The Board of directors are responsible for preparation and presentation of the   •   a Statement of Profit or Loss
-
-> line 5206: D R Industries (Pvt) Ltd   1,244   - ⏎ 1,244   - ⏎ 32   RELATED PARTY DISCLOSURES ⏎ 32.1 Parent and ultimate controlling party ⏎ The immediate and ultimate parent company is Damro Manufacturing (Pvt) Ltd which holds 59.20% of shares at Agalawatte ⏎ Planatations PLC. ⏎ 32.2 Transactions with Key Management Personnel (KMP) ⏎ According to Sri Lanka Accounting Standard (LKAS) 24 – Related Party Disclosures, key management personnel are ⏎ those having authority and responsibility for planning, directing and controlling the activities of the entity. Accordingly, ⏎ key management personnel include members of the Board of Directors of the Company, the Ultimate Parent Damro ⏎ Manufacturing (Pvt) Ltd.
-
-> line 6226: Forward Currency Contract   Shareholders’ funds divided by the ⏎ A forward contract in the forex market   weighted average number of ordinary   Return on Capital Employed ⏎ that locks in the price at which an entity   shares in issue. A basis of share   Profit before tax plus net interest cost ⏎ can buy or sell a currency on a future   valuation.   divided by capital employed. ⏎ date. Also known as ‘outright forward ⏎ currency transaction’, ‘forward outright’   Non-controlling interest   Return on Assets ⏎ or ‘FX forward’.   Is the equity in a subsidiary not   Profit before tax plus net interest cost ⏎ attributable, directly or indirectly, to a   divided by total assets. ⏎ FSC   Parent. ⏎ Fo
-
 ## Metropolitan Resource Holdings Limited
 
-Look-through value Rs 4.5 bn. Largest voting block in: BOPL (78.45%, controlled)
+Look-through value Rs 4.3 bn. Largest voting block in: BOPL (78.45%, controlled)
 
 **BOPL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/706_1787911047003.pdf) (5 passages naming an ultimate or indirect owner)
 
@@ -967,14 +975,6 @@ Recognised: *parent*: Metrocorp
 > line 6606: There have been no capital commitments contracted but not provided for, or authorised by the Board but not ⏎ contracted for, outstanding as at the date of the statement of financial position. ⏎ 42.   RELATED PARTY DISCLOSURES ⏎ 42.1   Substantial shareholding and ultimate parent company ⏎ The Company is a subsidiary of Metropolitan Resource Holdings Limited, which holds 78.45% of ordinary shares of the ⏎ Company. In the opinion of the directors, the Company’s ultimate parent company as at the date of the statement of ⏎ financial position is Metrocorp (Pvt) Ltd. ⏎ 42.2   Key management personnel information ⏎ The Directors of the Company have interests in the transactions detailed below and s
 
 > line 6627: 42.3.1   Transactions with companies in which Directors of the Company hold other directorships ⏎ The Company has carried out transactions with entities where the Chairman or a Director of the Company is the ⏎ Chairman or a Director of such entities as detailed below: ⏎ 42.3.1.1 Transactions with immediate parent company and ultimate parent company ⏎ Name of parent Company   Name of directors   Nature of transaction   Amount ⏎ 2025/2026   2024/2025 ⏎ Rs.   Rs. ⏎ Ultimate parent ⏎ Metrocorp (Pvt) Ltd (MPL)   Mr. D. J. Ambani   Expenses incurred by MPL   2,191,989   6,971,795 ⏎ Funds received against the ⏎ expenses incurred by the ⏎ Company   4,339,787   5,530,514
-
-## Vallibel Power Limited
-
-Look-through value Rs 4.4 bn. Largest voting block in: VPEL (40.08%, influence)
-
-**VPEL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/454_1780669797112.pdf) (1 passages naming an ultimate or indirect owner)
-
-> line 13072: The Institute of Chartered Accountants of   NET ASSETS PER SHARE   United Nations members with 17 goals. ⏎ Sri Lanka.   Shareholders’ funds divided by the weighted ⏎ average number of ordinary shares in issue. A   SEGMENTS ⏎ INTEGRATED REPORTING   basis of share valuation.   Constituent business units grouped in terms ⏎ A methodology of reporting an organization’s   of similarity of operations and location. ⏎ strategy, governance, financial performance   NON-CONTROLLING INTEREST ⏎ and prospects in relation to the creation of   The part of equity in a subsidiary not   SOLAR PV ⏎ value over the short, medium and long term   attributable, directly or indirectly, to a parent.   Solar photovoltai
 
 ## Ambeon Essentials(Private)Limited
 
@@ -996,7 +996,7 @@ Look-through value Rs 4.1 bn. Largest voting block in: HARI (51.11%, controlled)
 
 ## LOTUS RENEWABLE ENERGY (PVT) LTD
 
-Look-through value Rs 3.9 bn. Largest voting block in: HPFL (73.64%, controlled), HPL (55.15%, controlled)
+Look-through value Rs 4.0 bn. Largest voting block in: HPFL (73.64%, controlled), HPL (55.15%, controlled)
 
 **HPFL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1000_1787568311021.pdf) (3 passages naming an ultimate or indirect owner)
 
@@ -1036,7 +1036,7 @@ Recognised: *ultimate parent*: Hayleys PLC; *ultimate parent*: Hayleys PLC
 
 ## GEORGE STEUART & CO LTD
 
-Look-through value Rs 3.8 bn. Largest voting block in: CITH (63.79%, controlled), CITW (51.05%, controlled), HVA (54.40%, controlled), REEF (51.66%, controlled)
+Look-through value Rs 3.7 bn. Largest voting block in: CITH (63.79%, controlled), CITW (51.05%, controlled), HVA (54.40%, controlled), REEF (51.66%, controlled)
 
 **CITH** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1222_1788192287662.pdf) (2 passages naming an ultimate or indirect owner)
 
@@ -1062,6 +1062,18 @@ Recognised: *parent*: Hikkaduwa Beach Resort PLC
 
 > line 7323: Group   Company ⏎ 2026   2025   2026   2025 ⏎ Rs.   Rs.   Rs.   Rs. ⏎ Advances   112,450,551   18,247,119   -   - ⏎ Prepayments   12,698,810   18,288,577   2,161,381   1,639,965 ⏎ Refundable deposit - Ultimate parent company   10,000,000   10,000,000   -   - ⏎ Deposits   9,768,970   7,506,614   2,951,500   2,417,500 ⏎ 144,918,331   54,042,310   5,112,881   4,057,465 ⏎ 23   OTHER CURRENT FINANCIAL ASSETS ⏎ Group   Company
 
+## Ceylon Hotels Holdings (Pvt) Ltd 1
+
+Look-through value Rs 3.6 bn. Largest voting block in: CHOT (33.46%, influence)
+
+**CHOT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/545_1788227159177.pdf) (2 passages naming an ultimate or indirect owner)
+
+Recognised: *parent*: Ceylon Hotel Holdings
+
+> line 3776: The Consolidated financial statements have been prepared ⏎ been no change in the nature of such activities during the ⏎ on an accrual basis and the historical cost basis, except for ⏎ year. ⏎ the following material items in the statement of financial ⏎ 1.4.   Parent entity and ultimate parent entity   position. Where appropriate, the specific policies are ⏎ explained in the succeeding notes. ⏎ The Company’s parent undertaking is Ceylon Hotel Holdings ⏎ (Private) Limited and the ultimate parent Company and ⏎ controlling party is the Galle Face Hotel Company Limited,   Items   Basis of Measurement   Note ⏎ which is incorporated in Sri Lanka. ⏎ Land and Buildings   Measured at cost at   14 ⏎ 1.
+
+> line 6808: Group   Company ⏎ As at 31st March   Relationship   2026   2025   2026   2025 ⏎ Rs.   Rs.   Rs.   Rs. ⏎ GFH Management Co (Pvt) Ltd   Affiliate   24,891,296   25,947,290   -   - ⏎ The Galle Face Hotel Co Ltd   Ultimate Parent   28,987,329   33,957,170   -   - ⏎ Galle Face Group (Pvt) Ltd.   Affiliate   18,133,085   13,879,451   -   - ⏎ United Hotels Co. Ltd   Subsidiary   -   -   -   2,772,652 ⏎ Airline Services (Pvt) Ltd   Subsidiary   -   -   -   18,959 ⏎ Ceylon Hotel Holdings (Pvt) Ltd   Parent Company   -   163,620   -   - ⏎ Galle Face Hotel 1994 (Pvt) Ltd   Affiliate   1,156,660   1,131,371   -   15,811 ⏎ Tissa Resort (Pvt) Ltd   Subsidiary   -   -   -   1,007,793 ⏎ Studio Clay (Pvt) Lt
+
 ## HNB INVESTMENT BANK (PVT) LTD
 
 Look-through value Rs 3.6 bn. Largest voting block in: LVEF (51.46%, controlled), LVEN (79.60%, controlled)
@@ -1086,21 +1098,9 @@ Recognised: *ultimate parent*: HNB Investment Bank
 
 > line 5322: TB received   25,000   -   -   - ⏎ TB Interest receivable   -   604   4,558   183 ⏎ TB interest received   421   -   -   - ⏎ Hatton National Bank PLC   Directors fees expense   550   75   1,638   (40) ⏎ Ultimate parent ⏎ Directors fees paid   (435)   -   -   - ⏎ Bank charges   (35)   -   (16)   - ⏎ LVL Energy Fund PLC   Subsidiary   Management fee   42,000   -   42,000   - ⏎ Short term loans*   262,000   262,000   -   - ⏎ Interest on short term loan   12,128   -   -   -
 
-## Ceylon Hotels Holdings (Pvt) Ltd 1
-
-Look-through value Rs 3.5 bn. Largest voting block in: CHOT (33.46%, influence)
-
-**CHOT** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/545_1788227159177.pdf) (2 passages naming an ultimate or indirect owner)
-
-Recognised: *parent*: Ceylon Hotel Holdings
-
-> line 3776: The Consolidated financial statements have been prepared ⏎ been no change in the nature of such activities during the ⏎ on an accrual basis and the historical cost basis, except for ⏎ year. ⏎ the following material items in the statement of financial ⏎ 1.4.   Parent entity and ultimate parent entity   position. Where appropriate, the specific policies are ⏎ explained in the succeeding notes. ⏎ The Company’s parent undertaking is Ceylon Hotel Holdings ⏎ (Private) Limited and the ultimate parent Company and ⏎ controlling party is the Galle Face Hotel Company Limited,   Items   Basis of Measurement   Note ⏎ which is incorporated in Sri Lanka. ⏎ Land and Buildings   Measured at cost at   14 ⏎ 1.
-
-> line 6808: Group   Company ⏎ As at 31st March   Relationship   2026   2025   2026   2025 ⏎ Rs.   Rs.   Rs.   Rs. ⏎ GFH Management Co (Pvt) Ltd   Affiliate   24,891,296   25,947,290   -   - ⏎ The Galle Face Hotel Co Ltd   Ultimate Parent   28,987,329   33,957,170   -   - ⏎ Galle Face Group (Pvt) Ltd.   Affiliate   18,133,085   13,879,451   -   - ⏎ United Hotels Co. Ltd   Subsidiary   -   -   -   2,772,652 ⏎ Airline Services (Pvt) Ltd   Subsidiary   -   -   -   18,959 ⏎ Ceylon Hotel Holdings (Pvt) Ltd   Parent Company   -   163,620   -   - ⏎ Galle Face Hotel 1994 (Pvt) Ltd   Affiliate   1,156,660   1,131,371   -   15,811 ⏎ Tissa Resort (Pvt) Ltd   Subsidiary   -   -   -   1,007,793 ⏎ Studio Clay (Pvt) Lt
-
 ## ABERDEEN HOLDINGS (PRIVATE) LIMITED
 
-Look-through value Rs 3.5 bn. Largest voting block in: PACK (65.02%, controlled)
+Look-through value Rs 3.4 bn. Largest voting block in: PACK (65.02%, controlled)
 
 **PACK** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2511_1780652899852.pdf) (1 passages naming an ultimate or indirect owner)
 
@@ -1134,7 +1134,7 @@ Recognised: *ultimate parent*: Rush Japan Corporation as at 31 March 2026; *ulti
 
 ## R.P.C Management Services (Pvt) Ltd
 
-Look-through value Rs 2.7 bn. Largest voting block in: MASK (83.40%, controlled)
+Look-through value Rs 2.8 bn. Largest voting block in: MASK (83.40%, controlled)
 
 **MASK** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/723_1788174356440.pdf) (8 passages naming an ultimate or indirect owner)
 
@@ -1154,7 +1154,7 @@ Recognised: *parent*: RPC Management Services
 
 ## BANSEI SECURITIES COMPANY LIMITED
 
-Look-through value Rs 2.7 bn. Largest voting block in: BRR (39.00%, influence)
+Look-through value Rs 2.6 bn. Largest voting block in: BRR (39.00%, influence)
 
 **BRR** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1322_1784518977107.pdf) (2 passages naming an ultimate or indirect owner)
 
@@ -1166,7 +1166,7 @@ Recognised: *ultimate parent*: Bansei Holdings Co Limited
 
 ## INFINITY CAPITAL (PVT) LTD
 
-Look-through value Rs 2.5 bn. Largest voting block in: BPPL (50.31%, controlled)
+Look-through value Rs 2.6 bn. Largest voting block in: BPPL (50.31%, controlled)
 
 **BPPL** — [Errata to the Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1524_1788432080201.pdf) (4 passages naming an ultimate or indirect owner)
 
@@ -1186,21 +1186,9 @@ Look-through value Rs 2.3 bn. Largest voting block in: ABAN (48.84%, influence)
 
 _No passage naming an ultimate or indirect owner. The registry (Companies (Amendment) Act No. 12 of 2025, beneficial-ownership register) is the remaining source._
 
-## Lanka Credit and Business Limited
-
-Look-through value Rs 2.3 bn. Largest voting block in: LCBF (54.99%, controlled)
-
-**LCBF** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2512_1783934020990.pdf) (3 passages naming an ultimate or indirect owner)
-
-> line 4222: when the need arises. ⏎ a) Directors and senior management. ⏎ b) Shareholders who directly or indirectly holds more ⏎ than 10% of the voting rights of the FC. ⏎ c) Subsidiaries, associates, affiliates, holding ⏎ Company, ultimate parent Company and any ⏎ party (including their subsidiaries, associates and ⏎ affiliates) that the FC exert control over or vice ⏎ versa ⏎ d) Directors and senior management of legal persons ⏎ in paragraph (b) or (c).
-
-> line 7981: facilities such as finance lease, hire   basis, and applied consistently, with no   offset the recognized amounts and there ⏎ purchase, vehicle loan facilities, mortgage   adjustments being made for inflationary   is an intention to settle on a net basis, or ⏎ loans, gold loans, revolving loans business/   factors affecting the Financial Statements,   to realize the assets and settle the liability ⏎ personal loans and other credit facilities.   except for the following.   simultaneously. Income and expenses are ⏎ not offset in the income statement unless ⏎ 1.3 Parent Enterprise and Ultimate    Financial Assets at fair value through   required or permitted by an Accounting ⏎ Parent Enterpris
-
-> line 11766: 44.1 Capital Commitments   of which are reported below. The pricing applicable to such transactions is based on the ⏎ The Company has no commitments for   assessment of risk and pricing model of the Company and is comparable with what is ⏎ acquisition of Property, Plant & Equipment   applied to transactions between the Company and its unrelated customers. ⏎ and Intangible assets incidental to the ⏎ ordinary course of business.   46.1 Parent and Ultimate Controlling Party ⏎ The Company is 54.99% owned by Lanka Credit and Business Limited. Hence, Lanka ⏎ 44.2 Litigation Filed by the Company/   Credit and Business Limited is the parent company and the ultimate controlling party. ⏎ Against the C
-
 ## COLOMBO FORT HOTELS LIMITED
 
-Look-through value Rs 2.3 bn. Largest voting block in: BERU (66.75%, controlled), MARA (44.34%, influence), SIGV (51.00%, controlled)
+Look-through value Rs 2.2 bn. Largest voting block in: BERU (66.75%, controlled), MARA (44.34%, influence), SIGV (51.00%, controlled)
 
 **BERU** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/1201_1785157445300.pdf) (2 passages naming an ultimate or indirect owner)
 
@@ -1221,6 +1209,18 @@ Look-through value Rs 2.3 bn. Largest voting block in: BERU (66.75%, controlled)
 > line 4101: With regard to the court case No B/453/2016 at Dambulla Magistrate Court the parties are negotiating to arrive at an amicable ⏎ solution and the land is to be regularized under the Sri Lanka Tourism Development Authority. ⏎ (34) DIRECTOR’S INTEREST IN CONTRACTS/ RELATED PARTY TRANSACTIONS ⏎ (34.1) Parent and Ultimate Controlling Party ⏎ The Company’s parent undertaking is Lankem Ceylon PLC while the ultimate parent undertaking and controlling party is The ⏎ Colombo Fort Land & Building PLC, which is incorporated in Sri Lanka. ⏎ (34.2) Identification of the Related Parties ⏎ The Company has a related party relationship with the Affiliated Companies, Directors of the Company, Key Management ⏎ 
 
 > line 4129: (iii) Other Transactions maintained with Key Management Personnel ⏎ There were no other transactions with Key Management Personnel other than those mentioned in the related party transactions. ⏎ (34.4) All related party transactions are made on terms equivalent to those that prevail in an arms length transaction. The ⏎ company’s parent undertaking is Lankem Ceylon PLC while the ultimate parent undertaking and controlling party is the Colombo ⏎ Fort Land & Building PLC which are incorporated in Sri Lanka. ⏎ 68   Sigiriya Village Hotels PLC | Annual Report 2025 / 2026 ⏎ (34.5) TRANSACTIONS MAINTAINED WITH RELATED COMPANIES
+
+## Lanka Credit and Business Limited
+
+Look-through value Rs 2.2 bn. Largest voting block in: LCBF (54.99%, controlled)
+
+**LCBF** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/2512_1783934020990.pdf) (3 passages naming an ultimate or indirect owner)
+
+> line 4222: when the need arises. ⏎ a) Directors and senior management. ⏎ b) Shareholders who directly or indirectly holds more ⏎ than 10% of the voting rights of the FC. ⏎ c) Subsidiaries, associates, affiliates, holding ⏎ Company, ultimate parent Company and any ⏎ party (including their subsidiaries, associates and ⏎ affiliates) that the FC exert control over or vice ⏎ versa ⏎ d) Directors and senior management of legal persons ⏎ in paragraph (b) or (c).
+
+> line 7981: facilities such as finance lease, hire   basis, and applied consistently, with no   offset the recognized amounts and there ⏎ purchase, vehicle loan facilities, mortgage   adjustments being made for inflationary   is an intention to settle on a net basis, or ⏎ loans, gold loans, revolving loans business/   factors affecting the Financial Statements,   to realize the assets and settle the liability ⏎ personal loans and other credit facilities.   except for the following.   simultaneously. Income and expenses are ⏎ not offset in the income statement unless ⏎ 1.3 Parent Enterprise and Ultimate    Financial Assets at fair value through   required or permitted by an Accounting ⏎ Parent Enterpris
+
+> line 11766: 44.1 Capital Commitments   of which are reported below. The pricing applicable to such transactions is based on the ⏎ The Company has no commitments for   assessment of risk and pricing model of the Company and is comparable with what is ⏎ acquisition of Property, Plant & Equipment   applied to transactions between the Company and its unrelated customers. ⏎ and Intangible assets incidental to the ⏎ ordinary course of business.   46.1 Parent and Ultimate Controlling Party ⏎ The Company is 54.99% owned by Lanka Credit and Business Limited. Hence, Lanka ⏎ 44.2 Litigation Filed by the Company/   Credit and Business Limited is the parent company and the ultimate controlling party. ⏎ Against the C
 
 ## RAIGAM MARKETING SERVICES (PVT) LTD
 
@@ -1306,7 +1306,7 @@ Recognised: *ultimate parent*: GTV Global Holdings; *immediate and ultimate pare
 
 ## Ceyline Investments (Pvt) Ltd
 
-Look-through value Rs 1.3 bn. Largest voting block in: DPL (64.89%, controlled)
+Look-through value Rs 1.4 bn. Largest voting block in: DPL (64.89%, controlled)
 
 **DPL** — [Annual Report as at 31st March 2026](https://cdn.cse.lk/cmt/upload_report_file/669_1788172340964.pdf) (1 passages naming an ultimate or indirect owner)
 
