@@ -1,0 +1,3761 @@
+{
+ "session": "2026-12-31",
+ "series": "v2-si1d-cost",
+ "method": "v2",
+ "generated_utc": "2026-12-31T18:56:10Z",
+ "config": {
+  "series": "v2-si1d-cost",
+  "portfolio_size_lkr": 5000000,
+  "record_notional_lkr": 10000000,
+  "risk_free_annual": 0.099,
+  "equity_risk_premium": 0.06,
+  "cost_per_side": 0.0112,
+  "dividend_withholding": 0.0,
+  "max_weight": 0.1,
+  "max_sector_weight": 0.3,
+  "max_group_weight": 0.2,
+  "min_history_weeks": 52,
+  "min_traded_share": 0.8,
+  "min_median_turnover_lkr": 1000000,
+  "participation": 0.2,
+  "days_to_build": 10,
+  "rebalance_months": [
+   1,
+   4,
+   7,
+   10
+  ],
+  "band_relative": 0.25,
+  "band_absolute": 0.02,
+  "min_trade_lkr": 25000,
+  "history_adjusted": false,
+  "lookback_sessions": 125,
+  "risk_aversion": 8.0,
+  "horizon_sessions": 63,
+  "default_spread": 0.025,
+  "flag_drift": {
+   "leadership": -0.045,
+   "limit_up_run": -0.048
+  },
+  "benchmark_index": "ASTRI"
+ },
+ "labels": {
+  "min_variance": "Minimum variance (cost-aware)",
+  "risk_parity": "Risk parity",
+  "equal_weight": "Equal weight",
+  "market": "Market",
+  "my_book": "My book"
+ },
+ "universe": [
+  "AAF.N0000",
+  "AAIC.N0000",
+  "ABL.N0000",
+  "ACL.N0000",
+  "ACME.N0000",
+  "AEL.N0000",
+  "AGST.N0000",
+  "AHUN.N0000",
+  "ALUM.N0000",
+  "AMSL.N0000",
+  "APLA.N0000",
+  "ASCO.N0000",
+  "ASHO.N0000",
+  "ASIR.N0000",
+  "ASIY.N0000",
+  "ASPH.N0000",
+  "ATL.N0000",
+  "BFL.N0000",
+  "BIL.N0000",
+  "BOGA.N0000",
+  "BRWN.N0000",
+  "CALH.N0000",
+  "CALT.N0000",
+  "CBNK.N0000",
+  "CCS.N0000",
+  "CDB.X0000",
+  "CFIN.N0000",
+  "CFVF.N0000",
+  "CIC.N0000",
+  "CIC.X0000",
+  "CIND.N0000",
+  "CITH.N0000",
+  "CLND.N0000",
+  "COCO.N0000",
+  "COCR.N0000",
+  "COMB.N0000",
+  "COMB.X0000",
+  "COOP.N0000",
+  "CRL.N0000",
+  "CSLK.N0000",
+  "CTC.N0000",
+  "DFCC.N0000",
+  "DIAL.N0000",
+  "DIPD.N0000",
+  "DIST.N0000",
+  "DOCK.N0000",
+  "EAST.N0000",
+  "EBCR.N0000",
+  "GRAN.N0000",
+  "HASU.N0000",
+  "HAYC.N0000",
+  "HAYL.N0000",
+  "HBS.N0000",
+  "HDFC.N0000",
+  "HEXP.N0000",
+  "HHL.N0000",
+  "HNB.N0000",
+  "HNB.X0000",
+  "HNBF.N0000",
+  "HVA.N0000",
+  "JAT.N0000",
+  "JETS.N0000",
+  "JFP.N0000",
+  "JINS.N0000",
+  "JKH.N0000",
+  "KCAB.N0000",
+  "KHL.N0000",
+  "KOTA.N0000",
+  "KPHL.N0000",
+  "KZOO.N0000",
+  "LCBF.N0000",
+  "LFIN.N0000",
+  "LGL.N0000",
+  "LIOC.N0000",
+  "LLUB.N0000",
+  "LMF.N0000",
+  "LOFC.N0000",
+  "LOLC.N0000",
+  "LUMX.N0000",
+  "LVEF.N0000",
+  "MBSL.N0000",
+  "MELS.N0000",
+  "MFPE.N0000",
+  "MGT.N0000",
+  "NDB.N0000",
+  "NHL.N0000",
+  "OSEA.N0000",
+  "PABC.N0000",
+  "PAP.N0000",
+  "PARQ.N0000",
+  "PKME.N0000",
+  "PLC.N0000",
+  "PLR.N0000",
+  "RAL.N0000",
+  "RCL.N0000",
+  "REEF.N0000",
+  "RIL.N0000",
+  "SAMP.N0000",
+  "SCAP.N0000",
+  "SEMB.N0000",
+  "SERV.N0000",
+  "SEYB.N0000",
+  "SEYB.X0000",
+  "SFIN.N0000",
+  "SHAW.N0000",
+  "SHL.N0000",
+  "SINS.N0000",
+  "SIRA.N0000",
+  "SLTL.N0000",
+  "SPEN.N0000",
+  "SUN.N0000",
+  "TAFL.N0000",
+  "TAP.N0000",
+  "TJL.N0000",
+  "TKYO.N0000",
+  "TKYO.X0000",
+  "UBF.N0000",
+  "UML.N0000",
+  "VFIN.N0000",
+  "VLL.N0000",
+  "VONE.N0000",
+  "VPEL.N0000",
+  "WAPO.N0000",
+  "WATA.N0000",
+  "WIND.N0000",
+  "YORK.N0000"
+ ],
+ "record_written": {
+  "trades.csv": 0,
+  "holdings.csv": 223,
+  "nav.csv": 4
+ },
+ "record_status": "updated 2026-12-30 \u2192 2026-12-31",
+ "portfolios": {
+  "min_variance": {
+   "groups": {
+    "KDDPERERA": 0.150396803803227,
+    "MILFORDEXPORTSCEYLON": 0.11988254461275191,
+    "LISTED:COMB": 0.10000000149866038,
+    "PRIMASINGAPORE": 0.06388367842043711,
+    "LISTED:JKH": 0.04148757170837814
+   },
+   "name": "Minimum variance (cost-aware)",
+   "er": 0.0,
+   "vol": 0.09050470799120083,
+   "sharpe": 0.0,
+   "holdings": [
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.10000000149866038,
+     "risk_contribution": 0.10217469404835663,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "HHL.N0000",
+     "weight": 0.10000000135075925,
+     "risk_contribution": 0.12553709521827605,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.1000000008740075,
+     "risk_contribution": 0.08970593841516654,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.10000000059429341,
+     "risk_contribution": 0.013011134965775092,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.0999999858657872,
+     "risk_contribution": 0.09660472994474288,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.0
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.09999998384664983,
+     "risk_contribution": 0.10277879255564101,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "PKME.N0000",
+     "weight": 0.09137105185952658,
+     "risk_contribution": 0.1095308386039798,
+     "cap": 0.1,
+     "sector": "Transportation",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYL.N0000",
+     "weight": 0.07592740157168677,
+     "risk_contribution": 0.09543082894970994,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.07446940223154022,
+     "risk_contribution": 0.08967230734887635,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "GRAN.N0000",
+     "weight": 0.06388367842043711,
+     "risk_contribution": 0.06858564778533946,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.03611634123736974,
+     "risk_contribution": 0.04007252148412173,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.01988256076610207,
+     "risk_contribution": 0.023446727010742283,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "TAP.N0000",
+     "weight": 0.016997701303944054,
+     "risk_contribution": 0.01729932554425941,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.00955881090222478,
+     "risk_contribution": 0.011327837662221537,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "AAF.N0000",
+     "weight": 0.006282060587615886,
+     "risk_contribution": 0.007599309912177315,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "JKH.N0000",
+     "weight": 0.005371230471008403,
+     "risk_contribution": 0.007107001810843125,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.0001397866183867773,
+     "risk_contribution": 0.0001152687397705769,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    }
+   ],
+   "sectors": {
+    "Food, Beverage & Tobacco": 0.3000000040987501,
+    "Capital Goods": 0.2011811941595565,
+    "Materials": 0.1744694031055477,
+    "Banks": 0.10013978811704716,
+    "Energy": 0.0999999858657872,
+    "Transportation": 0.09137105185952658,
+    "Consumer Durables & Apparel": 0.026556512206168836,
+    "Diversified Financials": 0.006282060587615886
+   },
+   "n": 17,
+   "round_trip_cost": 0.02733769782056654,
+   "turnover_vs_held": 0.002432158646123666,
+   "constraints": {
+    "sum": 1.0,
+    "min": 0.0,
+    "max_over_cap": 1.498660376353378e-09,
+    "max_sector_over": 4.098750117087491e-09,
+    "max_group_over": -0.049603196196773,
+    "ok": true
+   }
+  },
+  "risk_parity": {
+   "groups": {
+    "KDDPERERA": 0.10573039864687192,
+    "MILFORDEXPORTSCEYLON": 0.06166033608489546,
+    "LISTED:JKH": 0.03488547488783397,
+    "MADANAYAKEHAS": 0.028791452064159943,
+    "PRIMASINGAPORE": 0.02828521305236354,
+    "LISTED:COMB": 0.02788163070603752,
+    "ISHARACHINTHAKANANAYAKKARA": 0.02153645566646543,
+    "ASHTHIHOLDINGS": 0.021053917650578277,
+    "LISTED:SEYB": 0.01953324287107772,
+    "PAINTSANDGENERALINDUSTRIES": 0.017457796833330038,
+    "LISTED:CFIN": 0.016760412269359967,
+    "AKPATHIRAGE": 0.014597458752286335,
+    "LISTED:TKYO": 0.01377571240664227,
+    "SENTHILVERLHOLDINGS": 0.012089070406941604,
+    "EIGHTHWONDER": 0.012010239594495094,
+    "LISTED:HNB": 0.011993966588389334,
+    "SCHAFFTERS": 0.010927831910006677,
+    "RRTAKAHASHI": 0.010287831430992166,
+    "GEORGESTEUARTANDCO": 0.007338650124844911,
+    "RENUKAENTERPRISES": 0.005323060152639245
+   },
+   "name": "Risk parity",
+   "er": 0.0,
+   "vol": 0.15416736590334548,
+   "sharpe": 0.0,
+   "holdings": [
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.09999998474353933,
+     "risk_contribution": 0.007113406863746141,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.019892614819555416,
+     "risk_contribution": 0.009671422927627845,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.018436407895443072,
+     "risk_contribution": 0.009666049599395632,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.0
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.01813923713340387,
+     "risk_contribution": 0.00966603434285254,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.017203609445525105,
+     "risk_contribution": 0.009663188227601826,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "GRAN.N0000",
+     "weight": 0.016976933165893923,
+     "risk_contribution": 0.009661568697832522,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.01692788819774994,
+     "risk_contribution": 0.009662165818263837,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "WATA.N0000",
+     "weight": 0.01679346415970435,
+     "risk_contribution": 0.009662226022875284,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.01671272164501277,
+     "risk_contribution": 0.009661495488648475,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "TAP.N0000",
+     "weight": 0.015654998607311753,
+     "risk_contribution": 0.009658975970690839,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "PKME.N0000",
+     "weight": 0.015341468936938761,
+     "risk_contribution": 0.009658415452893743,
+     "cap": 0.1,
+     "sector": "Transportation",
+     "er": 0.0
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.014906131983138948,
+     "risk_contribution": 0.009657195974393492,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "HHL.N0000",
+     "weight": 0.013803738054316768,
+     "risk_contribution": 0.00965417653420904,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.013417718251711218,
+     "risk_contribution": 0.009653630406423419,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.013112580784632951,
+     "risk_contribution": 0.009652653019253521,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYL.N0000",
+     "weight": 0.012932122072440263,
+     "risk_contribution": 0.009650585797001877,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "AAF.N0000",
+     "weight": 0.01261586839687163,
+     "risk_contribution": 0.00964941894130799,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "APLA.N0000",
+     "weight": 0.012114638811887358,
+     "risk_contribution": 0.009648478266053574,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "DIST.N0000",
+     "weight": 0.012112061744433137,
+     "risk_contribution": 0.00964779810365898,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "HASU.N0000",
+     "weight": 0.011993966588389334,
+     "risk_contribution": 0.009648446817208722,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "JKH.N0000",
+     "weight": 0.01154947092267476,
+     "risk_contribution": 0.00964750196797315,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CALT.N0000",
+     "weight": 0.011485055569571417,
+     "risk_contribution": 0.009646568569894832,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SAMP.N0000",
+     "weight": 0.011432234611533398,
+     "risk_contribution": 0.00964724046637215,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "TAFL.N0000",
+     "weight": 0.011308279886469617,
+     "risk_contribution": 0.009647301718199811,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "COMB.N0000",
+     "weight": 0.011168909061024752,
+     "risk_contribution": 0.0096468370796167,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "VONE.N0000",
+     "weight": 0.010997484189531653,
+     "risk_contribution": 0.009646351557080142,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "VPEL.N0000",
+     "weight": 0.010965808793211294,
+     "risk_contribution": 0.009646044598356465,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.010844823619880617,
+     "risk_contribution": 0.00964544997233138,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LFIN.N0000",
+     "weight": 0.010697301146248624,
+     "risk_contribution": 0.009644992401461428,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "BIL.N0000",
+     "weight": 0.010691632046584814,
+     "risk_contribution": 0.009644811244714446,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "BFL.N0000",
+     "weight": 0.01065645240407519,
+     "risk_contribution": 0.00964477440906886,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "SUN.N0000",
+     "weight": 0.010419377328618024,
+     "risk_contribution": 0.009644726442816092,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.010362799631135355,
+     "risk_contribution": 0.009645207387445566,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "AHUN.N0000",
+     "weight": 0.010354890854334262,
+     "risk_contribution": 0.009645058468214954,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "WIND.N0000",
+     "weight": 0.010313742494783491,
+     "risk_contribution": 0.009643808597491609,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "UML.N0000",
+     "weight": 0.010287831430992166,
+     "risk_contribution": 0.00964358931968594,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEYB.N0000",
+     "weight": 0.0102460698647225,
+     "risk_contribution": 0.009643174109293854,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "CALH.N0000",
+     "weight": 0.00956886208100686,
+     "risk_contribution": 0.009642842540795046,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIND.N0000",
+     "weight": 0.009410479528766336,
+     "risk_contribution": 0.009640832193500036,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEYB.X0000",
+     "weight": 0.00928717300635522,
+     "risk_contribution": 0.009641158253391792,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "LOFC.N0000",
+     "weight": 0.009284615069454405,
+     "risk_contribution": 0.009641432745840742,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "COCR.N0000",
+     "weight": 0.009247138888124087,
+     "risk_contribution": 0.009641370911207594,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "PARQ.N0000",
+     "weight": 0.009173460559218676,
+     "risk_contribution": 0.009643131118689202,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.009113742583141614,
+     "risk_contribution": 0.009641579741731809,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIC.N0000",
+     "weight": 0.008977914625661446,
+     "risk_contribution": 0.009639563138807091,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SLTL.N0000",
+     "weight": 0.008975494118766827,
+     "risk_contribution": 0.009640728285025496,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "LMF.N0000",
+     "weight": 0.008847777036666907,
+     "risk_contribution": 0.009640219737716402,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIC.X0000",
+     "weight": 0.008479882207668592,
+     "risk_contribution": 0.009640096589553114,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "KHL.N0000",
+     "weight": 0.008429871982020266,
+     "risk_contribution": 0.009639127585854718,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "HDFC.N0000",
+     "weight": 0.008158690808133421,
+     "risk_contribution": 0.009639020318991312,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "SINS.N0000",
+     "weight": 0.007784188074616519,
+     "risk_contribution": 0.00963646244899939,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "VFIN.N0000",
+     "weight": 0.007730809209097676,
+     "risk_contribution": 0.009636547902862188,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ACL.N0000",
+     "weight": 0.007563070669130971,
+     "risk_contribution": 0.009635803745291696,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "RCL.N0000",
+     "weight": 0.007439421494118507,
+     "risk_contribution": 0.009636713307912848,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SERV.N0000",
+     "weight": 0.007385579759929672,
+     "risk_contribution": 0.009637083957535673,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "ATL.N0000",
+     "weight": 0.0073540302267680515,
+     "risk_contribution": 0.00963565206456389,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "JETS.N0000",
+     "weight": 0.007353567558284777,
+     "risk_contribution": 0.00963528114377042,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "CFIN.N0000",
+     "weight": 0.0073499327405936316,
+     "risk_contribution": 0.009635880203185157,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "DIPD.N0000",
+     "weight": 0.007306718378412092,
+     "risk_contribution": 0.009635184893721581,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "OSEA.N0000",
+     "weight": 0.007244045565533521,
+     "risk_contribution": 0.009634694917787748,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASHO.N0000",
+     "weight": 0.007234040652802643,
+     "risk_contribution": 0.009634377279896763,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "COOP.N0000",
+     "weight": 0.0072296543708150135,
+     "risk_contribution": 0.009635274277780688,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "DFCC.N0000",
+     "weight": 0.0071933581694344165,
+     "risk_contribution": 0.00963715356891706,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "TKYO.N0000",
+     "weight": 0.007139093937545374,
+     "risk_contribution": 0.00963357563705899,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SHAW.N0000",
+     "weight": 0.007003171046719532,
+     "risk_contribution": 0.00963399112236205,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "KOTA.N0000",
+     "weight": 0.006772382087336833,
+     "risk_contribution": 0.009633885718358184,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "HEXP.N0000",
+     "weight": 0.006759524941936345,
+     "risk_contribution": 0.009634391401612923,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "TKYO.X0000",
+     "weight": 0.006636618469096895,
+     "risk_contribution": 0.009633893184962525,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "KCAB.N0000",
+     "weight": 0.006541416587329919,
+     "risk_contribution": 0.009634058533942544,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "JFP.N0000",
+     "weight": 0.0065232233328090805,
+     "risk_contribution": 0.009633765931053057,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "HBS.N0000",
+     "weight": 0.006497839613346607,
+     "risk_contribution": 0.009632514374563007,
+     "cap": 0.1,
+     "sector": "Software & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "UBF.N0000",
+     "weight": 0.006440441414862548,
+     "risk_contribution": 0.00963398462325172,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SFIN.N0000",
+     "weight": 0.006413252858708515,
+     "risk_contribution": 0.009632179180737029,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SIRA.N0000",
+     "weight": 0.0063802366114170134,
+     "risk_contribution": 0.009631591191580026,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEMB.N0000",
+     "weight": 0.006341310380839983,
+     "risk_contribution": 0.009632261927169858,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "MFPE.N0000",
+     "weight": 0.006339320680389462,
+     "risk_contribution": 0.00962993675746855,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "CLND.N0000",
+     "weight": 0.006283213642976529,
+     "risk_contribution": 0.009631991863436709,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "HNBF.N0000",
+     "weight": 0.006097335395499432,
+     "risk_contribution": 0.009632068608279242,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASIY.N0000",
+     "weight": 0.0059910922175268775,
+     "risk_contribution": 0.009632727363782446,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ALUM.N0000",
+     "weight": 0.005799384194779151,
+     "risk_contribution": 0.009632016095637911,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "JAT.N0000",
+     "weight": 0.00554923065222267,
+     "risk_contribution": 0.00963061014358262,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CFVF.N0000",
+     "weight": 0.005530941595077822,
+     "risk_contribution": 0.009632127260102435,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "JINS.N0000",
+     "weight": 0.0053968903149288535,
+     "risk_contribution": 0.009629882296493981,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "PABC.N0000",
+     "weight": 0.005361983210864161,
+     "risk_contribution": 0.009631682034626542,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "COCO.N0000",
+     "weight": 0.005323060152639245,
+     "risk_contribution": 0.009629715132684881,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "DOCK.N0000",
+     "weight": 0.005174974093215952,
+     "risk_contribution": 0.009631214637572725,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "LVEF.N0000",
+     "weight": 0.00502189463670202,
+     "risk_contribution": 0.009629603380281805,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASCO.N0000",
+     "weight": 0.005007068547775563,
+     "risk_contribution": 0.009627224007293067,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "BOGA.N0000",
+     "weight": 0.004948548998738537,
+     "risk_contribution": 0.009631580216526825,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASIR.N0000",
+     "weight": 0.004943963536993198,
+     "risk_contribution": 0.009629229718831307,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "NHL.N0000",
+     "weight": 0.004920818585557,
+     "risk_contribution": 0.009628765635469107,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "AMSL.N0000",
+     "weight": 0.004855086061973131,
+     "risk_contribution": 0.009629667146567855,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "PLR.N0000",
+     "weight": 0.004507077402986589,
+     "risk_contribution": 0.009627212091930704,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "LCBF.N0000",
+     "weight": 0.004495128155069161,
+     "risk_contribution": 0.009626740832677678,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CITH.N0000",
+     "weight": 0.0044383686665808554,
+     "risk_contribution": 0.009629136855102567,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "PAP.N0000",
+     "weight": 0.004294347909093684,
+     "risk_contribution": 0.009626672885616215,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "WAPO.N0000",
+     "weight": 0.004280347591518766,
+     "risk_contribution": 0.009626665172809157,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "KZOO.N0000",
+     "weight": 0.003649324333928062,
+     "risk_contribution": 0.009628822522448628,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "KPHL.N0000",
+     "weight": 0.003083711797483991,
+     "risk_contribution": 0.009622627378891519,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "YORK.N0000",
+     "weight": 0.0029739617353623884,
+     "risk_contribution": 0.009624135793001209,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "HVA.N0000",
+     "weight": 0.0029002814582640554,
+     "risk_contribution": 0.009622900974647281,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "ACME.N0000",
+     "weight": 0.002591885338770135,
+     "risk_contribution": 0.00962278242547884,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SHL.N0000",
+     "weight": 0.0025254199420769695,
+     "risk_contribution": 0.009622133582012938,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CRL.N0000",
+     "weight": 0.0022729892112430356,
+     "risk_contribution": 0.009622049904806891,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    }
+   ],
+   "sectors": {
+    "Food, Beverage & Tobacco": 0.2509750270755038,
+    "Diversified Financials": 0.1366872455411951,
+    "Materials": 0.1232724514597693,
+    "Capital Goods": 0.11308585146314293,
+    "Banks": 0.10712754945374109,
+    "Utilities": 0.04159327802332214,
+    "Consumer Services": 0.03796227882114983,
+    "Real Estate Management & Development": 0.03666786227528218,
+    "Consumer Durables & Apparel": 0.03552710433388105,
+    "Insurance": 0.03197454150090125,
+    "Retailing": 0.021155731303092676,
+    "Energy": 0.018436407895443072,
+    "Transportation": 0.015341468936938761,
+    "Health Care Equipment & Services": 0.01471986818452333,
+    "Telecommunication Services": 0.008975494118766827,
+    "Software & Services": 0.006497839613346607
+   },
+   "n": 104,
+   "round_trip_cost": 0.03258946087988601,
+   "turnover_vs_held": 0.02506525303076196,
+   "constraints": {
+    "sum": 0.9999999999999999,
+    "min": 0.0,
+    "max_over_cap": 0.0,
+    "max_sector_over": -0.0490249729244962,
+    "max_group_over": -0.09426960135312808,
+    "ok": true
+   }
+  },
+  "equal_weight": {
+   "groups": {
+    "KDDPERERA": 0.10576923076923078,
+    "MILFORDEXPORTSCEYLON": 0.04807692307692308,
+    "AKPATHIRAGE": 0.038461538461538464,
+    "LISTED:JKH": 0.028846153846153848,
+    "MADANAYAKEHAS": 0.028846153846153848,
+    "SENTHILVERLHOLDINGS": 0.028846153846153848,
+    "ASHTHIHOLDINGS": 0.019230769230769232,
+    "EIGHTHWONDER": 0.019230769230769232,
+    "GEORGESTEUARTANDCO": 0.019230769230769232,
+    "ISHARACHINTHAKANANAYAKKARA": 0.019230769230769232,
+    "LISTED:CFIN": 0.019230769230769232,
+    "LISTED:COMB": 0.019230769230769232,
+    "LISTED:SEYB": 0.019230769230769232,
+    "LISTED:TKYO": 0.019230769230769232,
+    "PAINTSANDGENERALINDUSTRIES": 0.019230769230769232,
+    "PRIMASINGAPORE": 0.019230769230769232,
+    "SCHAFFTERS": 0.019230769230769232,
+    "LISTED:HNB": 0.009615384615384616,
+    "RENUKAENTERPRISES": 0.009615384615384616,
+    "RRTAKAHASHI": 0.009615384615384616
+   },
+   "name": "Equal weight",
+   "er": 0.0,
+   "vol": 0.21002157447589714,
+   "sharpe": 0.0,
+   "holdings": [
+    {
+     "symbol": "AAF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0053203437180818535,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ACL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008998774015278412,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "ACME.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.026513103523085495,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "AHUN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006542083683287781,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "ALUM.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.01175044794651704,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "AMSL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.014173954378325916,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "APLA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005535320535613342,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASCO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.013628617414825094,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASHO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009403698145507816,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASIR.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.013824588148561655,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "ASIY.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.011417062754133357,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "ATL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00924355127884305,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "BFL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006361898167160487,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "BIL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006280202022834048,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "BOGA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.013795960133124232,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CALH.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007069053187128132,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CALT.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005874627948134286,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CBNK.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0037909267487025783,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "CCS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00452138756935032,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "CFIN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009260419539891613,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CFVF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.012339055939405553,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007572306130518726,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIC.X0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008019169072615979,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CIND.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007221079385111675,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CITH.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.01546670461583036,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "CLND.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010858491302365124,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "COCO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.012842340754134032,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "COCR.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007348313889787489,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "COMB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00609296035806112,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "COMB.X0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0040572007869623325,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "COOP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009410232757038443,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "CRL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.03076300816715233,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "CSLK.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007405050710822376,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "CTC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00041640740298405226,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "DFCC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009464063088028418,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "DIPD.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009313441185322898,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "DIST.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005586192056991161,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "DOCK.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.01317658606426794,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "GRAN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.003945186612417804,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "HASU.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005612928035293067,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0032221202636171665,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "HAYL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005257158579949698,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "HBS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010483277870796644,
+     "cap": 0.1,
+     "sector": "Software & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "HDFC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008303689149345435,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "HEXP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010077299553155407,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "HHL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00491532524523986,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "HNBF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.011177985597642002,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "HVA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.02362642490120998,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "JAT.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.012283083173474542,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "JETS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009252427391687875,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "JFP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010442518555436677,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "JINS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.012697287887754871,
+     "cap": 0.1,
+     "sector": "Insurance",
+     "er": 0.0
+    },
+    {
+     "symbol": "JKH.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0058772438095473665,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "KCAB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010410844171381252,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "KHL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008062382404802271,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "KOTA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010058438510686685,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "KPHL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.02228236169884802,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "KZOO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.018707098118167204,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "LCBF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.01523721638150583,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LFIN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006356491365804649,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LIOC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.003662783813007619,
+     "cap": 0.1,
+     "sector": "Energy",
+     "er": 0.0
+    },
+    {
+     "symbol": "LLUB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.003749374722242189,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LMF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0076903688345571165,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "LOFC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007267886690005593,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LOLC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006244108957620206,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "LVEF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.013604407381430277,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "MELS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.004000253554611819,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "MFPE.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010753049669796491,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "NDB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006563971261340212,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "NHL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.013879698521850671,
+     "cap": 0.1,
+     "sector": "Health Care Equipment & Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "OSEA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.00939545515669072,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "PABC.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.01270910538375163,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "PAP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.015927390158925796,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "PARQ.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007386290363530354,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "PKME.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.004399289164175567,
+     "cap": 0.1,
+     "sector": "Transportation",
+     "er": 0.0
+    },
+    {
+     "symbol": "PLR.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.015122042009656939,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "RCL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009149000836176199,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SAMP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005951715366532275,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEMB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010864891730211254,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SERV.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009213159804034721,
+     "cap": 0.1,
+     "sector": "Consumer Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEYB.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006618877943996569,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "SEYB.X0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007312099326438022,
+     "cap": 0.1,
+     "sector": "Banks",
+     "er": 0.0
+    },
+    {
+     "symbol": "SFIN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010624568071615792,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "SHAW.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009720759417943434,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    },
+    {
+     "symbol": "SHL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.02734473870555986,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SINS.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008738746713250466,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "SIRA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010676718939299706,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SLTL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.007555188950532528,
+     "cap": 0.1,
+     "sector": "Telecommunication Services",
+     "er": 0.0
+    },
+    {
+     "symbol": "SPEN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005036412097347762,
+     "cap": 0.1,
+     "sector": "Capital Goods",
+     "er": 0.0
+    },
+    {
+     "symbol": "SUN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006516339480133179,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "TAFL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005998682949183223,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "TAP.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.004262588481402025,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "TJL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.005094856152188726,
+     "cap": 0.1,
+     "sector": "Consumer Durables & Apparel",
+     "er": 0.0
+    },
+    {
+     "symbol": "TKYO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.009532559908019185,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "TKYO.X0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010261469573053914,
+     "cap": 0.1,
+     "sector": "Materials",
+     "er": 0.0
+    },
+    {
+     "symbol": "UBF.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.010621450472242042,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "UML.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0065855463814920075,
+     "cap": 0.1,
+     "sector": "Retailing",
+     "er": 0.0
+    },
+    {
+     "symbol": "VFIN.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.008801064560253135,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "VONE.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.0061733753990876996,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "VPEL.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006178502016386367,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "WAPO.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.015991277743393335,
+     "cap": 0.1,
+     "sector": "Diversified Financials",
+     "er": 0.0
+    },
+    {
+     "symbol": "WATA.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.004000803314349557,
+     "cap": 0.1,
+     "sector": "Food, Beverage & Tobacco",
+     "er": 0.0
+    },
+    {
+     "symbol": "WIND.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.006575120477488034,
+     "cap": 0.1,
+     "sector": "Utilities",
+     "er": 0.0
+    },
+    {
+     "symbol": "YORK.N0000",
+     "weight": 0.009615384615384616,
+     "risk_contribution": 0.02329659574164509,
+     "cap": 0.1,
+     "sector": "Real Estate Management & Development",
+     "er": 0.0
+    }
+   ],
+   "sectors": {
+    "Diversified Financials": 0.17307692307692307,
+    "Food, Beverage & Tobacco": 0.14423076923076925,
+    "Materials": 0.13461538461538464,
+    "Capital Goods": 0.125,
+    "Banks": 0.09615384615384616,
+    "Real Estate Management & Development": 0.06730769230769232,
+    "Consumer Services": 0.04807692307692308,
+    "Utilities": 0.04807692307692308,
+    "Insurance": 0.038461538461538464,
+    "Retailing": 0.028846153846153848,
+    "Consumer Durables & Apparel": 0.028846153846153848,
+    "Health Care Equipment & Services": 0.028846153846153848,
+    "Energy": 0.009615384615384616,
+    "Software & Services": 0.009615384615384616,
+    "Telecommunication Services": 0.009615384615384616,
+    "Transportation": 0.009615384615384616
+   },
+   "n": 104,
+   "round_trip_cost": 0.03499591689161815,
+   "turnover_vs_held": 0.023483153076923086,
+   "constraints": {
+    "sum": 0.9999999999999997,
+    "min": 0.0,
+    "max_over_cap": 0.0,
+    "max_sector_over": -0.12692307692307692,
+    "max_group_over": -0.09423076923076923,
+    "ok": true
+   }
+  }
+ },
+ "n_sessions": 125,
+ "market_proxy": "equal-weighted universe (risk model)",
+ "benchmark": "ASTRI",
+ "avoided": [
+  "AAIC.N0000",
+  "ABL.N0000",
+  "AEL.N0000",
+  "AGST.N0000",
+  "ASPH.N0000",
+  "BRWN.N0000",
+  "CDB.X0000",
+  "DIAL.N0000",
+  "EAST.N0000",
+  "EBCR.N0000",
+  "HNB.N0000",
+  "HNB.X0000",
+  "LGL.N0000",
+  "LUMX.N0000",
+  "MBSL.N0000",
+  "MGT.N0000",
+  "PLC.N0000",
+  "RAL.N0000",
+  "REEF.N0000",
+  "RIL.N0000",
+  "SCAP.N0000",
+  "VLL.N0000"
+ ],
+ "flags": {
+  "AAIC.N0000": [
+   "earnings_miss"
+  ],
+  "ABL.N0000": [
+   "earnings_miss"
+  ],
+  "AEL.N0000": [
+   "related_sell"
+  ],
+  "AGST.N0000": [
+   "earnings_miss"
+  ],
+  "ASPH.N0000": [
+   "earnings_miss"
+  ],
+  "BRWN.N0000": [
+   "earnings_miss"
+  ],
+  "CDB.X0000": [
+   "earnings_miss"
+  ],
+  "DIAL.N0000": [
+   "related_sell"
+  ],
+  "EAST.N0000": [
+   "earnings_miss"
+  ],
+  "EBCR.N0000": [
+   "earnings_miss"
+  ],
+  "HNB.N0000": [
+   "pending_action",
+   "related_sell"
+  ],
+  "HNB.X0000": [
+   "pending_action",
+   "related_sell"
+  ],
+  "LGL.N0000": [
+   "earnings_miss"
+  ],
+  "LUMX.N0000": [
+   "earnings_miss"
+  ],
+  "MBSL.N0000": [
+   "earnings_miss"
+  ],
+  "MGT.N0000": [
+   "earnings_miss"
+  ],
+  "PLC.N0000": [
+   "earnings_miss"
+  ],
+  "RAL.N0000": [
+   "earnings_miss",
+   "related_sell"
+  ],
+  "REEF.N0000": [
+   "earnings_miss"
+  ],
+  "RIL.N0000": [
+   "earnings_miss"
+  ],
+  "SCAP.N0000": [
+   "earnings_miss"
+  ],
+  "SFIN.N0000": [
+   "leadership"
+  ],
+  "TAP.N0000": [
+   "pending_action"
+  ],
+  "VLL.N0000": [
+   "earnings_miss",
+   "related_sell"
+  ]
+ },
+ "stocks": [
+  {
+   "symbol": "AAF.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.5454773183124972,
+   "resid_vol": 0.22466834473066294,
+   "vol": 0.25234381787893556,
+   "spread": 0.008147145632237037,
+   "spread_estimated": true,
+   "cost_per_side": 0.01527357281611852,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "AAIC.N0000",
+   "sector": "Insurance",
+   "beta": 0.7067595139962771,
+   "resid_vol": 0.2020306152759451,
+   "vol": 0.25095547345641606,
+   "spread": 0.01129275924274061,
+   "spread_estimated": true,
+   "cost_per_side": 0.016846379621370304,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ABL.N0000",
+   "sector": "Banks",
+   "beta": 0.2837999019555532,
+   "resid_vol": 0.1682060141909057,
+   "vol": 0.1785126832954376,
+   "spread": 0.010862247882406204,
+   "spread_estimated": true,
+   "cost_per_side": 0.016631123941203103,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ACL.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.9376132192185206,
+   "resid_vol": 0.13026907175222976,
+   "vol": 0.23659010146644352,
+   "spread": 0.0045415313843044655,
+   "spread_estimated": true,
+   "cost_per_side": 0.013470765692152232,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ACME.N0000",
+   "sector": "Materials",
+   "beta": 2.726674546748273,
+   "resid_vol": 0.46189822578628853,
+   "vol": 0.737031951955684,
+   "spread": 0.017621515068450173,
+   "spread_estimated": true,
+   "cost_per_side": 0.020010757534225085,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "AEL.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.7541739433042207,
+   "resid_vol": 0.1543227296328862,
+   "vol": 0.22147490922932045,
+   "spread": 0.006974936124270838,
+   "spread_estimated": true,
+   "cost_per_side": 0.014687468062135419,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "AGST.N0000",
+   "sector": "Materials",
+   "beta": 1.179555553998706,
+   "resid_vol": 0.3019567072843152,
+   "vol": 0.39103645234067613,
+   "spread": 0.01598743981737279,
+   "spread_estimated": true,
+   "cost_per_side": 0.019193719908686395,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "AHUN.N0000",
+   "sector": "Consumer Services",
+   "beta": 0.675706816521759,
+   "resid_vol": 0.19851156100918993,
+   "vol": 0.2442630281105704,
+   "spread": 0.012297447422711513,
+   "spread_estimated": true,
+   "cost_per_side": 0.017348723711355755,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ALUM.N0000",
+   "sector": "Materials",
+   "beta": 1.2196047513407344,
+   "resid_vol": 0.20895520707742876,
+   "vol": 0.33114501289588383,
+   "spread": 0.006755938961849561,
+   "spread_estimated": true,
+   "cost_per_side": 0.01457796948092478,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "AMSL.N0000",
+   "sector": "Health Care Equipment & Services",
+   "beta": 1.4286515151133703,
+   "resid_vol": 0.4964598047645894,
+   "vol": 0.5805425841736706,
+   "spread": 0.020299590087221882,
+   "spread_estimated": true,
+   "cost_per_side": 0.02134979504361094,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "APLA.N0000",
+   "sector": "Materials",
+   "beta": 0.5656967298356455,
+   "resid_vol": 0.24662232887738625,
+   "vol": 0.2738995104235258,
+   "spread": 0.012902833817880538,
+   "spread_estimated": true,
+   "cost_per_side": 0.01765141690894027,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ASCO.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 1.4096390707817523,
+   "resid_vol": 0.27020653343486417,
+   "vol": 0.40146568307421154,
+   "spread": 0.019658367715278412,
+   "spread_estimated": true,
+   "cost_per_side": 0.021029183857639206,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ASHO.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.9607673099368758,
+   "resid_vol": 0.3233469026826318,
+   "vol": 0.3814554729400256,
+   "spread": 0.01926387355547588,
+   "spread_estimated": true,
+   "cost_per_side": 0.02083193677773794,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ASIR.N0000",
+   "sector": "Health Care Equipment & Services",
+   "beta": 1.4237179718797952,
+   "resid_vol": 0.31983742277347654,
+   "vol": 0.4384392434569899,
+   "spread": 0.016976179340982358,
+   "spread_estimated": true,
+   "cost_per_side": 0.01968808967049118,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ASIY.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.1542970164660482,
+   "resid_vol": 0.42715382766431553,
+   "vol": 0.491504382956938,
+   "spread": 0.01906942864452895,
+   "spread_estimated": true,
+   "cost_per_side": 0.020734714322264473,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ASPH.N0000",
+   "sector": "Materials",
+   "beta": 1.389071644133178,
+   "resid_vol": 1.5557142050921837,
+   "vol": 1.5829895392461115,
+   "spread": 0.1451434965009843,
+   "spread_estimated": true,
+   "cost_per_side": 0.08377174825049215,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "ATL.N0000",
+   "sector": "Insurance",
+   "beta": 0.9339807794282843,
+   "resid_vol": 0.38770583815356957,
+   "vol": 0.43476318539866915,
+   "spread": 0.020741185224887427,
+   "spread_estimated": true,
+   "cost_per_side": 0.021570592612443713,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "BFL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.6588554092237286,
+   "resid_vol": 0.17406304906491568,
+   "vol": 0.22261564653670562,
+   "spread": 0.013432878053333085,
+   "spread_estimated": true,
+   "cost_per_side": 0.017916439026666543,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "BIL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.6380781022182002,
+   "resid_vol": 0.2933967805163758,
+   "vol": 0.3227163977687727,
+   "spread": 0.012613049224555658,
+   "spread_estimated": true,
+   "cost_per_side": 0.017506524612277828,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "BOGA.N0000",
+   "sector": "Materials",
+   "beta": 1.4274209126763011,
+   "resid_vol": 0.2678617540801934,
+   "vol": 0.4026801874763677,
+   "spread": 0.016861679728868102,
+   "spread_estimated": true,
+   "cost_per_side": 0.01963083986443405,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "BRWN.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.9741852601732127,
+   "resid_vol": 0.2796860178484849,
+   "vol": 0.3468879660462984,
+   "spread": 0.017310947327690535,
+   "spread_estimated": true,
+   "cost_per_side": 0.01985547366384527,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CALH.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.7246268608102018,
+   "resid_vol": 0.2602007019770223,
+   "vol": 0.3016643892814716,
+   "spread": 0.0097845556954451,
+   "spread_estimated": true,
+   "cost_per_side": 0.01609227784772255,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CALT.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.6046257841632243,
+   "resid_vol": 0.21249895107195077,
+   "vol": 0.24774092283006913,
+   "spread": 0.010023730886042309,
+   "spread_estimated": true,
+   "cost_per_side": 0.016211865443021153,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CBNK.N0000",
+   "sector": "Banks",
+   "beta": 0.38366040274079694,
+   "resid_vol": 0.24252589454709314,
+   "vol": 0.25563565825016266,
+   "spread": 0.018772540259468343,
+   "spread_estimated": true,
+   "cost_per_side": 0.02058627012973417,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CCS.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.4677230182662534,
+   "resid_vol": 0.15467089857540714,
+   "vol": 0.1833828581683446,
+   "spread": 0.008721339702109417,
+   "spread_estimated": true,
+   "cost_per_side": 0.015560669851054709,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CDB.X0000",
+   "sector": "Diversified Financials",
+   "beta": 0.5562104364182013,
+   "resid_vol": 0.21266603723704622,
+   "vol": 0.24280241683024742,
+   "spread": 0.013172902035190327,
+   "spread_estimated": true,
+   "cost_per_side": 0.017786451017595163,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CFIN.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.9636737159238734,
+   "resid_vol": 0.15146623921936853,
+   "vol": 0.25326910611052506,
+   "spread": 0.014183360293906896,
+   "spread_estimated": true,
+   "cost_per_side": 0.018291680146953447,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CFVF.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.2736739317011538,
+   "resid_vol": 0.2790748197063272,
+   "vol": 0.38711592941457745,
+   "spread": 0.010523002041012286,
+   "spread_estimated": true,
+   "cost_per_side": 0.016461501020506142,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CIC.N0000",
+   "sector": "Materials",
+   "beta": 0.7869585994418902,
+   "resid_vol": 0.15336269719027573,
+   "vol": 0.22582619277224714,
+   "spread": 0.008233661701025794,
+   "spread_estimated": true,
+   "cost_per_side": 0.015316830850512896,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CIC.X0000",
+   "sector": "Materials",
+   "beta": 0.83236925130939,
+   "resid_vol": 0.1720625874740974,
+   "vol": 0.2456531802825521,
+   "spread": 0.011040954159759721,
+   "spread_estimated": true,
+   "cost_per_side": 0.01672047707987986,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CIND.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.7500723982208432,
+   "resid_vol": 0.15551036246490915,
+   "vol": 0.2216875364321686,
+   "spread": 0.0102949131334512,
+   "spread_estimated": true,
+   "cost_per_side": 0.0163474565667256,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CITH.N0000",
+   "sector": "Consumer Services",
+   "beta": 1.578735751148898,
+   "resid_vol": 0.422763666971834,
+   "vol": 0.5378778058832404,
+   "spread": 0.02378894166258307,
+   "spread_estimated": true,
+   "cost_per_side": 0.023094470831291534,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CLND.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 1.1090874245726514,
+   "resid_vol": 0.34951923627230214,
+   "vol": 0.42040435163426676,
+   "spread": 0.023532550669728716,
+   "spread_estimated": true,
+   "cost_per_side": 0.02296627533486436,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "COCO.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 1.3172853272329457,
+   "resid_vol": 0.34509714455546603,
+   "vol": 0.4428108164889575,
+   "spread": 0.013384743450504067,
+   "spread_estimated": true,
+   "cost_per_side": 0.017892371725252033,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "COCR.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.7626418412551218,
+   "resid_vol": 0.16600956687651117,
+   "vol": 0.23100796909033303,
+   "spread": 0.005584705614664825,
+   "spread_estimated": true,
+   "cost_per_side": 0.013992352807332412,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "COMB.N0000",
+   "sector": "Banks",
+   "beta": 0.6356959068720623,
+   "resid_vol": 0.08727131748684182,
+   "vol": 0.1598307095972016,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "COMB.X0000",
+   "sector": "Banks",
+   "beta": 0.4223440449922653,
+   "resid_vol": 0.09709928962388174,
+   "vol": 0.13169060143589847,
+   "spread": 0.0049923428085663305,
+   "spread_estimated": true,
+   "cost_per_side": 0.013696171404283166,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "COOP.N0000",
+   "sector": "Insurance",
+   "beta": 0.960677173758428,
+   "resid_vol": 0.3287580599998744,
+   "vol": 0.3860430496541978,
+   "spread": 0.02268096594479901,
+   "spread_estimated": true,
+   "cost_per_side": 0.022540482972399505,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CRL.N0000",
+   "sector": "Diversified Financials",
+   "beta": 3.0860494152494087,
+   "resid_vol": 0.7758216904250386,
+   "vol": 1.0121502300595397,
+   "spread": 0.033691015965191286,
+   "spread_estimated": true,
+   "cost_per_side": 0.02804550798259564,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CSLK.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.749858371174143,
+   "resid_vol": 0.33604954430881606,
+   "vol": 0.3713178475290293,
+   "spread": 0.013224709958609594,
+   "spread_estimated": true,
+   "cost_per_side": 0.017812354979304796,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "CTC.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.04287533915952417,
+   "resid_vol": 0.055843054204144475,
+   "vol": 0.05656861673518228,
+   "spread": 0.001838394154358234,
+   "spread_estimated": true,
+   "cost_per_side": 0.012119197077179117,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "DFCC.N0000",
+   "sector": "Banks",
+   "beta": 0.9834876534748926,
+   "resid_vol": 0.17242699454024946,
+   "vol": 0.26952931338563,
+   "spread": 0.007309157396108826,
+   "spread_estimated": true,
+   "cost_per_side": 0.014854578698054413,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "DIAL.N0000",
+   "sector": "Telecommunication Services",
+   "beta": 1.0634150285334416,
+   "resid_vol": 0.18826814330700317,
+   "vol": 0.29260666409310165,
+   "spread": 0.010872078524550985,
+   "spread_estimated": true,
+   "cost_per_side": 0.01663603926227549,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "DIPD.N0000",
+   "sector": "Materials",
+   "beta": 0.9652283275831192,
+   "resid_vol": 0.20284876370424376,
+   "vol": 0.2872000798179522,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "DIST.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.5783095191004614,
+   "resid_vol": 0.16603932778414954,
+   "vol": 0.2059311042081758,
+   "spread": 0.007336365921863722,
+   "spread_estimated": true,
+   "cost_per_side": 0.01486818296093186,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "DOCK.N0000",
+   "sector": "Capital Goods",
+   "beta": 1.367497379159575,
+   "resid_vol": 0.2226017892353196,
+   "vol": 0.3640358982456617,
+   "spread": 0.00540192997196218,
+   "spread_estimated": true,
+   "cost_per_side": 0.01390096498598109,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "EAST.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 0.5559643570664783,
+   "resid_vol": 0.31913947768291867,
+   "vol": 0.33994710415949647,
+   "spread": 0.02013839409562809,
+   "spread_estimated": true,
+   "cost_per_side": 0.021269197047814044,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "EBCR.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.9824929554159427,
+   "resid_vol": 0.332533338946494,
+   "vol": 0.391671596403982,
+   "spread": 0.01714906751398247,
+   "spread_estimated": true,
+   "cost_per_side": 0.019774533756991237,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "GRAN.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.40707873742521644,
+   "resid_vol": 0.16002824695935358,
+   "vol": 0.1815528020464837,
+   "spread": 0.009872827332248509,
+   "spread_estimated": true,
+   "cost_per_side": 0.016136413666124255,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HASU.N0000",
+   "sector": "Insurance",
+   "beta": 0.576625431958491,
+   "resid_vol": 0.21910047134188743,
+   "vol": 0.2505140342345506,
+   "spread": 0.012335601277751308,
+   "spread_estimated": true,
+   "cost_per_side": 0.017367800638875653,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HAYC.N0000",
+   "sector": "Materials",
+   "beta": 0.32483259834696454,
+   "resid_vol": 0.23611033716065916,
+   "vol": 0.24582442601231244,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HAYL.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.5480331715875987,
+   "resid_vol": 0.09313819363368406,
+   "vol": 0.14832485557384825,
+   "spread": 0.002201909672256309,
+   "spread_estimated": true,
+   "cost_per_side": 0.012300954836128154,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HBS.N0000",
+   "sector": "Software & Services",
+   "beta": 1.083495675378728,
+   "resid_vol": 0.2446885560437164,
+   "vol": 0.33460278798757176,
+   "spread": 0.011896290450379937,
+   "spread_estimated": true,
+   "cost_per_side": 0.017148145225189967,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HDFC.N0000",
+   "sector": "Banks",
+   "beta": 0.8397716324346844,
+   "resid_vol": 0.36274669278345356,
+   "vol": 0.4035768761901129,
+   "spread": 0.021293231969220065,
+   "spread_estimated": true,
+   "cost_per_side": 0.021846615984610032,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HEXP.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "beta": 1.0355151152840505,
+   "resid_vol": 0.29157006968206783,
+   "vol": 0.3641272790858803,
+   "spread": 0.01019149981284209,
+   "spread_estimated": true,
+   "cost_per_side": 0.016295749906421044,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HHL.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.5113453293547425,
+   "resid_vol": 0.11364356664959024,
+   "vol": 0.15657577845945653,
+   "spread": 0.006117745499902715,
+   "spread_estimated": true,
+   "cost_per_side": 0.014258872749951357,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HNB.N0000",
+   "sector": "Banks",
+   "beta": 0.5087802425654006,
+   "resid_vol": 0.09219114011028615,
+   "vol": 0.1413655612935939,
+   "spread": 0.004429539891824533,
+   "spread_estimated": true,
+   "cost_per_side": 0.013414769945912267,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HNB.X0000",
+   "sector": "Banks",
+   "beta": 0.7776505436540821,
+   "resid_vol": 0.113734807940988,
+   "vol": 0.19941616060958056,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HNBF.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.1560525379279478,
+   "resid_vol": 0.24575220381379284,
+   "vol": 0.3459628057191641,
+   "spread": 0.009806639703123817,
+   "spread_estimated": true,
+   "cost_per_side": 0.01610331985156191,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "HVA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 2.4386142310987573,
+   "resid_vol": 0.38720441720143756,
+   "vol": 0.6432553117394016,
+   "spread": 0.013652465812016953,
+   "spread_estimated": true,
+   "cost_per_side": 0.018026232906008476,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "JAT.N0000",
+   "sector": "Materials",
+   "beta": 1.2742353672935,
+   "resid_vol": 0.22049605756505533,
+   "vol": 0.34735855717714137,
+   "spread": 0.013466137068722277,
+   "spread_estimated": true,
+   "cost_per_side": 0.01793306853436114,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "JETS.N0000",
+   "sector": "Consumer Services",
+   "beta": 0.9559709528342596,
+   "resid_vol": 0.23293624759854314,
+   "vol": 0.30790657929515786,
+   "spread": 0.016083592765957867,
+   "spread_estimated": true,
+   "cost_per_side": 0.019241796382978932,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "JFP.N0000",
+   "sector": "Materials",
+   "beta": 1.080500122471957,
+   "resid_vol": 0.23256995933831862,
+   "vol": 0.32540392115030803,
+   "spread": 0.015629834185171665,
+   "spread_estimated": true,
+   "cost_per_side": 0.019014917092585834,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "JINS.N0000",
+   "sector": "Insurance",
+   "beta": 1.2877603480055209,
+   "resid_vol": 0.4295870724505048,
+   "vol": 0.5080569910422068,
+   "spread": 0.006172238314514663,
+   "spread_estimated": true,
+   "cost_per_side": 0.014286119157257332,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "JKH.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.610803873691697,
+   "resid_vol": 0.13500819003984244,
+   "vol": 0.18649432637567703,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "KCAB.N0000",
+   "sector": "Capital Goods",
+   "beta": 1.0810610057854402,
+   "resid_vol": 0.19083873027814383,
+   "vol": 0.29710627404669354,
+   "spread": 0.005597370269832315,
+   "spread_estimated": true,
+   "cost_per_side": 0.013998685134916158,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "KHL.N0000",
+   "sector": "Consumer Services",
+   "beta": 0.8347156497537656,
+   "resid_vol": 0.19879794952555216,
+   "vol": 0.26539428799088366,
+   "spread": 0.01445957621300198,
+   "spread_estimated": true,
+   "cost_per_side": 0.01842978810650099,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "KOTA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 1.0306102600227156,
+   "resid_vol": 0.31366306011532524,
+   "vol": 0.38145832860991075,
+   "spread": 0.018562450587263045,
+   "spread_estimated": true,
+   "cost_per_side": 0.02048122529363152,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "KPHL.N0000",
+   "sector": "Retailing",
+   "beta": 2.2870250841610993,
+   "resid_vol": 0.4472732866556101,
+   "vol": 0.6573584785519231,
+   "spread": 0.025178853922227695,
+   "spread_estimated": true,
+   "cost_per_side": 0.023789426961113847,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "KZOO.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 1.9426504985425215,
+   "resid_vol": 0.25485696813827646,
+   "vol": 0.482071109478746,
+   "spread": 0.010113328427604323,
+   "spread_estimated": true,
+   "cost_per_side": 0.01625666421380216,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LCBF.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.563145025872441,
+   "resid_vol": 0.3746319238496038,
+   "vol": 0.4987576134936928,
+   "spread": 0.020370139946746177,
+   "spread_estimated": true,
+   "cost_per_side": 0.02138506997337309,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LFIN.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.662181226601531,
+   "resid_vol": 0.11202814309976405,
+   "vol": 0.17889946459924413,
+   "spread": 0.005516379994680346,
+   "spread_estimated": true,
+   "cost_per_side": 0.013958189997340173,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LGL.N0000",
+   "sector": "Energy",
+   "beta": 1.3883451781223912,
+   "resid_vol": 0.3892916356635511,
+   "vol": 0.4868959329353382,
+   "spread": 0.014817273055365846,
+   "spread_estimated": true,
+   "cost_per_side": 0.018608636527682923,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LIOC.N0000",
+   "sector": "Energy",
+   "beta": 0.38047126717614016,
+   "resid_vol": 0.11058340938837367,
+   "vol": 0.13656994221780186,
+   "spread": 0.0066876427060422105,
+   "spread_estimated": true,
+   "cost_per_side": 0.014543821353021106,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LLUB.N0000",
+   "sector": "Materials",
+   "beta": 0.39118122816614215,
+   "resid_vol": 0.06851707714240489,
+   "vol": 0.10716306777692575,
+   "spread": 0.0036473096405312115,
+   "spread_estimated": true,
+   "cost_per_side": 0.013023654820265606,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LMF.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.8013836006272517,
+   "resid_vol": 0.11856395362954587,
+   "vol": 0.20627971043905577,
+   "spread": 0.005714393477929733,
+   "spread_estimated": true,
+   "cost_per_side": 0.014057196738964866,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LOFC.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.7375708354523234,
+   "resid_vol": 0.3217618391884387,
+   "vol": 0.35730577892172366,
+   "spread": 0.022949705029117716,
+   "spread_estimated": true,
+   "cost_per_side": 0.022674852514558856,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LOLC.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.6454712745926331,
+   "resid_vol": 0.18746739121464595,
+   "vol": 0.23157991445436,
+   "spread": 0.014091389117551416,
+   "spread_estimated": true,
+   "cost_per_side": 0.018245694558775706,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LUMX.N0000",
+   "sector": "Capital Goods",
+   "beta": 1.2718219559233106,
+   "resid_vol": 0.4024588681910169,
+   "vol": 0.48346661550738584,
+   "spread": 0.025671171997380244,
+   "spread_estimated": true,
+   "cost_per_side": 0.024035585998690122,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "LVEF.N0000",
+   "sector": "Utilities",
+   "beta": 1.4024292244289076,
+   "resid_vol": 0.30715386828338664,
+   "vol": 0.4261538191588192,
+   "spread": 0.020297473944883317,
+   "spread_estimated": true,
+   "cost_per_side": 0.02134873697244166,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "MBSL.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.3873046816054617,
+   "resid_vol": 0.4092117177564421,
+   "vol": 0.5028377117003344,
+   "spread": 0.020729782148799215,
+   "spread_estimated": true,
+   "cost_per_side": 0.021564891074399607,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "MELS.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.4160352347541359,
+   "resid_vol": 0.10503542075470775,
+   "vol": 0.13679148819093742,
+   "spread": 0.00432950024268734,
+   "spread_estimated": true,
+   "cost_per_side": 0.01336475012134367,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "MFPE.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 1.1035024654615815,
+   "resid_vol": 0.31197867454390454,
+   "vol": 0.38904826025721917,
+   "spread": 0.022087473623085663,
+   "spread_estimated": true,
+   "cost_per_side": 0.022243736811542833,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "MGT.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "beta": 1.0841082722981958,
+   "resid_vol": 0.253933787520023,
+   "vol": 0.3415081546770886,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "NDB.N0000",
+   "sector": "Banks",
+   "beta": 0.6839885802259813,
+   "resid_vol": 0.10990079331033054,
+   "vol": 0.18120537116993274,
+   "spread": 0.002044941835053917,
+   "spread_estimated": true,
+   "cost_per_side": 0.012222470917526958,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "NHL.N0000",
+   "sector": "Health Care Equipment & Services",
+   "beta": 1.4328236304272106,
+   "resid_vol": 0.2950590000606796,
+   "vol": 0.4220744631794021,
+   "spread": 0.020703245203780644,
+   "spread_estimated": true,
+   "cost_per_side": 0.021551622601890322,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "OSEA.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 0.9781016255802544,
+   "resid_vol": 0.14684532548265397,
+   "vol": 0.2530015314521102,
+   "spread": 0.0071064518593870465,
+   "spread_estimated": true,
+   "cost_per_side": 0.014753225929693524,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PABC.N0000",
+   "sector": "Banks",
+   "beta": 1.3215420093364108,
+   "resid_vol": 0.19003700699005321,
+   "vol": 0.33704868441754665,
+   "spread": 0.007123359295758474,
+   "spread_estimated": true,
+   "cost_per_side": 0.014761679647879236,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PAP.N0000",
+   "sector": "Utilities",
+   "beta": 1.6421680562492795,
+   "resid_vol": 0.33048031380030396,
+   "vol": 0.47839886858250236,
+   "spread": 0.009643546674688006,
+   "spread_estimated": true,
+   "cost_per_side": 0.016021773337344003,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PARQ.N0000",
+   "sector": "Materials",
+   "beta": 0.7585689729882189,
+   "resid_vol": 0.253480508759863,
+   "vol": 0.29963808600045244,
+   "spread": 0.004190486770652748,
+   "spread_estimated": true,
+   "cost_per_side": 0.013295243385326373,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PKME.N0000",
+   "sector": "Transportation",
+   "beta": 0.4558690831897512,
+   "resid_vol": 0.14047952202623795,
+   "vol": 0.17016148426828517,
+   "spread": 0.005569308998526484,
+   "spread_estimated": true,
+   "cost_per_side": 0.013984654499263241,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PLC.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.7697814168101349,
+   "resid_vol": 0.16818416394228147,
+   "vol": 0.2336168735445989,
+   "spread": 0.009869315548684834,
+   "spread_estimated": true,
+   "cost_per_side": 0.016134657774342417,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "PLR.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 1.5729275420596158,
+   "resid_vol": 0.2019551706779462,
+   "vol": 0.388016913640284,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "RAL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 1.5882933309967697,
+   "resid_vol": 0.26652802885047877,
+   "vol": 0.4277424352590635,
+   "spread": 0.011472555393204199,
+   "spread_estimated": true,
+   "cost_per_side": 0.0169362776966021,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "RCL.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.9516734075820554,
+   "resid_vol": 0.1565762110302325,
+   "vol": 0.2543610381496212,
+   "spread": 0.004468552627954417,
+   "spread_estimated": true,
+   "cost_per_side": 0.013434276313977209,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "REEF.N0000",
+   "sector": "Consumer Services",
+   "beta": 1.3984745361988542,
+   "resid_vol": 0.4557785555818401,
+   "vol": 0.5426842710150743,
+   "spread": 0.030484424220732467,
+   "spread_estimated": true,
+   "cost_per_side": 0.026442212110366233,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "RIL.N0000",
+   "sector": "Retailing",
+   "beta": 1.4361243137875994,
+   "resid_vol": 0.23444336926424336,
+   "vol": 0.38271513667482876,
+   "spread": 0.014996934285652559,
+   "spread_estimated": true,
+   "cost_per_side": 0.01869846714282628,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SAMP.N0000",
+   "sector": "Banks",
+   "beta": 0.6208633603803022,
+   "resid_vol": 0.0887569824331258,
+   "vol": 0.1580520255613691,
+   "spread": 0.0036291393167240007,
+   "spread_estimated": true,
+   "cost_per_side": 0.013014569658362,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SCAP.N0000",
+   "sector": "Insurance",
+   "beta": 2.5337619986777034,
+   "resid_vol": 0.44776581130644705,
+   "vol": 0.6966601644180872,
+   "spread": 0.01689502960320571,
+   "spread_estimated": true,
+   "cost_per_side": 0.019647514801602855,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SEMB.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.9981486292644901,
+   "resid_vol": 0.7944675914770681,
+   "vol": 0.8218167381657444,
+   "spread": 0.0942665891737393,
+   "spread_estimated": true,
+   "cost_per_side": 0.05833329458686965,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SERV.N0000",
+   "sector": "Consumer Services",
+   "beta": 0.9510890646612356,
+   "resid_vol": 0.2403961944349125,
+   "vol": 0.31292878864452334,
+   "spread": 0.013792900193925954,
+   "spread_estimated": true,
+   "cost_per_side": 0.018096450096962976,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SEYB.N0000",
+   "sector": "Banks",
+   "beta": 0.6853391574858406,
+   "resid_vol": 0.17920281574233954,
+   "vol": 0.23011498212754672,
+   "spread": 0.006634322471332051,
+   "spread_estimated": true,
+   "cost_per_side": 0.014517161235666026,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SEYB.X0000",
+   "sector": "Banks",
+   "beta": 0.7575434815434929,
+   "resid_vol": 0.1831229819568771,
+   "vol": 0.24289022000488628,
+   "spread": 0.011647867102584607,
+   "spread_estimated": true,
+   "cost_per_side": 0.0170239335512923,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SFIN.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.0959450138935314,
+   "resid_vol": 0.2655215604856222,
+   "vol": 0.35184095529143705,
+   "spread": 0.015349603409242144,
+   "spread_estimated": true,
+   "cost_per_side": 0.018874801704621073,
+   "cap": 0.1,
+   "alpha": -0.045
+  },
+  {
+   "symbol": "SHAW.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 0.9926790891631567,
+   "resid_vol": 0.33207989271994487,
+   "vol": 0.392425702163294,
+   "spread": 0.0402560027536649,
+   "spread_estimated": true,
+   "cost_per_side": 0.03132800137683245,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SHL.N0000",
+   "sector": "Capital Goods",
+   "beta": 2.7910332175073482,
+   "resid_vol": 0.5626608071634993,
+   "vol": 0.8137622386663222,
+   "spread": 0.015430510491375102,
+   "spread_estimated": true,
+   "cost_per_side": 0.018915255245687553,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SINS.N0000",
+   "sector": "Retailing",
+   "beta": 0.906570137024164,
+   "resid_vol": 0.1857263532531094,
+   "vol": 0.26638146768899795,
+   "spread": 0.014016159008929678,
+   "spread_estimated": true,
+   "cost_per_side": 0.01820807950446484,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SIRA.N0000",
+   "sector": "Capital Goods",
+   "beta": 1.1044783099601423,
+   "resid_vol": 0.23762153264904107,
+   "vol": 0.332546907704888,
+   "spread": 0.0011235955620277705,
+   "spread_estimated": true,
+   "cost_per_side": 0.011761797781013885,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SLTL.N0000",
+   "sector": "Telecommunication Services",
+   "beta": 0.7774638509848493,
+   "resid_vol": 0.24219154192042813,
+   "vol": 0.29236118111384535,
+   "spread": 0.009554461613466332,
+   "spread_estimated": true,
+   "cost_per_side": 0.015977230806733165,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SPEN.N0000",
+   "sector": "Capital Goods",
+   "beta": 0.5214322663085977,
+   "resid_vol": 0.15709758432911894,
+   "vol": 0.19168456619285348,
+   "spread": 0.010445691021480233,
+   "spread_estimated": true,
+   "cost_per_side": 0.016422845510740115,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "SUN.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.6765103182811808,
+   "resid_vol": 0.15316706746997688,
+   "vol": 0.20920311653825385,
+   "spread": 0.009334836627121078,
+   "spread_estimated": true,
+   "cost_per_side": 0.01586741831356054,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "TAFL.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.6225340636674928,
+   "resid_vol": 0.15055113724911548,
+   "vol": 0.19965082977895734,
+   "spread": 0.011236817069127434,
+   "spread_estimated": true,
+   "cost_per_side": 0.016818408534563716,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "TAP.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "beta": 0.4376226011618887,
+   "resid_vol": 0.1942525601711039,
+   "vol": 0.21501431254738876,
+   "spread": 0.014211602613414162,
+   "spread_estimated": true,
+   "cost_per_side": 0.01830580130670708,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "TJL.N0000",
+   "sector": "Consumer Durables & Apparel",
+   "beta": 0.5200549966344489,
+   "resid_vol": 0.24257720885660894,
+   "vol": 0.26616420145401876,
+   "spread": 0.005397478495072339,
+   "spread_estimated": true,
+   "cost_per_side": 0.013898739247536169,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "TKYO.N0000",
+   "sector": "Materials",
+   "beta": 0.9873931413026589,
+   "resid_vol": 0.21118218765907656,
+   "vol": 0.2964024482601243,
+   "spread": 0.014644428318679271,
+   "spread_estimated": true,
+   "cost_per_side": 0.018522214159339634,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "TKYO.X0000",
+   "sector": "Materials",
+   "beta": 1.0634864515632243,
+   "resid_vol": 0.2128567254111931,
+   "vol": 0.30901212207851375,
+   "spread": 0.011151520123000675,
+   "spread_estimated": true,
+   "cost_per_side": 0.016775760061500337,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "UBF.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.0469997066188532,
+   "resid_vol": 0.5405927393636415,
+   "vol": 0.583846918945826,
+   "spread": 0.043335085453184326,
+   "spread_estimated": true,
+   "cost_per_side": 0.03286754272659216,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "UML.N0000",
+   "sector": "Retailing",
+   "beta": 0.6804334600494604,
+   "resid_vol": 0.1964312904879943,
+   "vol": 0.2431609307972948,
+   "spread": 0.013154375605350276,
+   "spread_estimated": true,
+   "cost_per_side": 0.017777187802675138,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "VFIN.N0000",
+   "sector": "Diversified Financials",
+   "beta": 0.9145026531930948,
+   "resid_vol": 0.16747257710417762,
+   "vol": 0.25525046586445543,
+   "spread": 0.007641607407534313,
+   "spread_estimated": true,
+   "cost_per_side": 0.015020803703767157,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "VLL.N0000",
+   "sector": "Utilities",
+   "beta": 0.6170700585056503,
+   "resid_vol": 0.2392884702528432,
+   "vol": 0.272310973966514,
+   "spread": 0.009055031781951885,
+   "spread_estimated": true,
+   "cost_per_side": 0.015727515890975943,
+   "cap": 0.0,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "VONE.N0000",
+   "sector": "Utilities",
+   "beta": 0.6413449128549471,
+   "resid_vol": 0.14218793567430724,
+   "vol": 0.1961301968225592,
+   "spread": 0.006928397004403746,
+   "spread_estimated": true,
+   "cost_per_side": 0.014664198502201874,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "VPEL.N0000",
+   "sector": "Utilities",
+   "beta": 0.6394755127982912,
+   "resid_vol": 0.1766042376916678,
+   "vol": 0.22210913600231627,
+   "spread": 0.01200845962913286,
+   "spread_estimated": true,
+   "cost_per_side": 0.01720422981456643,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "WAPO.N0000",
+   "sector": "Diversified Financials",
+   "beta": 1.645751951492011,
+   "resid_vol": 0.35121473614220394,
+   "vol": 0.49348033910398004,
+   "spread": 0.013250695003125677,
+   "spread_estimated": true,
+   "cost_per_side": 0.017825347501562838,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "WATA.N0000",
+   "sector": "Food, Beverage & Tobacco",
+   "beta": 0.4136550454125688,
+   "resid_vol": 0.14882914328461092,
+   "vol": 0.17245859344397624,
+   "spread": 0.004346711682906507,
+   "spread_estimated": true,
+   "cost_per_side": 0.013373355841453254,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "WIND.N0000",
+   "sector": "Utilities",
+   "beta": 0.6807806202968061,
+   "resid_vol": 0.17896346263602111,
+   "vol": 0.2293270021589282,
+   "spread": 0.012487080050920312,
+   "spread_estimated": true,
+   "cost_per_side": 0.017443540025460155,
+   "cap": 0.1,
+   "alpha": 0.0
+  },
+  {
+   "symbol": "YORK.N0000",
+   "sector": "Real Estate Management & Development",
+   "beta": 2.3586530412106557,
+   "resid_vol": 0.5977058658884566,
+   "vol": 0.7772277891751923,
+   "spread": 0.0,
+   "spread_estimated": true,
+   "cost_per_side": 0.0112,
+   "cap": 0.1,
+   "alpha": 0.0
+  }
+ ],
+ "event": null,
+ "status": "ok",
+ "message": "126 stocks, 125 daily returns, 22 avoided for red flags; updated 2026-12-30 \u2192 2026-12-31"
+}
